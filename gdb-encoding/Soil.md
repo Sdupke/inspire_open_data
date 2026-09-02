@@ -129,8 +129,7 @@ Feature classes: `DerivedSoilProfile` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `DerivedSoilProfile.json`, `DerivedSoilProfile.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `ObservedSoilProfile`
 
@@ -178,8 +177,7 @@ Feature classes: `ObservedSoilProfile` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ObservedSoilProfile.json`, `ObservedSoilProfile.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `SoilBody`
 
@@ -221,8 +219,7 @@ Feature classes: `SoilBody` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SoilBody.json`, `SoilBody.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `SoilHorizon`
 
@@ -300,8 +297,7 @@ Feature classes: `SoilHorizon` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SoilHorizon.json`, `SoilHorizon.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `SoilLayer`
 
@@ -381,8 +377,7 @@ Feature classes: `SoilLayer` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SoilLayer.json`, `SoilLayer.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `SoilPlot`
 
@@ -418,8 +413,7 @@ Feature classes: `SoilPlot` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SoilPlot.json`, `SoilPlot.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`
 
 #### Feature type `SoilSite`
 
@@ -455,5 +449,4 @@ Feature classes: `SoilSite` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SoilSite.json`, `SoilSite.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Soil.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Soil.html`

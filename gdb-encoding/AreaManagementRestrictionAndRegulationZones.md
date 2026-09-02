@@ -241,10 +241,4 @@ Feature classes: `ManagementRestrictionOrRegulationZone` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ManagementRestrictionOrRegulationZone.json`, `ManagementRestrictionOrRegulationZone.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AreaManagementRestrictionAndRegulationZones.html`
-- Example data (claude): `publish/examples/claude/AreaManagementRestrictionAndRegulationZones__ManagementRestrictionOrRegulationZone.geojson`
-- Example data (claude): `publish/examples/claude/AreaManagementRestrictionAndRegulationZones__ManagementRestrictionOrRegulationZone_competentAuthority.geojson`
-- Example data (claude): `publish/examples/claude/AreaManagementRestrictionAndRegulationZones__ManagementRestrictionOrRegulationZone_plan.geojson`
-- Example data (claude): `publish/examples/claude/AreaManagementRestrictionAndRegulationZones__ManagementRestrictionOrRegulationZone_legalBasis.geojson`
-- Example data (claude): `publish/examples/claude/AreaManagementRestrictionAndRegulationZones__ManagementRestrictionOrRegulationZone_relatedZone.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AreaManagementRestrictionAndRegulationZones.html`

@@ -227,8 +227,7 @@ Feature classes: `GeologicUnit` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `GeologicUnit.json`, `GeologicUnit.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/GeologyCore.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/GeologyCore.html`
 
 #### Feature type `ShearDisplacementStructure`
 
@@ -262,5 +261,4 @@ Feature classes: `ShearDisplacementStructure` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ShearDisplacementStructure.json`, `ShearDisplacementStructure.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/GeologyCore.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/GeologyCore.html`

@@ -159,8 +159,7 @@ Feature classes: `EnvironmentalMonitoringActivity` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvironmentalMonitoringActivity.json`, `EnvironmentalMonitoringActivity.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnvironmentalMonitoringFacilities.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnvironmentalMonitoringFacilities.html`
 
 #### Feature type `EnvironmentalMonitoringFacility`
 
@@ -272,8 +271,7 @@ Feature classes: `EnvironmentalMonitoringFacilityP` (Point), `EnvironmentalMonit
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvironmentalMonitoringFacility.json`, `EnvironmentalMonitoringFacility.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnvironmentalMonitoringFacilities.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnvironmentalMonitoringFacilities.html`
 
 #### Feature type `EnvironmentalMonitoringNetwork`
 
@@ -373,8 +371,7 @@ Feature classes: `EnvironmentalMonitoringNetwork` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvironmentalMonitoringNetwork.json`, `EnvironmentalMonitoringNetwork.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnvironmentalMonitoringFacilities.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnvironmentalMonitoringFacilities.html`
 
 #### Feature type `EnvironmentalMonitoringProgramme`
 
@@ -472,5 +469,4 @@ Feature classes: `EnvironmentalMonitoringProgramme` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvironmentalMonitoringProgramme.json`, `EnvironmentalMonitoringProgramme.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnvironmentalMonitoringFacilities.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnvironmentalMonitoringFacilities.html`

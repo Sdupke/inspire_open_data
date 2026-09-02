@@ -128,9 +128,7 @@ Feature classes: `SpeciesDistributionDataSet` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SpeciesDistributionDataSet.json`, `SpeciesDistributionDataSet.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/SpeciesDistribution.html`
-- Example data (claude): `publish/examples/claude/SpeciesDistribution__SpeciesDistributionDataSet.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/SpeciesDistribution.html`
 
 #### Feature type `SpeciesDistributionUnit`
 
@@ -212,8 +210,4 @@ Feature classes: `SpeciesDistributionUnitP` (Point), `SpeciesDistributionUnitL` 
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SpeciesDistributionUnit.json`, `SpeciesDistributionUnit.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/SpeciesDistribution.html`
-- Example data (claude): `publish/examples/claude/SpeciesDistribution__SpeciesDistributionUnitP.geojson`
-- Example data (claude): `publish/examples/claude/SpeciesDistribution__SpeciesDistributionUnitL.geojson`
-- Example data (geosn): `publish/examples/geosn/SpeciesDistribution__SpeciesDistributionUnitS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/SpeciesDistribution.html`

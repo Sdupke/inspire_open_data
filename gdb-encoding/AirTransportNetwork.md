@@ -98,9 +98,7 @@ Feature classes: `AerodromeArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AerodromeArea.json`, `AerodromeArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__AerodromeArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `AerodromeNode`
 
@@ -142,9 +140,7 @@ Feature classes: `AerodromeNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AerodromeNode.json`, `AerodromeNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__AerodromeNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `AirRouteLink`
 
@@ -190,9 +186,7 @@ Feature classes: `AirRouteLink` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AirRouteLink.json`, `AirRouteLink.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__AirRouteLink.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `AirspaceArea`
 
@@ -232,9 +226,7 @@ Feature classes: `AirspaceArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AirspaceArea.json`, `AirspaceArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__AirspaceArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `RunwayArea`
 
@@ -276,9 +268,7 @@ Feature classes: `RunwayArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RunwayArea.json`, `RunwayArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__RunwayArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `RunwayCentrelinePoint`
 
@@ -320,9 +310,7 @@ Feature classes: `RunwayCentrelinePoint` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RunwayCentrelinePoint.json`, `RunwayCentrelinePoint.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__RunwayCentrelinePoint.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `TaxiwayArea`
 
@@ -360,9 +348,7 @@ Feature classes: `TaxiwayArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `TaxiwayArea.json`, `TaxiwayArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__TaxiwayArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`
 
 #### Feature type `TouchDownLiftOff`
 
@@ -402,6 +388,4 @@ Feature classes: `TouchDownLiftOff` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `TouchDownLiftOff.json`, `TouchDownLiftOff.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AirTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/AirTransportNetwork__TouchDownLiftOff.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AirTransportNetwork.html`

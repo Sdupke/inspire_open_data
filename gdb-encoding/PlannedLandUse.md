@@ -182,13 +182,7 @@ Feature classes: `SpatialPlan` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SpatialPlan.json`, `SpatialPlan.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/PlannedLandUse.html`
-- Example data (geosn): `publish/examples/geosn/PlannedLandUse__SpatialPlan.geojson`
-- Example data (geosn): `publish/examples/geosn/PlannedLandUse__SpatialPlan_ordinance.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__SpatialPlan_officialDocument.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__SpatialPlan_member.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__SpatialPlan_restriction.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/PlannedLandUse.html`
 
 #### Feature type `ZoningElement`
 
@@ -338,15 +332,7 @@ Feature classes: `ZoningElement` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ZoningElement.json`, `ZoningElement.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/PlannedLandUse.html`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_hilucsLandUse.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_hilucsPresence.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_specificLandUse.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_specificPresence.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_dimensioningIndication.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__ZoningElement_officialDocument.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/PlannedLandUse.html`
 
 #### Feature type `SupplementaryRegulation`
 
@@ -466,13 +452,7 @@ Feature classes: `SupplementaryRegulation` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SupplementaryRegulation.json`, `SupplementaryRegulation.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/PlannedLandUse.html`
-- Example data (geosn): `publish/examples/geosn/PlannedLandUse__SupplementaryRegulation.geojson`
-- Example data (geosn): `publish/examples/geosn/PlannedLandUse__SupplementaryRegulation_specificRegulation.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__SupplementaryRegulation_dimensioningIndication.geojson`
-- Example data (geosn): `publish/examples/geosn/PlannedLandUse__SupplementaryRegulation_supplementaryRegulation.geojson`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__SupplementaryRegulation_officialDocument.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/PlannedLandUse.html`
 
 #### Feature type `OfficialDocumentation`
 
@@ -522,6 +502,4 @@ Feature classes: `OfficialDocumentation` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `OfficialDocumentation.json`, `OfficialDocumentation.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/PlannedLandUse.html`
-- Example data (claude): `publish/examples/claude/PlannedLandUse__OfficialDocumentation.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/PlannedLandUse.html`

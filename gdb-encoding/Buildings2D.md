@@ -228,8 +228,7 @@ Feature classes: `Building` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Building.json`, `Building.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Buildings2D.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Buildings2D.html`
 
 #### Feature type `BuildingPart`
 
@@ -367,5 +366,4 @@ Feature classes: `BuildingPart` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `BuildingPart.json`, `BuildingPart.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Buildings2D.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Buildings2D.html`

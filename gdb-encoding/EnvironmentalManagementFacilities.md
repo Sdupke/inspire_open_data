@@ -273,5 +273,4 @@ Feature classes: `EnvironmentalManagementFacilityP` (Point), `EnvironmentalManag
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvironmentalManagementFacility.json`, `EnvironmentalManagementFacility.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnvironmentalManagementFacilities.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnvironmentalManagementFacilities.html`

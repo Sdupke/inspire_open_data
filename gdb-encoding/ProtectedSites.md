@@ -183,8 +183,4 @@ Feature classes: `ProtectedSiteP` (Point), `ProtectedSiteL` (Polyline), `Protect
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ProtectedSite.json`, `ProtectedSite.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ProtectedSites.html`
-- Example data (geosn): `publish/examples/geosn/ProtectedSites__ProtectedSiteP.geojson`
-- Example data (geosn): `publish/examples/geosn/ProtectedSites__ProtectedSiteL.geojson`
-- Example data (geosn): `publish/examples/geosn/ProtectedSites__ProtectedSiteS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ProtectedSites.html`

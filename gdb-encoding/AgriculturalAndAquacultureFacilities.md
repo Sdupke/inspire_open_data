@@ -127,10 +127,7 @@ Feature classes: `HoldingP` (Point), `HoldingS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Holding.json`, `Holding.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AgriculturalAndAquacultureFacilities.html`
-- Example data (geosn): `publish/examples/geosn/AgriculturalAndAquacultureFacilities__HoldingP.geojson`
-- Example data (claude): `publish/examples/claude/AgriculturalAndAquacultureFacilities__HoldingS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AgriculturalAndAquacultureFacilities.html`
 
 #### Feature type `Site`
 
@@ -186,7 +183,4 @@ Feature classes: `SiteP` (Point), `SiteS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Site.json`, `Site.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AgriculturalAndAquacultureFacilities.html`
-- Example data (claude): `publish/examples/claude/AgriculturalAndAquacultureFacilities__SiteP.geojson`
-- Example data (claude): `publish/examples/claude/AgriculturalAndAquacultureFacilities__SiteS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AgriculturalAndAquacultureFacilities.html`

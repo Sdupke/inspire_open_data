@@ -162,8 +162,7 @@ Feature classes: `AdministrativeUnit` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AdministrativeUnit.json`, `AdministrativeUnit.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AdministrativeUnits.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AdministrativeUnits.html`
 
 #### Feature type `AdministrativeBoundary`
 
@@ -225,5 +224,4 @@ Feature classes: `AdministrativeBoundary` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `AdministrativeBoundary.json`, `AdministrativeBoundary.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AdministrativeUnits.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AdministrativeUnits.html`

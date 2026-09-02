@@ -103,9 +103,7 @@ Feature classes: `RailwayArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayArea.json`, `RailwayArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayLine`
 
@@ -157,10 +155,7 @@ Feature classes: `RailwayLine` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayLine.json`, `RailwayLine.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayLine.geojson`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayLine_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayLink`
 
@@ -204,9 +199,7 @@ Feature classes: `RailwayLink` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayLink.json`, `RailwayLink.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayLink.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayNode`
 
@@ -248,9 +241,7 @@ Feature classes: `RailwayNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayNode.json`, `RailwayNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayStationArea`
 
@@ -288,9 +279,7 @@ Feature classes: `RailwayStationArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayStationArea.json`, `RailwayStationArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayStationArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayStationNode`
 
@@ -334,9 +323,7 @@ Feature classes: `RailwayStationNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayStationNode.json`, `RailwayStationNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayStationNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayYardArea`
 
@@ -374,9 +361,7 @@ Feature classes: `RailwayYardArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayYardArea.json`, `RailwayYardArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayYardArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `RailwayYardNode`
 
@@ -418,9 +403,7 @@ Feature classes: `RailwayYardNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RailwayYardNode.json`, `RailwayYardNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__RailwayYardNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`
 
 #### Feature type `TransportNetwork`
 
@@ -464,7 +447,4 @@ Feature classes: `TransportNetwork` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `TransportNetwork.json`, `TransportNetwork.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RailwayTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__TransportNetwork.geojson`
-- Example data (claude): `publish/examples/claude/RailwayTransportNetwork__TransportNetwork_elements.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RailwayTransportNetwork.html`

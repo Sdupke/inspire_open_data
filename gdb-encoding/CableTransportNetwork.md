@@ -101,9 +101,7 @@ Feature classes: `CablewayLink` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `CablewayLink.json`, `CablewayLink.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CableTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/CableTransportNetwork__CablewayLink.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CableTransportNetwork.html`
 
 #### Feature type `CablewayNode`
 
@@ -139,6 +137,4 @@ Feature classes: `CablewayNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `CablewayNode.json`, `CablewayNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CableTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/CableTransportNetwork__CablewayNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CableTransportNetwork.html`

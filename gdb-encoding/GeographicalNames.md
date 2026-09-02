@@ -181,5 +181,4 @@ Feature classes: `NamedPlaceP` (Point), `NamedPlaceL` (Polyline), `NamedPlaceS` 
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `NamedPlace.json`, `NamedPlace.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/GeographicalNames.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/GeographicalNames.html`

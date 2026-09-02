@@ -167,10 +167,7 @@ Feature classes: `MineP` (Point), `MineS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Mine.json`, `Mine.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/MineralResources.html`
-- Example data (claude): `publish/examples/claude/MineralResources__MineP.geojson`
-- Example data (geosn): `publish/examples/geosn/MineralResources__MineS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/MineralResources.html`
 
 #### Feature type `MineralOccurrence`
 
@@ -342,11 +339,7 @@ Feature classes: `MineralOccurrenceP` (Point), `MineralOccurrenceS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `MineralOccurrence.json`, `MineralOccurrence.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/MineralResources.html`
-- Example data (claude): `publish/examples/claude/MineralResources__MineralOccurrenceP.geojson`
-- Example data (geosn): `publish/examples/geosn/MineralResources__MineralOccurrenceS.geojson`
-- Example data (geosn): `publish/examples/geosn/MineralResources__MineralOccurrence_commodity.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/MineralResources.html`
 
 #### Feature type `Commodity`
 
@@ -376,6 +369,4 @@ Feature classes: `Commodity` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Commodity.json`, `Commodity.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/MineralResources.html`
-- Example data (geosn): `publish/examples/geosn/MineralResources__Commodity.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/MineralResources.html`

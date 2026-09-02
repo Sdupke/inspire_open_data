@@ -130,8 +130,7 @@ Feature classes: `CrossingP` (Point), `CrossingL` (Polyline), `CrossingS` (Polyg
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Crossing.json`, `Crossing.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `DamOrWeir`
 
@@ -175,8 +174,7 @@ Feature classes: `DamOrWeirP` (Point), `DamOrWeirL` (Polyline), `DamOrWeirS` (Po
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `DamOrWeir.json`, `DamOrWeir.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Embankment`
 
@@ -220,8 +218,7 @@ Feature classes: `EmbankmentP` (Point), `EmbankmentL` (Polyline), `EmbankmentS` 
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Embankment.json`, `Embankment.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Falls`
 
@@ -265,8 +262,7 @@ Feature classes: `FallsP` (Point), `FallsL` (Polyline), `FallsS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Falls.json`, `Falls.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Ford`
 
@@ -310,8 +306,7 @@ Feature classes: `FordP` (Point), `FordL` (Polyline), `FordS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Ford.json`, `Ford.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Lock`
 
@@ -355,8 +350,7 @@ Feature classes: `LockP` (Point), `LockL` (Polyline), `LockS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Lock.json`, `Lock.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Rapids`
 
@@ -396,8 +390,7 @@ Feature classes: `RapidsP` (Point), `RapidsL` (Polyline), `RapidsS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Rapids.json`, `Rapids.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `ShorelineConstruction`
 
@@ -441,8 +434,7 @@ Feature classes: `ShorelineConstructionP` (Point), `ShorelineConstructionL` (Pol
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ShorelineConstruction.json`, `ShorelineConstruction.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Sluice`
 
@@ -486,8 +478,7 @@ Feature classes: `SluiceP` (Point), `SluiceL` (Polyline), `SluiceS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Sluice.json`, `Sluice.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `StandingWater`
 
@@ -563,8 +554,7 @@ Feature classes: `StandingWaterP` (Point), `StandingWaterS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `StandingWater.json`, `StandingWater.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Watercourse`
 
@@ -654,8 +644,7 @@ Feature classes: `WatercourseL` (Polyline), `WatercourseS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Watercourse.json`, `Watercourse.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `DrainageBasin`
 
@@ -717,8 +706,7 @@ Feature classes: `DrainageBasin` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `DrainageBasin.json`, `DrainageBasin.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `RiverBasin`
 
@@ -780,8 +768,7 @@ Feature classes: `RiverBasin` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RiverBasin.json`, `RiverBasin.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `LandWaterBoundary`
 
@@ -815,8 +802,7 @@ Feature classes: `LandWaterBoundary` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `LandWaterBoundary.json`, `LandWaterBoundary.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Shore`
 
@@ -860,8 +846,7 @@ Feature classes: `Shore` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Shore.json`, `Shore.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`
 
 #### Feature type `Wetland`
 
@@ -905,5 +890,4 @@ Feature classes: `Wetland` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Wetland.json`, `Wetland.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HydroPhysicalWaters.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HydroPhysicalWaters.html`

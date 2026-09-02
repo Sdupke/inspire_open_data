@@ -162,8 +162,4 @@ Feature classes: `HabitatP` (Point), `HabitatL` (Polyline), `HabitatS` (Polygon)
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Habitat.json`, `Habitat.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HabitatsAndBiotopes.html`
-- Example data (geosn): `publish/examples/geosn/HabitatsAndBiotopes__HabitatP.geojson`
-- Example data (geosn): `publish/examples/geosn/HabitatsAndBiotopes__HabitatL.geojson`
-- Example data (geosn): `publish/examples/geosn/HabitatsAndBiotopes__HabitatS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HabitatsAndBiotopes.html`

@@ -103,9 +103,7 @@ Feature classes: `Beacon` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Beacon.json`, `Beacon.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__Beacon.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `Buoy`
 
@@ -143,9 +141,7 @@ Feature classes: `Buoy` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Buoy.json`, `Buoy.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__Buoy.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `FairwayArea`
 
@@ -183,9 +179,7 @@ Feature classes: `FairwayArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `FairwayArea.json`, `FairwayArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__FairwayArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `FerryCrossing`
 
@@ -235,10 +229,7 @@ Feature classes: `FerryCrossing` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `FerryCrossing.json`, `FerryCrossing.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__FerryCrossing.geojson`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__FerryCrossing_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `InlandWaterway`
 
@@ -288,10 +279,7 @@ Feature classes: `InlandWaterway` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `InlandWaterway.json`, `InlandWaterway.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__InlandWaterway.geojson`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__InlandWaterway_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `MarineWaterway`
 
@@ -343,10 +331,7 @@ Feature classes: `MarineWaterway` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `MarineWaterway.json`, `MarineWaterway.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__MarineWaterway.geojson`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__MarineWaterway_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `PortArea`
 
@@ -384,9 +369,7 @@ Feature classes: `PortArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `PortArea.json`, `PortArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__PortArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `PortNode`
 
@@ -424,9 +407,7 @@ Feature classes: `PortNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `PortNode.json`, `PortNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__PortNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `WaterwayLink`
 
@@ -470,9 +451,7 @@ Feature classes: `WaterwayLink` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `WaterwayLink.json`, `WaterwayLink.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__WaterwayLink.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `WaterwayNode`
 
@@ -514,9 +493,7 @@ Feature classes: `WaterwayNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `WaterwayNode.json`, `WaterwayNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__WaterwayNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`
 
 #### Feature type `TransportNetwork`
 
@@ -560,7 +537,4 @@ Feature classes: `TransportNetwork` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `TransportNetwork.json`, `TransportNetwork.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/WaterTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__TransportNetwork.geojson`
-- Example data (claude): `publish/examples/claude/WaterTransportNetwork__TransportNetwork_elements.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/WaterTransportNetwork.html`

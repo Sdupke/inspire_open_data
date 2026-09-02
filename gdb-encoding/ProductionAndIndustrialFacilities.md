@@ -161,10 +161,7 @@ Feature classes: `ProductionFacilityP` (Point), `ProductionFacilityS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ProductionFacility.json`, `ProductionFacility.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ProductionAndIndustrialFacilities.html`
-- Example data (geosn): `publish/examples/geosn/ProductionAndIndustrialFacilities__ProductionFacilityP.geojson`
-- Example data (claude): `publish/examples/claude/ProductionAndIndustrialFacilities__ProductionFacilityS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ProductionAndIndustrialFacilities.html`
 
 #### Feature type `ProductionInstallation`
 
@@ -210,9 +207,7 @@ Feature classes: `ProductionInstallation` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ProductionInstallation.json`, `ProductionInstallation.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ProductionAndIndustrialFacilities.html`
-- Example data (claude): `publish/examples/claude/ProductionAndIndustrialFacilities__ProductionInstallation.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ProductionAndIndustrialFacilities.html`
 
 #### Feature type `ProductionSite`
 
@@ -270,6 +265,4 @@ Feature classes: `ProductionSite` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ProductionSite.json`, `ProductionSite.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ProductionAndIndustrialFacilities.html`
-- Example data (claude): `publish/examples/claude/ProductionAndIndustrialFacilities__ProductionSite.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ProductionAndIndustrialFacilities.html`

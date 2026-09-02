@@ -180,5 +180,4 @@ Feature classes: `Address` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Address.json`, `Address.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/Addresses.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/Addresses.html`

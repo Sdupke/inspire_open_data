@@ -111,10 +111,7 @@ Feature classes: `ExistingLandUseDataSet` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ExistingLandUseDataSet.json`, `ExistingLandUseDataSet.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ExistingLandUse.html`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseDataSet.geojson`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseDataSet_member.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ExistingLandUse.html`
 
 #### Feature type `ExistingLandUseObject`
 
@@ -218,10 +215,4 @@ Feature classes: `ExistingLandUseObject` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ExistingLandUseObject.json`, `ExistingLandUseObject.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/ExistingLandUse.html`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseObject.geojson`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseObject_hilucsLandUse.geojson`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseObject_hilucsPresence.geojson`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseObject_specificLandUse.geojson`
-- Example data (claude): `publish/examples/claude/ExistingLandUse__ExistingLandUseObject_specificPresence.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/ExistingLandUse.html`

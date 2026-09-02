@@ -170,8 +170,7 @@ Feature classes: `FossilFuelResourceP` (Point), `FossilFuelResourceS` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `FossilFuelResource.json`, `FossilFuelResource.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnergyResources.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnergyResources.html`
 
 #### Feature type `RenewableAndWasteResource`
 
@@ -239,5 +238,4 @@ Feature classes: `RenewableAndWasteResourceP` (Point), `RenewableAndWasteResourc
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RenewableAndWasteResource.json`, `RenewableAndWasteResource.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/EnergyResources.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/EnergyResources.html`

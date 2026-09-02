@@ -180,10 +180,7 @@ Feature classes: `RiskZone` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RiskZone.json`, `RiskZone.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/NaturalRiskZones.html`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__RiskZone.geojson`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__RiskZone_exposedElement.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/NaturalRiskZones.html`
 
 #### Feature type `HazardArea`
 
@@ -267,10 +264,7 @@ Feature classes: `HazardArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `HazardArea.json`, `HazardArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/NaturalRiskZones.html`
-- Example data (geosn): `publish/examples/geosn/NaturalRiskZones__HazardArea.geojson`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__HazardArea_source.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/NaturalRiskZones.html`
 
 #### Feature type `ExposedElement`
 
@@ -320,11 +314,7 @@ Feature classes: `ExposedElementP` (Point), `ExposedElementL` (Polyline), `Expos
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ExposedElement.json`, `ExposedElement.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/NaturalRiskZones.html`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__ExposedElementP.geojson`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__ExposedElementL.geojson`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__ExposedElementS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/NaturalRiskZones.html`
 
 #### Feature type `ObservedEvent`
 
@@ -382,8 +372,4 @@ Feature classes: `ObservedEventP` (Point), `ObservedEventL` (Polyline), `Observe
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ObservedEvent.json`, `ObservedEvent.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/NaturalRiskZones.html`
-- Example data (geosn): `publish/examples/geosn/NaturalRiskZones__ObservedEventP.geojson`
-- Example data (claude): `publish/examples/claude/NaturalRiskZones__ObservedEventL.geojson`
-- Example data (geosn): `publish/examples/geosn/NaturalRiskZones__ObservedEventS.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/NaturalRiskZones.html`

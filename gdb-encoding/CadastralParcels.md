@@ -143,8 +143,7 @@ Feature classes: `CadastralParcel` (Geometry), `CadastralParcel_referencePoint` 
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `CadastralParcel.json`, `CadastralParcel.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CadastralParcels.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CadastralParcels.html`
 
 #### Feature type `CadastralBoundary`
 
@@ -192,8 +191,7 @@ Feature classes: `CadastralBoundary` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `CadastralBoundary.json`, `CadastralBoundary.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CadastralParcels.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CadastralParcels.html`
 
 #### Feature type `CadastralZoning`
 
@@ -259,8 +257,7 @@ Feature classes: `CadastralZoning` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `CadastralZoning.json`, `CadastralZoning.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CadastralParcels.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CadastralParcels.html`
 
 #### Feature type `BasicPropertyUnit`
 
@@ -300,5 +297,4 @@ Feature classes: `BasicPropertyUnit` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `BasicPropertyUnit.json`, `BasicPropertyUnit.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/CadastralParcels.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/CadastralParcels.html`

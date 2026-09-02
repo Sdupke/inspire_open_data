@@ -172,8 +172,7 @@ Feature classes: `Biomarker` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Biomarker.json`, `Biomarker.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `Disease`
 
@@ -239,8 +238,7 @@ Feature classes: `Disease` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Disease.json`, `Disease.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `EnvHealthDeterminantMeasure`
 
@@ -282,8 +280,7 @@ Feature classes: `EnvHealthDeterminantMeasureP` (Point), `EnvHealthDeterminantMe
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvHealthDeterminantMeasure.json`, `EnvHealthDeterminantMeasure.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `EnvHealthDeterminantConcentrationMeasure`
 
@@ -333,8 +330,7 @@ Feature classes: `EnvHealthDeterminantConcentrationMeasureP` (Point), `EnvHealth
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvHealthDeterminantConcentrationMeasure.json`, `EnvHealthDeterminantConcentrationMeasure.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `EnvHealthDeterminantNoiseMeasure`
 
@@ -380,8 +376,7 @@ Feature classes: `EnvHealthDeterminantNoiseMeasureP` (Point), `EnvHealthDetermin
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvHealthDeterminantNoiseMeasure.json`, `EnvHealthDeterminantNoiseMeasure.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `EnvHealthDeterminantStatisticalData`
 
@@ -413,8 +408,7 @@ Feature classes: `EnvHealthDeterminantStatisticalData` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `EnvHealthDeterminantStatisticalData.json`, `EnvHealthDeterminantStatisticalData.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `GeneralHealthStatistics`
 
@@ -460,8 +454,7 @@ Feature classes: `GeneralHealthStatistics` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `GeneralHealthStatistics.json`, `GeneralHealthStatistics.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`
 
 #### Feature type `HealthServicesStatistic`
 
@@ -491,5 +484,4 @@ Feature classes: `HealthServicesStatistic` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `HealthServicesStatistic.json`, `HealthServicesStatistic.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/HumanHealth.html`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/HumanHealth.html`

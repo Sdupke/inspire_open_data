@@ -115,10 +115,7 @@ Feature classes: `SampledExistingLandUseDataSet` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `SampledExistingLandUseDataSet.json`, `SampledExistingLandUseDataSet.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/SampledLandUse.html`
-- Example data (claude): `publish/examples/claude/SampledLandUse__SampledExistingLandUseDataSet.geojson`
-- Example data (claude): `publish/examples/claude/SampledLandUse__SampledExistingLandUseDataSet_member.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/SampledLandUse.html`
 
 #### Feature type `ExistingLandUseSample`
 
@@ -222,10 +219,4 @@ Feature classes: `ExistingLandUseSample` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ExistingLandUseSample.json`, `ExistingLandUseSample.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/SampledLandUse.html`
-- Example data (claude): `publish/examples/claude/SampledLandUse__ExistingLandUseSample.geojson`
-- Example data (claude): `publish/examples/claude/SampledLandUse__ExistingLandUseSample_hilucsLandUse.geojson`
-- Example data (claude): `publish/examples/claude/SampledLandUse__ExistingLandUseSample_hilucsPresence.geojson`
-- Example data (claude): `publish/examples/claude/SampledLandUse__ExistingLandUseSample_specificLandUse.geojson`
-- Example data (claude): `publish/examples/claude/SampledLandUse__ExistingLandUseSample_specificPresence.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/SampledLandUse.html`

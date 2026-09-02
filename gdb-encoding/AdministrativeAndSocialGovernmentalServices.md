@@ -131,9 +131,4 @@ Feature classes: `GovernmentalServiceP` (Point), `GovernmentalServiceL` (Polylin
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `GovernmentalService.json`, `GovernmentalService.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/AdministrativeAndSocialGovernmentalServices.html`
-- Example data (claude): `publish/examples/claude/AdministrativeAndSocialGovernmentalServices__GovernmentalServiceP.geojson`
-- Example data (claude): `publish/examples/claude/AdministrativeAndSocialGovernmentalServices__GovernmentalServiceL.geojson`
-- Example data (claude): `publish/examples/claude/AdministrativeAndSocialGovernmentalServices__GovernmentalServiceS.geojson`
-- Example data (claude): `publish/examples/claude/AdministrativeAndSocialGovernmentalServices__GovernmentalService_areaOfResponsibility.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/AdministrativeAndSocialGovernmentalServices.html`

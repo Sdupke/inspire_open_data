@@ -119,10 +119,7 @@ Feature classes: `ERoad` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `ERoad.json`, `ERoad.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__ERoad.geojson`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__ERoad_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `GradeSeparatedCrossing`
 
@@ -164,10 +161,7 @@ Feature classes: `GradeSeparatedCrossing` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `GradeSeparatedCrossing.json`, `GradeSeparatedCrossing.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__GradeSeparatedCrossing.geojson`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__GradeSeparatedCrossing_element.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `Road`
 
@@ -221,10 +215,7 @@ Feature classes: `Road` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `Road.json`, `Road.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__Road.geojson`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__Road_link.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `RoadArea`
 
@@ -262,9 +253,7 @@ Feature classes: `RoadArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RoadArea.json`, `RoadArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__RoadArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `RoadLink`
 
@@ -308,9 +297,7 @@ Feature classes: `RoadLink` (Polyline).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RoadLink.json`, `RoadLink.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__RoadLink.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `RoadNode`
 
@@ -352,9 +339,7 @@ Feature classes: `RoadNode` (Point).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RoadNode.json`, `RoadNode.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__RoadNode.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `RoadServiceArea`
 
@@ -392,9 +377,7 @@ Feature classes: `RoadServiceArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `RoadServiceArea.json`, `RoadServiceArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__RoadServiceArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `TransportNetwork`
 
@@ -438,10 +421,7 @@ Feature classes: `TransportNetwork` (Geometry).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `TransportNetwork.json`, `TransportNetwork.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__TransportNetwork.geojson`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__TransportNetwork_elements.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
 
 #### Feature type `VehicleTrafficArea`
 
@@ -479,6 +459,4 @@ Feature classes: `VehicleTrafficArea` (Polygon).
 
 **Accompanying artefacts**
 
-- Machine-readable mapping table: `VehicleTrafficArea.json`, `VehicleTrafficArea.csv` (same directory)
-- Geodatabase schema report (Esri format, with field descriptions): `schema-report/RoadTransportNetwork.html`
-- Example data (claude): `publish/examples/claude/RoadTransportNetwork__VehicleTrafficArea.geojson`
+- Geodatabase schema report (Esri format, with field descriptions): `../gdb-templates/data-dictionary/RoadTransportNetwork.html`
