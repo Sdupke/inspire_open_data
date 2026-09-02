@@ -1,0 +1,1063 @@
+{
+  "dateExported": "2026-09-02T14:39:46",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\GeologyCore.gdb",
+  "name": "GeologyCore.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\GeologicUnit",
+      "name": "GeologicUnit",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Name of the residence of authority.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "gH_1_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_name",
+            "description": "The name of the Geologic Event.\n\nOnly major Geologic Events, such as orogenies, are likely to have names.",
+            "inspireSourcePath": "geologicHistory{}.name"
+          },
+          {
+            "name": "gH_1_eventEnvironment_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_eventEnvironment_href",
+            "description": "The physical setting within which a GeologicEvent takes place. GeologicEnvironment is construed broadly to include physical settings on the Earth surface specified by climate, tectonics, physiography or geography, and settings in the Earth’s interior specified by pressure, temperature, chemical environment, or tectonics. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_href"
+          },
+          {
+            "name": "gH_1_eventEnvironment",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_eventEnvironment",
+            "description": "The physical setting within which the geologic event takes place.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_title"
+          },
+          {
+            "name": "gH_1_eventProcess_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_eventProcess_href",
+            "description": "The eventProcess specifies the process or processes that occurred during the event. Examples include deposition, extrusion, intrusion, cooling. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_href"
+          },
+          {
+            "name": "gH_1_eventProcess",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_eventProcess",
+            "description": "The process or processes that occurred during the geologic event.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_title"
+          },
+          {
+            "name": "gH_1_olderNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_olderNamedAge_href",
+            "description": "Older boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_1_olderNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_olderNamedAge",
+            "description": "Older boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_1_youngerNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_youngerNamedAge_href",
+            "description": "Younger boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_1_youngerNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_1_youngerNamedAge",
+            "description": "Younger boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_2_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_name",
+            "description": "The name of the Geologic Event.\n\nOnly major Geologic Events, such as orogenies, are likely to have names.",
+            "inspireSourcePath": "geologicHistory{}.name"
+          },
+          {
+            "name": "gH_2_eventEnvironment_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_eventEnvironment_href",
+            "description": "The physical setting within which a GeologicEvent takes place. GeologicEnvironment is construed broadly to include physical settings on the Earth surface specified by climate, tectonics, physiography or geography, and settings in the Earth’s interior specified by pressure, temperature, chemical environment, or tectonics. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_href"
+          },
+          {
+            "name": "gH_2_eventEnvironment",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_eventEnvironment",
+            "description": "The physical setting within which the geologic event takes place.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_title"
+          },
+          {
+            "name": "gH_2_eventProcess_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_eventProcess_href",
+            "description": "The eventProcess specifies the process or processes that occurred during the event. Examples include deposition, extrusion, intrusion, cooling. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_href"
+          },
+          {
+            "name": "gH_2_eventProcess",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_eventProcess",
+            "description": "The process or processes that occurred during the geologic event.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_title"
+          },
+          {
+            "name": "gH_2_olderNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_olderNamedAge_href",
+            "description": "Older boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_2_olderNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_olderNamedAge",
+            "description": "Older boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_2_youngerNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_youngerNamedAge_href",
+            "description": "Younger boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_2_youngerNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_2_youngerNamedAge",
+            "description": "Younger boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_3_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_name",
+            "description": "The name of the Geologic Event.\n\nOnly major Geologic Events, such as orogenies, are likely to have names.",
+            "inspireSourcePath": "geologicHistory{}.name"
+          },
+          {
+            "name": "gH_3_eventEnvironment_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_eventEnvironment_href",
+            "description": "The physical setting within which a GeologicEvent takes place. GeologicEnvironment is construed broadly to include physical settings on the Earth surface specified by climate, tectonics, physiography or geography, and settings in the Earth’s interior specified by pressure, temperature, chemical environment, or tectonics. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_href"
+          },
+          {
+            "name": "gH_3_eventEnvironment",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_eventEnvironment",
+            "description": "The physical setting within which the geologic event takes place.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_title"
+          },
+          {
+            "name": "gH_3_eventProcess_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_eventProcess_href",
+            "description": "The eventProcess specifies the process or processes that occurred during the event. Examples include deposition, extrusion, intrusion, cooling. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_href"
+          },
+          {
+            "name": "gH_3_eventProcess",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_eventProcess",
+            "description": "The process or processes that occurred during the geologic event.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_title"
+          },
+          {
+            "name": "gH_3_olderNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_olderNamedAge_href",
+            "description": "Older boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_3_olderNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_olderNamedAge",
+            "description": "Older boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_3_youngerNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_youngerNamedAge_href",
+            "description": "Younger boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_3_youngerNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_3_youngerNamedAge",
+            "description": "Younger boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_4_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_4_name",
+            "description": "The name of the Geologic Event.\n\nOnly major Geologic Events, such as orogenies, are likely to have names.",
+            "inspireSourcePath": "geologicHistory{}.name"
+          },
+          {
+            "name": "gH_4_eventEnvironment_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_4_eventEnvironment_href",
+            "description": "The physical setting within which a GeologicEvent takes place. GeologicEnvironment is construed broadly to include physical settings on the Earth surface specified by climate, tectonics, physiography or geography, and settings in the Earth’s interior specified by pressure, temperature, chemical environment, or tectonics. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_href"
+          },
+          {
+            "name": "gH_4_eventEnvironment",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_4_eventEnvironment",
+            "description": "The physical setting within which the geologic event takes place.",
+            "inspireSourcePath": "geologicHistory{}.eventEnvironment.xlink_title"
+          },
+          {
+            "name": "gH_4_eventProcess_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_4_eventProcess_href",
+            "description": "The eventProcess specifies the process or processes that occurred during the event. Examples include deposition, extrusion, intrusion, cooling. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_href"
+          },
+          {
+            "name": "gH_4_eventProcess",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_4_eventProcess",
+            "description": "The process or processes that occurred during the geologic event.",
+            "inspireSourcePath": "geologicHistory{}.eventProcess.xlink_title"
+          },
+          {
+            "name": "gH_5_olderNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_5_olderNamedAge_href",
+            "description": "Older boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_5_olderNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_5_olderNamedAge",
+            "description": "Older boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.olderNamedAge.xlink_title"
+          },
+          {
+            "name": "gH_5_youngerNamedAge_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_5_youngerNamedAge_href",
+            "description": "Younger boundary of age of event expressed using a geochronologic era defined according to a geologic time scale per GeologicTime schema — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_href"
+          },
+          {
+            "name": "gH_5_youngerNamedAge",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gH_5_youngerNamedAge",
+            "description": "Younger boundary of the age of the event. This is expressed using a geochronologic era defined in a vocabulary of recognised units, such as those of the International Commission on Stratigraphy (ICS) Stratigraphic Chart.",
+            "inspireSourcePath": "geologicHistory{}.youngerNamedAge.xlink_title"
+          },
+          {
+            "name": "themeClassification_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClassification_href",
+            "description": "The used classification. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClassification.xlink_href"
+          },
+          {
+            "name": "themeClassification",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClassification",
+            "description": "The used classification.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClassification.xlink_title"
+          },
+          {
+            "name": "themeClass_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClass_href",
+            "description": "The value of the thematic class.\n\nThe thematic class value should be constrained by a codelist of defined terms, but these will commonly be specific to a particular thematic map. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClass.xlink_href"
+          },
+          {
+            "name": "themeClass",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClass",
+            "description": "The value of the thematic class.\n\nThe thematic class value should be constrained by a codelist of defined terms, but these will commonly be specific to a particular thematic map.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClass.xlink_title"
+          },
+          {
+            "name": "geologicUnitType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "geologicUnitType_href",
+            "description": "A scopped name pointing to a vocabulary defining the type of unit. Logical constraints of definition of unit and valid property cardinalities should be contained in the definition. Use of the CGI Geologic Unit Type vocabulary (eg: something like http://geosciml.org/classifierScheme/CGI/GeologicUnitType/200811) is preferred. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "geologicUnitType.xlink_href"
+          },
+          {
+            "name": "geologicUnitType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "geologicUnitType",
+            "description": "A scopped name pointing to a vocabulary defining the type of unit. Logical constraints of definition of unit and valid property cardinalities should be contained in the definition. Use of the CGI Geologic Unit Type vocabulary (eg: something like http://geosciml.org/classifierScheme/CGI/GeologicUnitType/200811) is preferred.",
+            "inspireSourcePath": "geologicUnitType.xlink_title"
+          },
+          {
+            "name": "mappingFrame_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mappingFrame_href",
+            "description": "The surface on which the mapped feature is projected.\n\nEXAMPLE: Topographic surface, Bedrock surface, Base of Permian — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "mappingFrame.xlink_href"
+          },
+          {
+            "name": "mappingFrame",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mappingFrame",
+            "description": "The surface on which the mapped feature is projected.\n\nEXAMPLE: Topographic surface, Bedrock surface, Base of Permian",
+            "inspireSourcePath": "mappingFrame.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_GeologicUnit_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{14DFA6FD-C14B-411A-81C9-8A760DF98F8A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\GeologicUnit_composition",
+      "name": "GeologicUnit_composition",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "composition"
+          },
+          {
+            "name": "material_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "material_href",
+            "description": "Description of the compound material that comprises part or all of the geologic unit — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "composition{}.CompositionPart.material.xlink_href"
+          },
+          {
+            "name": "material",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "material",
+            "description": "The material that comprises part or all of the geologic unit. This refers to a vocabulary of lithological terms.",
+            "inspireSourcePath": "composition{}.CompositionPart.material.xlink_title"
+          },
+          {
+            "name": "role_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "role_href",
+            "description": "Defines the relationship of the earth material constituent in the geologic unit, e.g. vein, interbedded constituent, layers, dominant constituent. Scoped name because role is asserted by the geologist building the description. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "composition{}.CompositionPart.role.xlink_href"
+          },
+          {
+            "name": "role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "role",
+            "description": "The relationship of the composition part to the geologic unit composition as a whole. EXAMPLE: vein, interbedded constituent, layers, dominant constituent.",
+            "inspireSourcePath": "composition{}.CompositionPart.role.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_GeologicUnit_composition_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{DE66AF2A-9B5C-4A0D-8780-AAD7A945217E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ShearDisplacementStructure",
+      "name": "ShearDisplacementStructure",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Name of the residence of authority.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "faultType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "faultType_href",
+            "description": "Refers to a vocabulary of terms describing the type of shear displacement structure (eg; thrust fault, normal fault, wrench fault). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "faultType.xlink_href"
+          },
+          {
+            "name": "faultType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "faultType",
+            "description": "Refers to a vocabulary of terms describing the type of shear displacement structure. EXAMPLE: thrust fault, normal fault, wrench fault.",
+            "inspireSourcePath": "faultType.xlink_title"
+          },
+          {
+            "name": "mappingFrame_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mappingFrame_href",
+            "description": "The surface on which the mapped feature is projected.\n\nEXAMPLE: Topographic surface, Bedrock surface, Base of Permian — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "mappingFrame.xlink_href"
+          },
+          {
+            "name": "mappingFrame",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mappingFrame",
+            "description": "The surface on which the mapped feature is projected.\n\nEXAMPLE: Topographic surface, Bedrock surface, Base of Permian",
+            "inspireSourcePath": "mappingFrame.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{60CB6F99-17BF-4286-9093-232010CC057C}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Rel_GeologicUnit_composition",
+      "name": "Rel_GeologicUnit_composition",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{1C9B96FD-228B-49AC-88E9-444D8EF4C314}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "GeologicUnit"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "GeologicUnit_composition"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "GeologicUnit_composition",
+      "backwardPathLabel": "GeologicUnit",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

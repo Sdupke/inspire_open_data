@@ -1,1585 +1,3291 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20210702115738.8055048<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 3
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">1 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">3 Relationship
-			Classes</a><br/><a href="#Domains">5 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassNamedPlaceL">NamedPlaceL - FeatureClass</a><br/><a href="#FeatureClassNamedPlaceP">NamedPlaceP - FeatureClass</a><br/><a href="#FeatureClassNamedPlaceS">NamedPlaceS - FeatureClass</a><br/><a href="#TableNamedPlace_name">NamedPlace_name - Table</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    <a href="#RelationshipClassRelNPL_NP_name">RelNPL_NP_name</a><br/><a href="#RelationshipClassRelNPP_NP_name">RelNPP_NP_name</a><br/><a href="#RelationshipClassRelNPS_NP_name">RelNPS_NP_name</a><br/>
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainNativenessValue">NativenessValue</a><br/><a href="#DomainNamedPlaceTypeValue">NamedPlaceTypeValue</a><br/><a href="#DomainGrammaticalGenderValue">GrammaticalGenderValue</a><br/><a href="#DomainNameStatusValue">NameStatusValue</a><br/><a href="#DomainGrammaticalNumberValue">GrammaticalNumberValue</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassNamedPlaceL"/>
-	<p><strong>NamedPlaceL - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceL</td>
+				<td>Name</td>
+				<td id="Workspace_GeographicalNames.gdb">GeographicalNames.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceL</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:45</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceL</td>
+				<td><a href="#Table_NamedPlaceP">NamedPlaceP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_NamedPlaceL">NamedPlaceL</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_NamedPlaceS">NamedPlaceS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType_locale</td>
-	<td width="8%">The locale of localType</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">localId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">namespace of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">versionId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type_href</td>
-	<td width="8%">URI from the INSPIRE code list register - NamedPlaceTypeValue <a href="https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue">https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue</a></td>
-	<td width="8%"><a href="#DomainNamedPlaceTypeValue">NamedPlaceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_NamedPlaceP">NamedPlaceP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_NamedPlaceP">NamedPlaceP</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_NamedPlaceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_NamedPlaceP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{4EE543EF-5662-4F4A-988E-C0025A308D9E}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassNamedPlaceP"/>
-	<p><strong>NamedPlaceP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceP</td>
+				<td id="Table_NamedPlaceP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_NamedPlaceP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_NamedPlaceP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceP</td>
+				<td id="Table_NamedPlaceP-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_NamedPlaceP-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_NamedPlaceP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_NamedPlaceP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_leastDetailedViewingResolution">leastDetailedViewingResolution</td>
+				<td>leastDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is &quot;voidable&quot; for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.</td>
+				<td>leastDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_localType">localType</td>
+				<td>localType</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.</td>
+				<td>localType{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_localType_locale">localType_locale</td>
+				<td>localType_locale</td>
+				<td>String</td>
+				<td>The locale of localType</td>
+				<td>localType{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_mostDetailedViewingResolution">mostDetailedViewingResolution</td>
+				<td>mostDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.</td>
+				<td>mostDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_language">name_1_language</td>
+				<td>name_1_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_nativeness_href">name_1_nativeness_href</td>
+				<td>name_1_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_nativeness">name_1_nativeness</td>
+				<td>name_1_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_nameStatus_href">name_1_nameStatus_href</td>
+				<td>name_1_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_nameStatus">name_1_nameStatus</td>
+				<td>name_1_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_sourceOfName">name_1_sourceOfName</td>
+				<td>name_1_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_spelling_text">name_1_spelling_text</td>
+				<td>name_1_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_spelling_script">name_1_spelling_script</td>
+				<td>name_1_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_grammaticalGender_href">name_1_grammaticalGender_href</td>
+				<td>name_1_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_grammaticalGender">name_1_grammaticalGender</td>
+				<td>name_1_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_grammaticalNumber_href">name_1_grammaticalNumber_href</td>
+				<td>name_1_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_1_grammaticalNumber">name_1_grammaticalNumber</td>
+				<td>name_1_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_language">name_2_language</td>
+				<td>name_2_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_nativeness_href">name_2_nativeness_href</td>
+				<td>name_2_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_nativeness">name_2_nativeness</td>
+				<td>name_2_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_nameStatus_href">name_2_nameStatus_href</td>
+				<td>name_2_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_nameStatus">name_2_nameStatus</td>
+				<td>name_2_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_sourceOfName">name_2_sourceOfName</td>
+				<td>name_2_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_spelling_text">name_2_spelling_text</td>
+				<td>name_2_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_spelling_script">name_2_spelling_script</td>
+				<td>name_2_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_grammaticalGender_href">name_2_grammaticalGender_href</td>
+				<td>name_2_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_grammaticalGender">name_2_grammaticalGender</td>
+				<td>name_2_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_grammaticalNumber_href">name_2_grammaticalNumber_href</td>
+				<td>name_2_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_2_grammaticalNumber">name_2_grammaticalNumber</td>
+				<td>name_2_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_language">name_3_language</td>
+				<td>name_3_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_nativeness_href">name_3_nativeness_href</td>
+				<td>name_3_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_nativeness">name_3_nativeness</td>
+				<td>name_3_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_nameStatus_href">name_3_nameStatus_href</td>
+				<td>name_3_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_nameStatus">name_3_nameStatus</td>
+				<td>name_3_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_sourceOfName">name_3_sourceOfName</td>
+				<td>name_3_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_spelling_text">name_3_spelling_text</td>
+				<td>name_3_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_spelling_script">name_3_spelling_script</td>
+				<td>name_3_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_grammaticalGender_href">name_3_grammaticalGender_href</td>
+				<td>name_3_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_grammaticalGender">name_3_grammaticalGender</td>
+				<td>name_3_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_grammaticalNumber_href">name_3_grammaticalNumber_href</td>
+				<td>name_3_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_name_3_grammaticalNumber">name_3_grammaticalNumber</td>
+				<td>name_3_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_relatedSpatialObject_localId">relatedSpatialObject_localId</td>
+				<td>relatedSpatialObject_localId</td>
+				<td>String</td>
+				<td>localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_relatedSpatialObject_namespace">relatedSpatialObject_namespace</td>
+				<td>relatedSpatialObject_namespace</td>
+				<td>String</td>
+				<td>namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_relatedSpatialObject_versionId">relatedSpatialObject_versionId</td>
+				<td>relatedSpatialObject_versionId</td>
+				<td>String</td>
+				<td>versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_type_href">type_href</td>
+				<td>type_href</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist</td>
+				<td>type{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Field_type">type</td>
+				<td>type</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s).<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute &#x27;relatedSpatialObject&#x27;. More precisely, if the attribute &#x27;relatedSpatialObject&#x27; is filled in, the attribute &#x27;type&#x27; should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute &#x27;relatedSpatialObject&#x27;, it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.</td>
+				<td>type{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceP</td>
+				<td id="Table_NamedPlaceP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceP-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_NamedPlaceL">NamedPlaceL</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_NamedPlaceL">NamedPlaceL</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType_locale</td>
-	<td width="8%">The locale of localType</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">localId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">namespace of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">versionId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type_href</td>
-	<td width="8%">URI from the INSPIRE code list register - NamedPlaceTypeValue <a href="https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue">https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue</a></td>
-	<td width="8%"><a href="#DomainNamedPlaceTypeValue">NamedPlaceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_NamedPlaceL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_NamedPlaceL-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{05A1C493-749F-4EAB-922B-06257AFE23BF}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_leastDetailedViewingResolution">leastDetailedViewingResolution</td>
+				<td>leastDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is &quot;voidable&quot; for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.</td>
+				<td>leastDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_localType">localType</td>
+				<td>localType</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.</td>
+				<td>localType{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_localType_locale">localType_locale</td>
+				<td>localType_locale</td>
+				<td>String</td>
+				<td>The locale of localType</td>
+				<td>localType{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_mostDetailedViewingResolution">mostDetailedViewingResolution</td>
+				<td>mostDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.</td>
+				<td>mostDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_language">name_1_language</td>
+				<td>name_1_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_nativeness_href">name_1_nativeness_href</td>
+				<td>name_1_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_nativeness">name_1_nativeness</td>
+				<td>name_1_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_nameStatus_href">name_1_nameStatus_href</td>
+				<td>name_1_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_nameStatus">name_1_nameStatus</td>
+				<td>name_1_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_sourceOfName">name_1_sourceOfName</td>
+				<td>name_1_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_spelling_text">name_1_spelling_text</td>
+				<td>name_1_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_spelling_script">name_1_spelling_script</td>
+				<td>name_1_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_grammaticalGender_href">name_1_grammaticalGender_href</td>
+				<td>name_1_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_grammaticalGender">name_1_grammaticalGender</td>
+				<td>name_1_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_grammaticalNumber_href">name_1_grammaticalNumber_href</td>
+				<td>name_1_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_1_grammaticalNumber">name_1_grammaticalNumber</td>
+				<td>name_1_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_language">name_2_language</td>
+				<td>name_2_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_nativeness_href">name_2_nativeness_href</td>
+				<td>name_2_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_nativeness">name_2_nativeness</td>
+				<td>name_2_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_nameStatus_href">name_2_nameStatus_href</td>
+				<td>name_2_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_nameStatus">name_2_nameStatus</td>
+				<td>name_2_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_sourceOfName">name_2_sourceOfName</td>
+				<td>name_2_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_spelling_text">name_2_spelling_text</td>
+				<td>name_2_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_spelling_script">name_2_spelling_script</td>
+				<td>name_2_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_grammaticalGender_href">name_2_grammaticalGender_href</td>
+				<td>name_2_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_grammaticalGender">name_2_grammaticalGender</td>
+				<td>name_2_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_grammaticalNumber_href">name_2_grammaticalNumber_href</td>
+				<td>name_2_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_2_grammaticalNumber">name_2_grammaticalNumber</td>
+				<td>name_2_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_language">name_3_language</td>
+				<td>name_3_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_nativeness_href">name_3_nativeness_href</td>
+				<td>name_3_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_nativeness">name_3_nativeness</td>
+				<td>name_3_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_nameStatus_href">name_3_nameStatus_href</td>
+				<td>name_3_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_nameStatus">name_3_nameStatus</td>
+				<td>name_3_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_sourceOfName">name_3_sourceOfName</td>
+				<td>name_3_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_spelling_text">name_3_spelling_text</td>
+				<td>name_3_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_spelling_script">name_3_spelling_script</td>
+				<td>name_3_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_grammaticalGender_href">name_3_grammaticalGender_href</td>
+				<td>name_3_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_grammaticalGender">name_3_grammaticalGender</td>
+				<td>name_3_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_grammaticalNumber_href">name_3_grammaticalNumber_href</td>
+				<td>name_3_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_name_3_grammaticalNumber">name_3_grammaticalNumber</td>
+				<td>name_3_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_relatedSpatialObject_localId">relatedSpatialObject_localId</td>
+				<td>relatedSpatialObject_localId</td>
+				<td>String</td>
+				<td>localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_relatedSpatialObject_namespace">relatedSpatialObject_namespace</td>
+				<td>relatedSpatialObject_namespace</td>
+				<td>String</td>
+				<td>namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_relatedSpatialObject_versionId">relatedSpatialObject_versionId</td>
+				<td>relatedSpatialObject_versionId</td>
+				<td>String</td>
+				<td>versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_type_href">type_href</td>
+				<td>type_href</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist</td>
+				<td>type{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Field_type">type</td>
+				<td>type</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s).<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute &#x27;relatedSpatialObject&#x27;. More precisely, if the attribute &#x27;relatedSpatialObject&#x27; is filled in, the attribute &#x27;type&#x27; should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute &#x27;relatedSpatialObject&#x27;, it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.</td>
+				<td>type{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_NamedPlaceL-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceL-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceL-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_NamedPlaceS">NamedPlaceS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_NamedPlaceS">NamedPlaceS</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_NamedPlaceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_NamedPlaceS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{9FF51306-F10B-4EED-BAC3-7B98195C8150}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_leastDetailedViewingResolution">leastDetailedViewingResolution</td>
+				<td>leastDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is &quot;voidable&quot; for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.</td>
+				<td>leastDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_localType">localType</td>
+				<td>localType</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.</td>
+				<td>localType{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_localType_locale">localType_locale</td>
+				<td>localType_locale</td>
+				<td>String</td>
+				<td>The locale of localType</td>
+				<td>localType{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_mostDetailedViewingResolution">mostDetailedViewingResolution</td>
+				<td>mostDetailedViewingResolution</td>
+				<td>Long Integer</td>
+				<td>Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.<br/><br/>NOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.</td>
+				<td>mostDetailedViewingResolution</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_language">name_1_language</td>
+				<td>name_1_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_nativeness_href">name_1_nativeness_href</td>
+				<td>name_1_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_nativeness">name_1_nativeness</td>
+				<td>name_1_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_nameStatus_href">name_1_nameStatus_href</td>
+				<td>name_1_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_nameStatus">name_1_nameStatus</td>
+				<td>name_1_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_sourceOfName">name_1_sourceOfName</td>
+				<td>name_1_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_spelling_text">name_1_spelling_text</td>
+				<td>name_1_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_spelling_script">name_1_spelling_script</td>
+				<td>name_1_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_grammaticalGender_href">name_1_grammaticalGender_href</td>
+				<td>name_1_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_grammaticalGender">name_1_grammaticalGender</td>
+				<td>name_1_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_grammaticalNumber_href">name_1_grammaticalNumber_href</td>
+				<td>name_1_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_1_grammaticalNumber">name_1_grammaticalNumber</td>
+				<td>name_1_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_language">name_2_language</td>
+				<td>name_2_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_nativeness_href">name_2_nativeness_href</td>
+				<td>name_2_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_nativeness">name_2_nativeness</td>
+				<td>name_2_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_nameStatus_href">name_2_nameStatus_href</td>
+				<td>name_2_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_nameStatus">name_2_nameStatus</td>
+				<td>name_2_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_sourceOfName">name_2_sourceOfName</td>
+				<td>name_2_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_spelling_text">name_2_spelling_text</td>
+				<td>name_2_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_spelling_script">name_2_spelling_script</td>
+				<td>name_2_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_grammaticalGender_href">name_2_grammaticalGender_href</td>
+				<td>name_2_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_grammaticalGender">name_2_grammaticalGender</td>
+				<td>name_2_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_grammaticalNumber_href">name_2_grammaticalNumber_href</td>
+				<td>name_2_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_2_grammaticalNumber">name_2_grammaticalNumber</td>
+				<td>name_2_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_language">name_3_language</td>
+				<td>name_3_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.GeographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_nativeness_href">name_3_nativeness_href</td>
+				<td>name_3_nativeness_href</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_nativeness">name_3_nativeness</td>
+				<td>name_3_nativeness</td>
+				<td>String</td>
+				<td>Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
+				<td>name{}.GeographicalName.nativeness.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_nameStatus_href">name_3_nameStatus_href</td>
+				<td>name_3_nameStatus_href</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_nameStatus">name_3_nameStatus</td>
+				<td>name_3_nameStatus</td>
+				<td>String</td>
+				<td>Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.<br/><br/>NOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.</td>
+				<td>name{}.GeographicalName.nameStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_sourceOfName">name_3_sourceOfName</td>
+				<td>name_3_sourceOfName</td>
+				<td>String</td>
+				<td>Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.<br/><br/>EXAMPLES Gazetteer, geographical names data set.</td>
+				<td>name{}.GeographicalName.sourceOfName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_spelling_text">name_3_spelling_text</td>
+				<td>name_3_spelling_text</td>
+				<td>String</td>
+				<td>Way the name is written.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.text</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_spelling_script">name_3_spelling_script</td>
+				<td>name_3_spelling_script</td>
+				<td>String</td>
+				<td>Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.<br/><br/>SOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are &quot;Latn&quot;, &quot;Cyrl&quot; and &quot;Grek&quot;, respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.</td>
+				<td>name{}.GeographicalName.spelling{}.SpellingOfName.script</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_grammaticalGender_href">name_3_grammaticalGender_href</td>
+				<td>name_3_grammaticalGender_href</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_grammaticalGender">name_3_grammaticalGender</td>
+				<td>name_3_grammaticalGender</td>
+				<td>String</td>
+				<td>Class of nouns reflected in the behaviour of associated words.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalGender.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_grammaticalNumber_href">name_3_grammaticalNumber_href</td>
+				<td>name_3_grammaticalNumber_href</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_name_3_grammaticalNumber">name_3_grammaticalNumber</td>
+				<td>name_3_grammaticalNumber</td>
+				<td>String</td>
+				<td>Grammatical category of nouns that expresses count distinctions.<br/><br/>NOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .</td>
+				<td>name{}.GeographicalName.grammaticalNumber.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_relatedSpatialObject_localId">relatedSpatialObject_localId</td>
+				<td>relatedSpatialObject_localId</td>
+				<td>String</td>
+				<td>localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_relatedSpatialObject_namespace">relatedSpatialObject_namespace</td>
+				<td>relatedSpatialObject_namespace</td>
+				<td>String</td>
+				<td>namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_relatedSpatialObject_versionId">relatedSpatialObject_versionId</td>
+				<td>relatedSpatialObject_versionId</td>
+				<td>String</td>
+				<td>versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
+				<td>relatedSpatialObject{}.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_type_href">type_href</td>
+				<td>type_href</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist</td>
+				<td>type{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Field_type">type</td>
+				<td>type</td>
+				<td>String</td>
+				<td>Characterisation of the kind of entity designated by geographical name(s).<br/><br/>SOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute &#x27;relatedSpatialObject&#x27;. More precisely, if the attribute &#x27;relatedSpatialObject&#x27; is filled in, the attribute &#x27;type&#x27; should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute &#x27;relatedSpatialObject&#x27;, it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.</td>
+				<td>type{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_NamedPlaceS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_NamedPlaceS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_NamedPlaceS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassNamedPlaceS"/>
-	<p><strong>NamedPlaceS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceS</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">leastDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">localType_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">localType_locale</td>
-	<td width="8%">The locale of localType</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">mostDetailedViewingResolution</td>
-	<td width="8%">Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_localId</td>
-	<td width="8%">localId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_namespace</td>
-	<td width="8%">namespace of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">relatedSpatialObject_versionId</td>
-	<td width="8%">versionId of  the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type</td>
-	<td width="8%">Characterisation of the kind of entity designated by geographical name(s).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">type_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">type_href</td>
-	<td width="8%">URI from the INSPIRE code list register - NamedPlaceTypeValue <a href="https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue">https://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue</a></td>
-	<td width="8%"><a href="#DomainNamedPlaceTypeValue">NamedPlaceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	<p><hr/><a name="TableNamedPlace_name"/>
-	<p><strong>NamedPlace_name - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">grammaticalGender</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">grammaticalGender</td>
-	<td width="8%">Class of nouns reflected in the behaviour of associated words.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">grammaticalGender_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">grammaticalGender_href</td>
-	<td width="8%">URI from the INSPIRE code list register - GrammaticalGenderValue <a href="https://inspire.ec.europa.eu/codelist/GrammaticalGenderValue">https://inspire.ec.europa.eu/codelist/GrammaticalGenderValue</a></td>
-	<td width="8%"><a href="#DomainGrammaticalGenderValue">GrammaticalGenderValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">grammaticalNumber</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">grammaticalNumber</td>
-	<td width="8%">Grammatical category of nouns that expresses count distinctions.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">grammaticalNumber_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">grammaticalNumber_href</td>
-	<td width="8%">URI from the INSPIRE code list register - GrammaticalNumberValue <a href="https://inspire.ec.europa.eu/codelist/GrammaticalNumberValue">https://inspire.ec.europa.eu/codelist/GrammaticalNumberValue</a></td>
-	<td width="8%"><a href="#DomainGrammaticalNumberValue">GrammaticalNumberValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">language</td>
-	<td width="8%">Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nameStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nameStatus</td>
-	<td width="8%">Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nameStatus_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nameStatus_href</td>
-	<td width="8%">URI from the INSPIRE code list register - NameStatusValue <a href="https://inspire.ec.europa.eu/codelist/NameStatusValue">https://inspire.ec.europa.eu/codelist/NameStatusValue</a></td>
-	<td width="8%"><a href="#DomainNameStatusValue">NameStatusValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nativeness</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nativeness</td>
-	<td width="8%">Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nativeness_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nativeness_href</td>
-	<td width="8%">URI from the INSPIRE code list register - NativenessValue <a href="https://inspire.ec.europa.eu/codelist/NativenessValue">https://inspire.ec.europa.eu/codelist/NativenessValue</a></td>
-	<td width="8%"><a href="#DomainNativenessValue">NativenessValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">pronunciationIPA</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">pronunciationIPA</td>
-	<td width="8%">Proper, correct or standard (standard within the linguistic community concerned) pronunciation of a name, expressed in International Phonetic Alphabet (IPA).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">pronunciationSoundLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">pronunciationSoundLink</td>
-	<td width="8%">Proper, correct or standard (standard within the linguistic community concerned) pronunciation of a name, expressed by a link to any sound file.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Name of the named place.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">sourceOfName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">sourceOfName</td>
-	<td width="8%">Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">spelling_script</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">spelling_script</td>
-	<td width="8%">Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">spelling_text</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">spelling_text</td>
-	<td width="8%">Way the name is written.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">spelling_transliterationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">spelling_transliterationScheme</td>
-	<td width="8%">Method used for the names conversion between different scripts.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p>
-
-    <p><hr/><a name="RelationshipClassRelNPL_NP_name"/>
-	<p><strong>RelNPL_NP_name - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelNPL_NP_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceL</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelNPL_NP_name</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">NamedPlaceL</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">NamedPlace_name</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelNPP_NP_name"/>
-	<p><strong>RelNPP_NP_name - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelNPP_NP_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceP</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelNPP_NP_name</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">NamedPlaceP</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">NamedPlace_name</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelNPS_NP_name"/>
-	<p><strong>RelNPS_NP_name - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelNPS_NP_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlace_name</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceS</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelNPS_NP_name</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">NamedPlaceS</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">NamedPlace_name</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p>
-	
-    <p>
-    <hr/><a name="DomainNativenessValue"/>
-	<p><strong>NativenessValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">NativenessValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NativenessValue/endonym</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NativenessValue/endonym</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NativenessValue/exonym</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NativenessValue/exonym</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/hydrography</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/hydrography</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainNamedPlaceTypeValue"/>
-	<p><strong>NamedPlaceTypeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">NamedPlaceTypeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/administrativeUnit</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/administrativeUnit</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/building</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/building</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/hydrography</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/hydrography</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainGrammaticalGenderValue"/>
-	<p><strong>GrammaticalGenderValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">GrammaticalGenderValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/common</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/common</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/feminine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/feminine</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/masculine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/masculine</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/neuter</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalGenderValue/neuter</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainNameStatusValue"/>
-	<p><strong>NameStatusValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">NameStatusValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/historical</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/historical</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/official</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/official</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/standardised</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NameStatusValue/standardised</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainGrammaticalNumberValue"/>
-	<p><strong>GrammaticalNumberValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">GrammaticalNumberValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/dual</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/dual</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/plural</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/plural</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/singular</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/GrammaticalNumberValue/singular</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landcover</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/landform</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/other</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/populatedPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/protectedSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NamedPlaceTypeValue/transportNetwork</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

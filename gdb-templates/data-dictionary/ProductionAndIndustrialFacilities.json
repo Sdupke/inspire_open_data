@@ -1,0 +1,1770 @@
+{
+  "dateExported": "2026-09-02T14:40:01",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\ProductionAndIndustrialFacilities.gdb",
+  "name": "ProductionAndIndustrialFacilities.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\ProductionFacilityP",
+      "name": "ProductionFacilityP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Thematic identifier to uniquely identify the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Descriptive name of the “Activity Complex”.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "function_1_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_1_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_1_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_1_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "function_2_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_2_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_2_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_2_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "function_3_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_3_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_3_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_3_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the activity complex started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the activity complex no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.\n\nNOTE This date is recorded primarily for those systems which \"close\" an entry in the spatial data set in the event of an attribute change.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "riverBasinDistrict_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "riverBasinDistrict_href",
+            "description": "Code identifier and/or name assigned to the basin district of a watercourse.\n\nNOTE Information required (not registered in the Hydrography Theme) according to Article 3(1) of Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 establishing a framework for Community action in the field of water policy (OJ L 327, 22.12.2000, p. 1). Directive as amended by Decision No 2455/2001/EC (OJ L 331, 15.12.2001, p. 1). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "riverBasinDistrict.xlink_href"
+          },
+          {
+            "name": "riverBasinDistrict",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "riverBasinDistrict",
+            "description": "Code identifier and/or name assigned to the basin district of a watercourse.\n\nNOTE Information required (not registered in the Hydrography Theme) according to Article 3(1) of Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 establishing a framework for Community action in the field of water policy (OJ L 327, 22.12.2000, p. 1). Directive as amended by Decision No 2455/2001/EC (OJ L 331, 15.12.2001, p. 1).",
+            "inspireSourcePath": "riverBasinDistrict.xlink_title"
+          },
+          {
+            "name": "status_statusType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType_href",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_href"
+          },
+          {
+            "name": "status_statusType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_title"
+          },
+          {
+            "name": "status_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_description",
+            "description": "Descriptive statement about the declared status.",
+            "inspireSourcePath": "status{}.StatusType.description"
+          },
+          {
+            "name": "status_validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validFrom",
+            "description": "The starting time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validFrom"
+          },
+          {
+            "name": "status_validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validTo",
+            "description": "The ending time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validTo"
+          },
+          {
+            "name": "hostingSite",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hostingSite",
+            "description": "featureId of the hosting ProductionSite",
+            "inspireSourcePath": "hostingSite.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{19FFCF61-5348-45F2-A5E3-904DD52D6661}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ProductionFacilityS",
+      "name": "ProductionFacilityS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Thematic identifier to uniquely identify the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Descriptive name of the “Activity Complex”.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "function_1_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_1_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_1_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_1_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_1_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "function_2_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_2_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_2_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_2_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_2_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "function_3_activity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_activity_href",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE]. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_href"
+          },
+          {
+            "name": "function_3_activity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_activity",
+            "description": "Categorized description of individual or organized set of technically related processes that are carried out by a economical unit, private or public, profit or non profit character.\n\nNOTE The Activity described as part of the Function for “Activity Complex” should be recorded using a controlled vocabulary where a particular controlled vocabulary is in use within a given context, such as SIC codes in the UK, it is acceptable to use these, however, the preferred choice for European interoperability is whenever possible NACE [NACE].",
+            "inspireSourcePath": "function{}.Function.activity{}.xlink_title"
+          },
+          {
+            "name": "function_3_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_description",
+            "description": "A more detailed description of the function.",
+            "inspireSourcePath": "function{}.Function.description"
+          },
+          {
+            "name": "function_3_description_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "function_3_description_locale",
+            "description": "A more detailed description of the function. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "function{}.Function.description.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the activity complex started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the activity complex no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.\n\nNOTE This date is recorded primarily for those systems which \"close\" an entry in the spatial data set in the event of an attribute change.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "riverBasinDistrict_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "riverBasinDistrict_href",
+            "description": "Code identifier and/or name assigned to the basin district of a watercourse.\n\nNOTE Information required (not registered in the Hydrography Theme) according to Article 3(1) of Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 establishing a framework for Community action in the field of water policy (OJ L 327, 22.12.2000, p. 1). Directive as amended by Decision No 2455/2001/EC (OJ L 331, 15.12.2001, p. 1). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "riverBasinDistrict.xlink_href"
+          },
+          {
+            "name": "riverBasinDistrict",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "riverBasinDistrict",
+            "description": "Code identifier and/or name assigned to the basin district of a watercourse.\n\nNOTE Information required (not registered in the Hydrography Theme) according to Article 3(1) of Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 establishing a framework for Community action in the field of water policy (OJ L 327, 22.12.2000, p. 1). Directive as amended by Decision No 2455/2001/EC (OJ L 331, 15.12.2001, p. 1).",
+            "inspireSourcePath": "riverBasinDistrict.xlink_title"
+          },
+          {
+            "name": "status_statusType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType_href",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_href"
+          },
+          {
+            "name": "status_statusType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_title"
+          },
+          {
+            "name": "status_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_description",
+            "description": "Descriptive statement about the declared status.",
+            "inspireSourcePath": "status{}.StatusType.description"
+          },
+          {
+            "name": "status_validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validFrom",
+            "description": "The starting time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validFrom"
+          },
+          {
+            "name": "status_validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validTo",
+            "description": "The ending time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validTo"
+          },
+          {
+            "name": "hostingSite",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hostingSite",
+            "description": "featureId of the hosting ProductionSite",
+            "inspireSourcePath": "hostingSite.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{70267125-189A-4FC8-932F-18C2D415136C}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ProductionInstallation",
+      "name": "ProductionInstallation",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Thematic identifier to uniquely identify the spatial object.",
+            "inspireSourcePath": "thematicId.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1",
+            "description": "Official denomination or proper or conventional name of the installation.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2",
+            "description": "Official denomination or proper or conventional name of the installation.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "description",
+            "description": "Descriptive statement about the installation.",
+            "inspireSourcePath": "description{}"
+          },
+          {
+            "name": "status_statusType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType_href",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_href"
+          },
+          {
+            "name": "status_statusType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_title"
+          },
+          {
+            "name": "status_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_description",
+            "description": "Descriptive statement about the declared status.",
+            "inspireSourcePath": "status{}.StatusType.description"
+          },
+          {
+            "name": "status_validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validFrom",
+            "description": "The starting time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validFrom"
+          },
+          {
+            "name": "status_validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validTo",
+            "description": "The ending time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validTo"
+          },
+          {
+            "name": "groupingFacility",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "groupingFacility",
+            "description": "featureId of the grouping ProductionFacility",
+            "inspireSourcePath": "groupingFacility.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{B5DB73C1-39C5-4A68-8B51-A34340842E9A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ProductionSite",
+      "name": "ProductionSite",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Thematic identifier to uniquely identify the spatial object.",
+            "inspireSourcePath": "thematicId.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "sitePlan_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "sitePlan{}.citationDate"
+          },
+          {
+            "name": "sitePlan_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "sitePlan{}.citationLink"
+          },
+          {
+            "name": "sitePlan_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "sitePlan{}.citationName"
+          },
+          {
+            "name": "sitePlan_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "sitePlan{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "sitePlan_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "sitePlan{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "sitePlan_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sitePlan_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "sitePlan{}.citationType"
+          },
+          {
+            "name": "name_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1",
+            "description": "Official denomination or proper or conventional name of the site.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2",
+            "description": "Official denomination or proper or conventional name of the site.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "description_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "description_1",
+            "description": "Descriptive statement about the site.",
+            "inspireSourcePath": "description{}"
+          },
+          {
+            "name": "description_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "description_2",
+            "description": "Descriptive statement about the site.",
+            "inspireSourcePath": "description{}"
+          },
+          {
+            "name": "status_statusType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType_href",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_href"
+          },
+          {
+            "name": "status_statusType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_statusType",
+            "description": "The state or condition of a technical component referring to a list of predefined potential values.\n\nThe reference values are holded in the ConditionOfFacilityValue code list.",
+            "inspireSourcePath": "status{}.StatusType.statusType.xlink_title"
+          },
+          {
+            "name": "status_description",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_description",
+            "description": "Descriptive statement about the declared status.",
+            "inspireSourcePath": "status{}.StatusType.description"
+          },
+          {
+            "name": "status_validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validFrom",
+            "description": "The starting time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validFrom"
+          },
+          {
+            "name": "status_validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_validTo",
+            "description": "The ending time of validity for a status type.\n\nA date gives values for year, month and day.",
+            "inspireSourcePath": "status{}.StatusType.validTo"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{A014BEAC-EF0F-4051-9A93-6925162F8736}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

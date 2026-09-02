@@ -1,0 +1,643 @@
+{
+  "dateExported": "2026-09-02T14:39:33",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\Addresses.gdb",
+  "name": "Addresses.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\Address",
+      "name": "Address",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "alternativeIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "alternativeIdentifier",
+            "description": "External, thematic identifier of the address spatial object, which enables interoperability with existing legacy systems or applications.\n\nNOTE 1 Compared with the proper identifier of the address, the alternative identifier is not necessarily persistent in the lifetime of the address spatial object. Likewise it is usually not globally unique and in general does not include information on the version of the address spatial object. NOTE 2 Often alternative address identifiers are composed by a set of codes that, e.g., identify the region and the municipality, the thoroughfare name and the address number. These alternative identifiers will not remain persistent e.g. in the case of the merging of two municipalities. EXAMPLE In Denmark many legacy systems (e.g. in the Statistics Denmark or the Central Business Register) uses as address identification the three digit municipality code plus the four character street name code plus the address number.",
+            "inspireSourcePath": "alternativeIdentifier"
+          },
+          {
+            "name": "position_specification_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "position_specification_href",
+            "description": "URI from the INSPIRE code list register - GeometrySpecificationValue https://inspire.ec.europa.eu/codelist/GeometrySpecificationValue",
+            "inspireSourcePath": "position{}.GeographicPosition.specification.xlink_href"
+          },
+          {
+            "name": "position_specification",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "position_specification",
+            "description": "Information defining the specification used to create or derive this geographic position of the address.",
+            "inspireSourcePath": "position{}.GeographicPosition.specification.xlink_title"
+          },
+          {
+            "name": "position_method_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "position_method_href",
+            "description": "URI from the INSPIRE code list register - GeometryMethodValue https://inspire.ec.europa.eu/codelist/GeometryMethodValue",
+            "inspireSourcePath": "position{}.GeographicPosition.method.xlink_href"
+          },
+          {
+            "name": "position_method",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "position_method",
+            "description": "Description of how and by whom the geographic position of the address was created or derived.\n\nNOTE The geographic position could be created manually by the address authority itself, by an independent party (e.g. by field surveying or digitizing of paper maps) or it could be derived automatically from the addressable object or from other Inspire features.",
+            "inspireSourcePath": "position{}.GeographicPosition.method.xlink_title"
+          },
+          {
+            "name": "status_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_href",
+            "description": "URI from the INSPIRE code list register - StatusValue https://inspire.ec.europa.eu/codelist/StatusValue",
+            "inspireSourcePath": "status.xlink_href"
+          },
+          {
+            "name": "status",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status",
+            "description": "Validity of the address component within the life-cycle (version) of the address component spatial object.",
+            "inspireSourcePath": "status.xlink_title"
+          },
+          {
+            "name": "ld_addressNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_addressNumber",
+            "description": "Address identifier composed only by numbers.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.addressNumber"
+          },
+          {
+            "name": "ld_addressNumberExtension",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_addressNumberExtension",
+            "description": "Address identifier composed only by numbers.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.addressNumberExtension"
+          },
+          {
+            "name": "ld_addressNumber2ndExtension",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_addressNumber2ndExtension",
+            "description": "Second extension to the address number.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.addressNumber2ndExtension"
+          },
+          {
+            "name": "ld_addressIdentifierGeneral",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_addressIdentifierGeneral",
+            "description": "Address identifier composed by numbers and/or characters.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.addressIdentifierGeneral"
+          },
+          {
+            "name": "ld_unitIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_unitIdentifier",
+            "description": "Identifier of a door, dwelling, suite or room inside a building.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.unitIdentifier"
+          },
+          {
+            "name": "ld_buildingIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_buildingIdentifier",
+            "description": "Building identifier composed by numbers and/or characters.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.buildingIdentifier"
+          },
+          {
+            "name": "ld_buildingIdentifierPrefix",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_buildingIdentifierPrefix",
+            "description": "Prefix to the building number.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.buildingIdentifierPrefix"
+          },
+          {
+            "name": "ld_cornerAddress1stIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_cornerAddress1stIdentifier",
+            "description": "Address identifier related to the primary thoroughfare name in a corner address.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.cornerAddress1stIdentifier"
+          },
+          {
+            "name": "ld_cornerAddress2ndIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_cornerAddress2ndIdentifier",
+            "description": "Address identifier related to the secondary thoroughfare name in a corner address.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.cornerAddress2ndIdentifier"
+          },
+          {
+            "name": "ld_entranceDoorIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_entranceDoorIdentifier",
+            "description": "Identifier for an entrance door, entrance gate, or covered entranceway.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.entranceDoorIdentifier"
+          },
+          {
+            "name": "ld_floorIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_floorIdentifier",
+            "description": "Identifier of a floor or level inside a building.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.floorIdentifier"
+          },
+          {
+            "name": "ld_kilometrePoint",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_kilometrePoint",
+            "description": "A mark on a road whose number identifies the existing distance between the origin point of the road and that mark, measured along the road.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.kilometrePoint"
+          },
+          {
+            "name": "ld_postalDeliveryIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_postalDeliveryIdentifier",
+            "description": "Identifier of a postal delivery point.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.postalDeliveryIdentifier"
+          },
+          {
+            "name": "ld_staircaseIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ld_staircaseIdentifier",
+            "description": "Identifier for a staircase, normally inside a building.",
+            "inspireSourcePath": "locator{}.AddressLocator.designator.staircaseIdentifier"
+          },
+          {
+            "name": "locator_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "locator_name",
+            "description": "The identifying part of the locator name.\n\nNOTE 1 The data type allows names in different languages and scripts as well as inclusion of alternative name, alternative spellings, historical name and exonyms. NOTE 2 The locator name could be the name of the property or complex, of the building or part of the building (e.g. a wing), or it could be the name of a room or similar inside the building. NOTE 3 The locator name sometimes refer to the name of the family or business entity which at present or in the past has owned or occupied the property or building; although this is the case the locator name must not be confused with the name of the addressee(s). NOTE 4 As locator name it is also possible to use a descriptive text that allows a user to identify the property in question. EXAMPLE 1 The \"Radford Mill Farm\" in Timsbury, Bath, UK; The allotment house area \"Brumleby\" in Copenhagen, Denmark, the university campus \"Cité Universitaire\", in Paris, France. EXAMPLE 2 \"Millers House\" in Stromness, Orkney Isles, UK; \"Ulla's Pension\" in Niederfell, Rheinland-Pfalz, Germany. EXAMPLE 3 \"Multi-storey car park at Southampton Magistrates Courts\" in Southampton, UK.",
+            "inspireSourcePath": "locator{}.AddressLocator.name{}.LocatorName.name{}"
+          },
+          {
+            "name": "locator_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "locator_level_href",
+            "description": "URI from the INSPIRE code list register - LocatorLevelValue https://inspire.ec.europa.eu/codelist/LocatorLevelValue",
+            "inspireSourcePath": "locator{}.AddressLocator.level.xlink_href"
+          },
+          {
+            "name": "locator_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "locator_level",
+            "description": "The level to which the locator refers.",
+            "inspireSourcePath": "locator{}.AddressLocator.level.xlink_title"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "Date and time of which this version of the address was or will be valid in the real world.\n\nNOTE This date and time can be set in the future for situations where an address or a version of an address has been decided by the appropriate authority to take effect for a future date.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "Date and time at which this version of the address ceased or will cease to exist in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.\n\nNOTE This date is recorded primarily for those systems which \"close\" an entry in the spatial data set in the event of an attribute change.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "parentAddress",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "parentAddress",
+            "description": "The main (parent) address with which this (sub) address is tightly connected.\n\nNOTE 1 The relationship between a set of subaddresses and the main address most often means that the sub addresses use the same locator and address components (for example , thoroughfare name, address area, post code) as the parent address. For each sub address additional address locators are then included for identification, like e.g. flat number, floor identifier, door number. NOTE 2 In some countries several levels of parent-, sub- and sub-sub-addresses exist. In other countries the concept of parent addresses does not exist; all addresses are thus of the same level. EXAMPLE 1 In a Spanish city the address \"Calle Gran Vía 8\" is a parent address where the locator \"8\" represents the building. In the building, the sub address \"Calle Gran Via 8, door 3\" represents a sub-address, while the more detailed sub-sub address \"Calle Gran Via 8, door 3, staircase A, floor 5, dwelling 1\" represents the address of a specific dwelling. EXAMPLE 2 In Denmark the legislation on addresses define two types of addresses: the parent \"access level\" and the sub \"unit level\". In the city of Copenhagen \"Wildersgade 60A\" is a parent access address that represents a specific entrance to a building. Inside the entrance, subaddresses using floor and door designators identifies the individual dwellings like e.g. \"Wildersgade 60A, 1st floor, left door\". EXAMPLE 3 In The Netherlands only one level of addresses exists.",
+            "inspireSourcePath": "parentAddress.xlink_href"
+          },
+          {
+            "name": "building_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "building_href",
+            "description": "Building that the address is assigned to or associated with.\n\nNOTE An address could potentially have an association to zero, one or several buildings. Also it is possible (but this is not expressed in this application schema) that several addresses are associated to a single building. EXAMPLE In Praha, The Czech Republic, the address designated \"NaPankráci 1690/125\" is associated to a specific building in the street, in this case the building with number 1690 in the district (cz: cast obce) \"Nusle\". — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "building{}.xlink_href"
+          },
+          {
+            "name": "AddressAreaName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AddressAreaName",
+            "description": "An address component which represents the name of a geographic area or locality that groups a number of addressable objects for addressing purposes, without being an administrative unit.\n\nNOTE 1 In some countries and regions an address area is a true subdivision of an administrative unit (most often a municipality), so that every address area is fully inside the municipality and so that every part of the municipality is within an address area. In other countries, the concept of address area names is less strict and based on local tradition or specific needs. NOTE 2 In some situations an address area name is not required to obtain unambiguousness; instead the purpose is to make the complete address more informative and descriptive, adding a well known place name (e.g. of a village or community) to the address. This is particularly useful if the municipality or post code covers a large area. EXAMPLE 1 In Sweden a \"Kommundel\" (en: Municipal sub division) is a type of address area names that ensures that street names are unique within the sub division. EXAMPLE 2 In Spain an \"Entidad de población\" (en: population entity) has the same function. It is the general address area which depending on its characteristics can be classified as \"Entidad Singular\" (en: singular entity) or \"Entidad Colectiva\" (en: collective entity). Moreover, according to the population distribution, these areas can contain one or several \"Núcleo de población\" (en: population core) and/or \"Población diseminada\" (en: scattered population). EXAMPLE 3 In Denmark \"Supplerende bynavn\" (en: Supplementary town name) is sometimes compulsory to ensure uniqueness of street names within the post code, sometimes it is just useful extra information, that makes the address more informative.",
+            "inspireSourcePath": "component{}.AddressAreaName"
+          },
+          {
+            "name": "AdminUnitName_1stOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_1stOrder",
+            "description": "Name of the Administrative Unit at the 1st level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_1stOrder"
+          },
+          {
+            "name": "AdminUnitName_2ndOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_2ndOrder",
+            "description": "Name of the Administrative Unit at the 2nd level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_2ndOrder"
+          },
+          {
+            "name": "AdminUnitName_3rdOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_3rdOrder",
+            "description": "Name of the Administrative Unit at the 3rd level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_3rdOrder"
+          },
+          {
+            "name": "AdminUnitName_4thOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_4thOrder",
+            "description": "Name of the Administrative Unit at the 4th level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_4thOrder"
+          },
+          {
+            "name": "AdminUnitName_5thOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_5thOrder",
+            "description": "Name of the Administrative Unit at the 5th level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_5thOrder"
+          },
+          {
+            "name": "AdminUnitName_6thOrder",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "AdminUnitName_6thOrder",
+            "description": "Name of the Administrative Unit at the 6th level in the national administrative hierarchy.",
+            "inspireSourcePath": "component{}.AdminUnitName_6thOrder"
+          },
+          {
+            "name": "PostalDescriptor",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "PostalDescriptor",
+            "description": "An address component which represents the identification of a subdivision of addresses and postal delivery points in a country, region or city for postal purposes.\n\nNOTE 1 The postal descriptor is specified by means of a post code and/or names of the associated post office, town or area. NOTE 2 In some countries post codes are seen as a proper geographic subdivision of the country, in other countries the post code is regarded only as an attribute that characterizes a (usually small) number of adjacent postal delivery points and addresses. NOTE 3 The postal descriptors are created and developed on the basis of postal requirements (e.g. efficient sorting, logistics, transport and distribution). Consequently, there is not often a tight relationship between the postal areas and administrative units in the same area. NOTE 4 The structure schema and formats of national postal descriptor systems are different. Sometimes (for example in the UK) the post code itself is the only information required for a valid address; in other situations both the post code and the associated name of post office or town is required. Sometimes there is a simple relationship between the code and the name; in other situations a set of postcodes are associated with a single post office or town. NOTE 5 In some countries like e.g. The Republic of Ireland, no post code system currently exists, therefore the postal descriptor is only represented by the name of the post town. EXAMPLE 1 In the UK the post code \"EC4M 7DR\" is sufficient, as a postal descriptor, while the related town name \"London\" is informative, but not necessary in the postal address. EXAMPLE 2 In Sweden all postcodes starting with \"80\" is related to the postal name \"Gävle\". Therefore in the postal descriptor \"802 74 Gävle\", the postcode \"802 74\" bears all postal necessary information, while the town name \"Gävle\" is extra information. EXAMPLE 3 In Denmark, outside the centre of Copenhagen, each postcode has a 1:1 relationship to one post name only: Postcode \"6372\" relates to the village \"Bylderup-Bov\". EXAMPLE 4 In Germany the lowest level of the Postal descriptor (the 5 digit Postleitzahl) often does not fall within an administrative unit (e.g. municipality). The Postleitzahl is handled completely independent from the hierarchal systematic of the addresses. In addition, some \"Postleitzahlen\" represent not a delivery area, but institutions with a big amount of post.",
+            "inspireSourcePath": "component{}.PostalDescriptor"
+          },
+          {
+            "name": "ThoroughfareName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ThoroughfareName",
+            "description": "Proper noun applied to thoroughfare.",
+            "inspireSourcePath": "component{}.ThoroughfareName"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{EDDA96E0-2223-480F-A6F0-BA3596586ECF}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

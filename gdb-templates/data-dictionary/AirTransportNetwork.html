@@ -1,2312 +1,3708 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20250228144324.0404202<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 8
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">0 Relationship
-			Classes</a><br/><a href="#Domains">8 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassAerodromeArea">AerodromeArea - FeatureClass</a><br/><a href="#FeatureClassAerodromeNode">AerodromeNode - FeatureClass</a><br/><a href="#FeatureClassAirRouteLink">AirRouteLink - FeatureClass</a><br/><a href="#FeatureClassAirspaceArea">AirspaceArea - FeatureClass</a><br/><a href="#FeatureClassRunwayArea">RunwayArea - FeatureClass</a><br/><a href="#FeatureClassRunwayCentrelinePoint">RunwayCentrelinePoint - FeatureClass</a><br/><a href="#FeatureClassTaxiwayArea">TaxiwayArea - FeatureClass</a><br/><a href="#FeatureClassTouchDownLiftOff">TouchDownLiftOff - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainAirRouteLinkClassValue">AirRouteLinkClassValue</a><br/><a href="#DomainAirRouteLinkClassValue_value">AirRouteLinkClassValue_value</a><br/><a href="#DomainAirspaceAreaTypeValue">AirspaceAreaTypeValue</a><br/><a href="#DomainAirspaceAreaTypeValue_value">AirspaceAreaTypeValue_value</a><br/><a href="#DomainPointRoleValue">PointRoleValue</a><br/><a href="#DomainPointRoleValue_value">PointRoleValue_value</a><br/><a href="#DomainRunwayTypeValue">RunwayTypeValue</a><br/><a href="#DomainRunwayTypeValue_value">RunwayTypeValue_value</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassAerodromeArea"/>
-	<p><strong>AerodromeArea - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AerodromeArea</td>
+				<td>Name</td>
+				<td id="Workspace_AirTransportNetwork.gdb">AirTransportNetwork.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AerodromeArea</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:35</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AerodromeArea</td>
+				<td><a href="#Table_AerodromeArea">AerodromeArea</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_AerodromeNode">AerodromeNode</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_AirRouteLink">AirRouteLink</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_AirspaceArea">AirspaceArea</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_RunwayArea">RunwayArea</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_RunwayCentrelinePoint">RunwayCentrelinePoint</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>8</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_TaxiwayArea">TaxiwayArea</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>9</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_TouchDownLiftOff">TouchDownLiftOff</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>11</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_AerodromeArea">AerodromeArea</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AerodromeArea">AerodromeArea</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AerodromeArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AerodromeArea-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{AE5B8A2A-8560-4833-B5B6-B502EE125D1D}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAerodromeNode"/>
-	<p><strong>AerodromeNode - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AerodromeNode</td>
+				<td id="Table_AerodromeArea-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
+				<td id="Table_AerodromeArea-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_AerodromeArea-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AerodromeNode</td>
+				<td id="Table_AerodromeArea-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AerodromeArea-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AerodromeArea-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AerodromeArea-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport area started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport area no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AerodromeNode</td>
+				<td id="Table_AerodromeArea-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AerodromeArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeArea-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AerodromeArea-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_AerodromeNode">AerodromeNode</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AerodromeNode">AerodromeNode</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">designatorIATA</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">designatorIATA</td>
-	<td width="8%">The three letter IATA designator of the aerodrome (airport/heliport).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">locationIndicatorICAO</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">locationIndicatorICAO</td>
-	<td width="8%">The four letter ICAO location indicator of the aerodrome (airport/heliport), as listed in ICAO DOC 7910.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">significantPoint</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">significantPoint</td>
-	<td width="8%">Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AerodromeNode-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AerodromeNode-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{5477CBF5-716B-4935-88C2-C1C080B81988}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AerodromeNode-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport node started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport node no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_significantPoint">significantPoint</td>
+				<td>significantPoint</td>
+				<td>Short Integer</td>
+				<td>Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
+				<td>significantPoint</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_designatorIATA">designatorIATA</td>
+				<td>designatorIATA</td>
+				<td>String</td>
+				<td>The three letter IATA designator of the aerodrome (airport/heliport).<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>designatorIATA</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Field_locationIndicatorICAO">locationIndicatorICAO</td>
+				<td>locationIndicatorICAO</td>
+				<td>String</td>
+				<td>The four letter ICAO location indicator of the aerodrome (airport/heliport), as listed in ICAO DOC 7910.<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>locationIndicatorICAO</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AerodromeNode-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AerodromeNode-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AerodromeNode-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AerodromeNode-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_AirRouteLink">AirRouteLink</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AirRouteLink">AirRouteLink</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AirRouteLink-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AirRouteLink-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{83764862-3AEB-4056-BCA5-0600455D8E5C}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AirRouteLink-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_fictitious">fictitious</td>
+				<td>fictitious</td>
+				<td>Short Integer</td>
+				<td>Indicator that the centreline geometry of the link is a straight line with no intermediate control points – unless the straight line represents the geography in the resolution of the data set appropriately. Value 0 indicates false, Value 1 indicates true.</td>
+				<td>fictitious</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_endNode">endNode</td>
+				<td>endNode</td>
+				<td>Long Integer</td>
+				<td>The featureId of the optional end node for this link.</td>
+				<td>endNode.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_startNode">startNode</td>
+				<td>startNode</td>
+				<td>Long Integer</td>
+				<td>The featureId of the optional start node for this link.</td>
+				<td>startNode.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport link started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport link no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_airRouteLinkClass_href">airRouteLinkClass_href</td>
+				<td>airRouteLinkClass_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AirRouteLinkClassValue https://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue</td>
+				<td>airRouteLinkClass.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Field_airRouteLinkClass">airRouteLinkClass</td>
+				<td>airRouteLinkClass</td>
+				<td>String</td>
+				<td>The class or type of an air route link.</td>
+				<td>airRouteLinkClass.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AirRouteLink-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AirRouteLink-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AirRouteLink-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AirRouteLink-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_AirspaceArea">AirspaceArea</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AirspaceArea">AirspaceArea</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AirspaceArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AirspaceArea-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{B40BB9FD-EFEA-443F-A338-7C526EDEE181}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AirspaceArea-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport area started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport area no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_AirspaceAreaType_href">AirspaceAreaType_href</td>
+				<td>AirspaceAreaType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AirspaceAreaTypeValue https://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue</td>
+				<td>AirspaceAreaType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Field_AirspaceAreaType">AirspaceAreaType</td>
+				<td>AirspaceAreaType</td>
+				<td>String</td>
+				<td>A code indicating the general structure or characteristics of a particular airspace.</td>
+				<td>AirspaceAreaType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AirspaceArea-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AirspaceArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AirspaceArea-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AirspaceArea-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_RunwayArea">RunwayArea</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_RunwayArea">RunwayArea</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_RunwayArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_RunwayArea-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{006D5D31-46E1-4271-8FE9-35FCEF4A045E}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RunwayArea-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport area started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport area no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_designator">designator</td>
+				<td>designator</td>
+				<td>String</td>
+				<td>The full textual designator of the runway, used to uniquely identify it at an aerodrome/heliport which has more than one.<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>designator</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_runwayType_href">runwayType_href</td>
+				<td>runwayType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - RunwayTypeValue https://inspire.ec.europa.eu/codelist/RunwayTypeValue</td>
+				<td>runwayType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Field_runwayType">runwayType</td>
+				<td>runwayType</td>
+				<td>String</td>
+				<td>The type of runway, either runway for airplanes or final approach and take off area (FATO) for helicopters.<br/><br/>SOURCE Adapted from [AIXM5.0].</td>
+				<td>runwayType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RunwayArea-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_RunwayArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayArea-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_RunwayArea-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_RunwayCentrelinePoint">RunwayCentrelinePoint</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_RunwayCentrelinePoint">RunwayCentrelinePoint</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>8</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_RunwayCentrelinePoint-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_RunwayCentrelinePoint-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{6619AECF-F3B1-4273-8872-3991C86ABC6A}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport node started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport node no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_significantPoint">significantPoint</td>
+				<td>significantPoint</td>
+				<td>Short Integer</td>
+				<td>Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
+				<td>significantPoint</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_pointRole_href">pointRole_href</td>
+				<td>pointRole_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - PointRoleValue https://inspire.ec.europa.eu/codelist/PointRoleValue</td>
+				<td>pointRole.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Field_pointRole">pointRole</td>
+				<td>pointRole</td>
+				<td>String</td>
+				<td>The role of the point along the runway direction centreline.<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>pointRole.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_RunwayCentrelinePoint-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_RunwayCentrelinePoint-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_RunwayCentrelinePoint-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_TaxiwayArea">TaxiwayArea</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_TaxiwayArea">TaxiwayArea</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>9</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_TaxiwayArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_TaxiwayArea-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{69F30F64-A4CB-482F-A68F-62823A787C5F}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport area started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport area no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Field_designator">designator</td>
+				<td>designator</td>
+				<td>String</td>
+				<td>The textual designator of the taxiway.<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>designator</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_TaxiwayArea-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_TaxiwayArea-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_TaxiwayArea-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_TaxiwayArea-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_TouchDownLiftOff">TouchDownLiftOff</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_TouchDownLiftOff">TouchDownLiftOff</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>11</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_TouchDownLiftOff-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_TouchDownLiftOff-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{E0B5556B-4560-492A-A9A5-0890A892129B}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport node started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport node no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_significantPoint">significantPoint</td>
+				<td>significantPoint</td>
+				<td>Short Integer</td>
+				<td>Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
+				<td>significantPoint</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Field_designator">designator</td>
+				<td>designator</td>
+				<td>String</td>
+				<td>The textual designator of the touch down and lift-off area.<br/><br/>SOURCE [AIXM5.0].</td>
+				<td>designator</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_TouchDownLiftOff-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_TouchDownLiftOff-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_TouchDownLiftOff-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAirRouteLink"/>
-	<p><strong>AirRouteLink - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AirRouteLink</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AirRouteLink</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AirRouteLink</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">airRouteLinkClass</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">airRouteLinkClass</td>
-	<td width="8%">The class or type of an air route link.</td>
-	<td width="8%"><a href="#DomainAirRouteLinkClassValue_value">AirRouteLinkClassValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">airRouteLinkClass_href</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">airRouteLinkClass_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AirRouteLinkClassValue <a href="https://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue">https://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue</a></td>
-	<td width="8%"><a href="#DomainAirRouteLinkClassValue">AirRouteLinkClassValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endNode</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">endNode</td>
-	<td width="8%">The featureId of the optional end node for this link.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">fictitious</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">fictitious</td>
-	<td width="8%">Indicator that the centreline geometry of the link is a straight line with no intermediate control points – unless the straight line represents the geography in the resolution of the data set appropriately. Value 0 indicates false, Value 1 indicates true.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">startNode</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">startNode</td>
-	<td width="8%">The featureId of the optional start node for this link.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAirspaceArea"/>
-	<p><strong>AirspaceArea - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AirspaceArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AirspaceArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AirspaceArea</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">AirspaceAreaType</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">AirspaceAreaType</td>
-	<td width="8%">A code indicating the general structure or characteristics of a particular airspace.</td>
-	<td width="8%"><a href="#DomainAirspaceAreaTypeValue_value">AirspaceAreaTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">AirspaceAreaType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">AirspaceAreaType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AirspaceAreaTypeValue <a href="https://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue">https://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue</a></td>
-	<td width="8%"><a href="#DomainAirspaceAreaTypeValue">AirspaceAreaTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassRunwayArea"/>
-	<p><strong>RunwayArea - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RunwayArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">RunwayArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RunwayArea</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">designator</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">designator</td>
-	<td width="8%">The full textual designator of the runway, used to uniquely identify it at an aerodrome/heliport which has more than one.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">runwayType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">runwayType</td>
-	<td width="8%">The type of runway, either runway for airplanes or final approach and take off area (FATO) for helicopters.</td>
-	<td width="8%"><a href="#DomainRunwayTypeValue_value">RunwayTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">runwayType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">runwayType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - RunwayTypeValue <a href="https://inspire.ec.europa.eu/codelist/RunwayTypeValue">https://inspire.ec.europa.eu/codelist/RunwayTypeValue</a></td>
-	<td width="8%"><a href="#DomainRunwayTypeValue">RunwayTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassRunwayCentrelinePoint"/>
-	<p><strong>RunwayCentrelinePoint - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RunwayCentrelinePoint</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">RunwayCentrelinePoint</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RunwayCentrelinePoint</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">pointRole</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">pointRole</td>
-	<td width="8%">The role of the point along the runway direction centreline</td>
-	<td width="8%"><a href="#DomainPointRoleValue_value">PointRoleValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">pointRole_href</td>
-	<td width="8%">String</td>
-	<td width="3%">2048</td>
-	<td width="8%">pointRole_href</td>
-	<td width="8%">URI from the INSPIRE code list register - PointRoleValue <a href="https://inspire.ec.europa.eu/codelist/PointRoleValue">https://inspire.ec.europa.eu/codelist/PointRoleValue</a></td>
-	<td width="8%"><a href="#DomainPointRoleValue">PointRoleValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">significantPoint</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">significantPoint</td>
-	<td width="8%">Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassTaxiwayArea"/>
-	<p><strong>TaxiwayArea - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">TaxiwayArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">TaxiwayArea</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">TaxiwayArea</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">designator</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">designator</td>
-	<td width="8%">The textual designator of the taxiway.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassTouchDownLiftOff"/>
-	<p><strong>TouchDownLiftOff - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">TouchDownLiftOff</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">TouchDownLiftOff</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">TouchDownLiftOff</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">designator</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">designator</td>
-	<td width="8%">The textual designator of the touch down and lift-off area.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">significantPoint</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">significantPoint</td>
-	<td width="8%">Attribute which indicates whether the air node is or is not a significant point. Value 1 indicates true, value 0 indicates false.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    
-	
-    <p>
-    <hr/><a name="DomainAirRouteLinkClassValue"/>
-	<p><strong>AirRouteLinkClassValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">AirRouteLinkClassValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/conventional</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/conventional</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/RNAV</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/RNAV</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/TACAN</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirRouteLinkClassValue/TACAN</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainAirRouteLinkClassValue_value"/>
-	<p><strong>AirRouteLinkClassValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">AirRouteLinkClassValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">conventional</td>
-				<td width="20%">conventional</td>
-			</tr><tr>
-				<td width="20%">RNAV</td>
-				<td width="20%">RNAV</td>
-			</tr><tr>
-				<td width="20%">TACAN</td>
-				<td width="20%">TACAN</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainAirspaceAreaTypeValue"/>
-	<p><strong>AirspaceAreaTypeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">AirspaceAreaTypeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/ATZ</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/ATZ</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/CTA</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/CTA</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/CTR</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/CTR</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/D</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/D</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/FIR</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/FIR</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/P</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/P</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/R</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/R</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/TMA</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/TMA</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/UIR</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AirspaceAreaTypeValue/UIR</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainAirspaceAreaTypeValue_value"/>
-	<p><strong>AirspaceAreaTypeValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">AirspaceAreaTypeValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">ATZ</td>
-				<td width="20%">ATZ</td>
-			</tr><tr>
-				<td width="20%">CTA</td>
-				<td width="20%">CTA</td>
-			</tr><tr>
-				<td width="20%">CTR</td>
-				<td width="20%">CTR</td>
-			</tr><tr>
-				<td width="20%">D</td>
-				<td width="20%">D</td>
-			</tr><tr>
-				<td width="20%">FIR</td>
-				<td width="20%">FIR</td>
-			</tr><tr>
-				<td width="20%">P</td>
-				<td width="20%">P</td>
-			</tr><tr>
-				<td width="20%">R</td>
-				<td width="20%">R</td>
-			</tr><tr>
-				<td width="20%">TMA</td>
-				<td width="20%">TMA</td>
-			</tr><tr>
-				<td width="20%">UIR</td>
-				<td width="20%">UIR</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainPointRoleValue"/>
-	<p><strong>PointRoleValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">PointRoleValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/end</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/end</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/mid</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/mid</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/start</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/start</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/threshold</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/PointRoleValue/threshold</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainPointRoleValue_value"/>
-	<p><strong>PointRoleValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">PointRoleValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">end</td>
-				<td width="20%">end</td>
-			</tr><tr>
-				<td width="20%">mid</td>
-				<td width="20%">mid</td>
-			</tr><tr>
-				<td width="20%">start</td>
-				<td width="20%">start</td>
-			</tr><tr>
-				<td width="20%">threshold</td>
-				<td width="20%">threshold</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainRunwayTypeValue"/>
-	<p><strong>RunwayTypeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">RunwayTypeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RunwayTypeValue/FATO</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RunwayTypeValue/FATO</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RunwayTypeValue/runway</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RunwayTypeValue/runway</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainRunwayTypeValue_value"/>
-	<p><strong>RunwayTypeValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">RunwayTypeValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">FATO</td>
-				<td width="20%">FATO</td>
-			</tr><tr>
-				<td width="20%">runway</td>
-				<td width="20%">runway</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

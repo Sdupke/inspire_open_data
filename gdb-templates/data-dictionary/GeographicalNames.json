@@ -1,0 +1,2190 @@
+{
+  "dateExported": "2026-09-02T14:39:45",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\GeographicalNames.gdb",
+  "name": "GeographicalNames.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\NamedPlaceP",
+      "name": "NamedPlaceP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "leastDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "leastDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is \"voidable\" for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.",
+            "inspireSourcePath": "leastDetailedViewingResolution"
+          },
+          {
+            "name": "localType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType",
+            "description": "Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.",
+            "inspireSourcePath": "localType{}"
+          },
+          {
+            "name": "localType_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType_locale",
+            "description": "The locale of localType",
+            "inspireSourcePath": "localType{}.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "mostDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mostDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.",
+            "inspireSourcePath": "mostDetailedViewingResolution"
+          },
+          {
+            "name": "name_1_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_1_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_1_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_1_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_1_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_1_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_1_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_1_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_1_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_1_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_2_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_2_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_2_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_2_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_2_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_2_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_2_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_2_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_2_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_2_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_3_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_3_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_3_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_3_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_3_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_3_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_3_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_3_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_3_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_3_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "relatedSpatialObject_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_localId",
+            "description": "localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.localId"
+          },
+          {
+            "name": "relatedSpatialObject_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_namespace",
+            "description": "namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.namespace"
+          },
+          {
+            "name": "relatedSpatialObject_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_versionId",
+            "description": "versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.versionId"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist",
+            "inspireSourcePath": "type{}.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "Characterisation of the kind of entity designated by geographical name(s).\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute 'relatedSpatialObject'. More precisely, if the attribute 'relatedSpatialObject' is filled in, the attribute 'type' should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute 'relatedSpatialObject', it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.",
+            "inspireSourcePath": "type{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{4EE543EF-5662-4F4A-988E-C0025A308D9E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\NamedPlaceL",
+      "name": "NamedPlaceL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "leastDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "leastDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is \"voidable\" for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.",
+            "inspireSourcePath": "leastDetailedViewingResolution"
+          },
+          {
+            "name": "localType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType",
+            "description": "Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.",
+            "inspireSourcePath": "localType{}"
+          },
+          {
+            "name": "localType_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType_locale",
+            "description": "The locale of localType",
+            "inspireSourcePath": "localType{}.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "mostDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mostDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.",
+            "inspireSourcePath": "mostDetailedViewingResolution"
+          },
+          {
+            "name": "name_1_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_1_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_1_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_1_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_1_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_1_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_1_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_1_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_1_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_1_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_2_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_2_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_2_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_2_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_2_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_2_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_2_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_2_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_2_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_2_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_3_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_3_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_3_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_3_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_3_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_3_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_3_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_3_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_3_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_3_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "relatedSpatialObject_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_localId",
+            "description": "localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.localId"
+          },
+          {
+            "name": "relatedSpatialObject_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_namespace",
+            "description": "namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.namespace"
+          },
+          {
+            "name": "relatedSpatialObject_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_versionId",
+            "description": "versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.versionId"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist",
+            "inspireSourcePath": "type{}.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "Characterisation of the kind of entity designated by geographical name(s).\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute 'relatedSpatialObject'. More precisely, if the attribute 'relatedSpatialObject' is filled in, the attribute 'type' should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute 'relatedSpatialObject', it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.",
+            "inspireSourcePath": "type{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{05A1C493-749F-4EAB-922B-06257AFE23BF}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\NamedPlaceS",
+      "name": "NamedPlaceS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "leastDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "leastDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, above which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE 1This information may be used to determine if the names of the named place should be displayed at a given scale of display, only in the context of basic viewing services intending to show the content of the data set containing names. Even if this information is a valuable one for mapping in general, it is only approximate; cartographic services intending to produce high quality maps should certainly rely on other criteria and techniques for selecting names for the map. NOTE 2 Even if this attribute is \"voidable\" for practical reasons linked to its availability in data sources, this information may be of first importance for viewing services. There are great chances that viewing services will inefficiently manage named places having this attribute void. EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of important cities in Europe may be displayed at all viewing scales greater than 1/5,000,000. In this case, the value of the attribute is 5,000,000 - Names of small hamlets may only be displayed from all viewing scale greater than 1/25,000. In this case, the value of the attribute is 25,000 - Names of countries may be displayed at any small scale. In this case, this attribute is not filled. NOTE 3 If the data set contain multiple representations of the same real world entity represented at different levels of detail, the scale ranges defined by the attributes leastDetailedViewingResolution and mostDetailedViewingResolution should not overlap, in order to avoid displaying the same names several times. NOTE 4 The geometry of the named place should have a level of detail (i.e. resolution, granularity, precision, etc.) roughly compatible with its associated viewing scales.",
+            "inspireSourcePath": "leastDetailedViewingResolution"
+          },
+          {
+            "name": "localType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType",
+            "description": "Characterisation of the kind of entity designated by geographical name(s), as defined by the data provider, given in at least in one official language of the European Union.\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE Local types may be defined in additional European languages, either EU official languages or other languages such as the language(s) of the geographical names provided.",
+            "inspireSourcePath": "localType{}"
+          },
+          {
+            "name": "localType_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localType_locale",
+            "description": "The locale of localType",
+            "inspireSourcePath": "localType{}.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "mostDetailedViewingResolution",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mostDetailedViewingResolution",
+            "description": "Resolution, expressed as the inverse of an indicative scale or a ground distance, below which the named place and its associated name(s) should no longer be displayed in a basic viewing service.\n\nNOTE See Description of leastDetailedViewingResolution EXAMPLES The following examples use the equivalentScale attribute of MD_Resolution to express the attribute value. - Names of wide areas like mountain ranges may not be displayed at all in viewing scales greater than 1/100,000. In this case, the value of the attribute is 100,000 - Names of small hamlets may be displayed at any large scale. In this case, this attribute is not filled.",
+            "inspireSourcePath": "mostDetailedViewingResolution"
+          },
+          {
+            "name": "name_1_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_1_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_1_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_1_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_1_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_1_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_1_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_1_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_1_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_1_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_1_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_2_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_2_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_2_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_2_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_2_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_2_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_2_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_2_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_2_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_2_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_2_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "name_3_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.GeographicalName.language"
+          },
+          {
+            "name": "name_3_nativeness_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness_href",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_href"
+          },
+          {
+            "name": "name_3_nativeness",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nativeness",
+            "description": "Information enabling to acknowledge if the name is the one that is/was used in the area where the spatial object is situated at the instant when the name is/was in use.",
+            "inspireSourcePath": "name{}.GeographicalName.nativeness.xlink_title"
+          },
+          {
+            "name": "name_3_nameStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus_href",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_href"
+          },
+          {
+            "name": "name_3_nameStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_nameStatus",
+            "description": "Qualitative information enabling to discern which credit should be given to the name with respect to its standardisation and/or its topicality.\n\nNOTE The Geographical Names application schema does not explicitly make a preference between different names (e.g. official endonyms) of a specific real world entity. The necessary information for making the preference (e.g. the linguistic status of the administrative or geographic area in question), for a certain use case, must be obtained from other data or information sources. For example, the status of the language of the name may be known through queries on the geometries of named places against the geometry of administrative units recorded in a certain source with the language statuses information.",
+            "inspireSourcePath": "name{}.GeographicalName.nameStatus.xlink_title"
+          },
+          {
+            "name": "name_3_sourceOfName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_sourceOfName",
+            "description": "Original data source from which the geographical name is taken from and integrated in the data set providing/publishing it. For some named spatial objects it might refer again to the publishing data set if no other information is available.\n\nEXAMPLES Gazetteer, geographical names data set.",
+            "inspireSourcePath": "name{}.GeographicalName.sourceOfName"
+          },
+          {
+            "name": "name_3_spelling_text",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_text",
+            "description": "Way the name is written.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.text"
+          },
+          {
+            "name": "name_3_spelling_script",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_spelling_script",
+            "description": "Set of graphic symbols (for example an alphabet) employed in writing the name, expressed using the four letters codes defined in ISO 15924, where applicable.\n\nSOURCE Adapted from [UNGEGN Glossary 2007]. EXAMPLES Cyrillic, Greek, Roman/Latin scripts. NOTE 1The four letter codes for Latin (Roman), Cyrillic and Greek script are \"Latn\", \"Cyrl\" and \"Grek\", respectively. NOTE 2 In rare cases other codes could be used (for other scripts than Latin, Greek and Cyrillic). However, this should mainly apply for historical names in historical scripts. NOTE 3 This attribute is of first importance in the multi-scriptual context of Europe.",
+            "inspireSourcePath": "name{}.GeographicalName.spelling{}.SpellingOfName.script"
+          },
+          {
+            "name": "name_3_grammaticalGender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender_href",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalGender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalGender",
+            "description": "Class of nouns reflected in the behaviour of associated words.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical gender has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical gender has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalGender.xlink_title"
+          },
+          {
+            "name": "name_3_grammaticalNumber_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber_href",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void . — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_href"
+          },
+          {
+            "name": "name_3_grammaticalNumber",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_grammaticalNumber",
+            "description": "Grammatical category of nouns that expresses count distinctions.\n\nNOTE the attribute has cardinality [0..1] and is voidable, which means that: in case the concept of grammatical number has no sense for a given name (i.e. the attribute is not applicable), the attribute should not be provided. in case the concept of grammatical number has some sense for the name but is unknown, the attribute should be provided but void .",
+            "inspireSourcePath": "name{}.GeographicalName.grammaticalNumber.xlink_title"
+          },
+          {
+            "name": "relatedSpatialObject_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_localId",
+            "description": "localId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.localId"
+          },
+          {
+            "name": "relatedSpatialObject_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_namespace",
+            "description": "namespace of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.namespace"
+          },
+          {
+            "name": "relatedSpatialObject_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedSpatialObject_versionId",
+            "description": "versionId of the Identifier of a spatial object representing the same entity but appearing in other themes of INSPIRE, if any.",
+            "inspireSourcePath": "relatedSpatialObject{}.Identifier.versionId"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "Characterisation of the kind of entity designated by geographical name(s). Value from the NamedPlaceTypeCodelist",
+            "inspireSourcePath": "type{}.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "Characterisation of the kind of entity designated by geographical name(s).\n\nSOURCE Adapted from [UNGEGN Manual 2007]. NOTE 1 This attribute should be consistent with the attribute 'relatedSpatialObject'. More precisely, if the attribute 'relatedSpatialObject' is filled in, the attribute 'type' should be filled in, and its value(s) should be consistent with the spatial data theme(s) of the related object(s). NOTE 2 Even if this attribute may introduce some redundancy with the attribute 'relatedSpatialObject', it has to be filled in order to allow to use geographical names on their own without accessing to any other INSPIRE data set, which may be necessary in most cases.",
+            "inspireSourcePath": "type{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{9FF51306-F10B-4EED-BAC3-7B98195C8150}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

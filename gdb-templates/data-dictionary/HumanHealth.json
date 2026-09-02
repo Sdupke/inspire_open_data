@@ -1,0 +1,3443 @@
+{
+  "dateExported": "2026-09-02T14:39:49",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\HumanHealth.gdb",
+  "name": "HumanHealth.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\Biomarker",
+      "name": "Biomarker",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "aggregationUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aggregationUnit",
+            "description": "Statistical unit to which health statistical data refers.",
+            "inspireSourcePath": "aggregationUnit.xlink_href"
+          },
+          {
+            "name": "biomarkerName_chemical_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "biomarkerName_chemical_href",
+            "description": "Identification of the compound by name or abbreviation, chemical formula, CAS-PubChem or any other number that is quantified by the measurement. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "biomarkerName.BiomarkerType.chemical.xlink_href"
+          },
+          {
+            "name": "biomarkerName_chemical",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "biomarkerName_chemical",
+            "description": "Identification of the compound by name or abbreviation, chemical formula, CAS-PubChem or any other number that is quantified by the measurement.",
+            "inspireSourcePath": "biomarkerName.BiomarkerType.chemical.xlink_title"
+          },
+          {
+            "name": "biomarkerName_matrix_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "biomarkerName_matrix_href",
+            "description": "Type of biological material or body compartment that is sampled to determine or quantify a biomarker. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "biomarkerName.BiomarkerType.matrix.xlink_href"
+          },
+          {
+            "name": "biomarkerName_matrix",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "biomarkerName_matrix",
+            "description": "Type of biological material or body compartment that is sampled to determine or quantify a biomarker.",
+            "inspireSourcePath": "biomarkerName.BiomarkerType.matrix.xlink_title"
+          },
+          {
+            "name": "bSP_geometricMean",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_geometricMean",
+            "description": "The geometric mean.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.geometricMean"
+          },
+          {
+            "name": "bSP_geometricMean_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_geometricMean_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.geometricMean.uom"
+          },
+          {
+            "name": "bSP_CI95ofGM",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_CI95ofGM",
+            "description": "95% confidence interval of the geometric mean.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.CI95ofGM"
+          },
+          {
+            "name": "bSP_CI95ofGM_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_CI95ofGM_uom",
+            "description": "The statistical summary of a human biomonitoring study, representing the most important statistical features of a biomarker measured in that particular study. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.CI95ofGM.uom"
+          },
+          {
+            "name": "bSP_P50",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P50",
+            "description": "The 50th Percentile or median value. Value below which 50 percent of the observations may be found.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P50"
+          },
+          {
+            "name": "bSP_P50_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P50_uom",
+            "description": "The statistical summary of a human biomonitoring study, representing the most important statistical features of a biomarker measured in that particular study. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P50.uom"
+          },
+          {
+            "name": "bSP_P90",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P90",
+            "description": "The 90th Percentile. The value below which 90 percent of the observations may be found.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P90"
+          },
+          {
+            "name": "bSP_P90_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P90_uom",
+            "description": "The statistical summary of a human biomonitoring study, representing the most important statistical features of a biomarker measured in that particular study. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P90.uom"
+          },
+          {
+            "name": "bSP_P95",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P95",
+            "description": "The 95th Percentile. The value below which 95 percent of the observations may be found.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P95"
+          },
+          {
+            "name": "bSP_P95_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_P95_uom",
+            "description": "The statistical summary of a human biomonitoring study, representing the most important statistical features of a biomarker measured in that particular study. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.P95.uom"
+          },
+          {
+            "name": "bSP_CI95ofP95",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_CI95ofP95",
+            "description": "95% confidence interval of the percentile 95.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.CI95ofP95"
+          },
+          {
+            "name": "bSP_CI95ofP95_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_CI95ofP95_uom",
+            "description": "The statistical summary of a human biomonitoring study, representing the most important statistical features of a biomarker measured in that particular study. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.CI95ofP95.uom"
+          },
+          {
+            "name": "bSP_maximum",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_maximum",
+            "description": "The highest biomarker value determined in an individual participant in the biomonitoring survey.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.maximum"
+          },
+          {
+            "name": "bSP_maximum_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_maximum_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.maximum.uom"
+          },
+          {
+            "name": "bSP_numberOfPartecipants",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_numberOfPartecipants",
+            "description": "The number of participants that have provided samples that have contributed to the calculation of the biomarker statistical parameter.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.numberOfPartecipants"
+          },
+          {
+            "name": "bSP_pinLOD",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_pinLOD",
+            "description": "Proportion of individuals with undetectable levels of tested parameter (below limit of detection).",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.pinLOD"
+          },
+          {
+            "name": "bSP_LOQ",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "bSP_LOQ",
+            "description": "Limit of quantification.",
+            "inspireSourcePath": "biomarkerStatisticalParameter.BiomarkerStatisticalParameterType.LOQ"
+          },
+          {
+            "name": "referencePeriod_startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_startDate",
+            "description": "Begin of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.startDate"
+          },
+          {
+            "name": "referencePeriod_endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_endDate",
+            "description": "End of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.endDate"
+          },
+          {
+            "name": "ageRange_startAge_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_month",
+            "description": "Beginning of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.month"
+          },
+          {
+            "name": "ageRange_startAge_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_week",
+            "description": "Beginning of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.week"
+          },
+          {
+            "name": "ageRange_startAge_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_year",
+            "description": "Beginning of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.year"
+          },
+          {
+            "name": "ageRange_range_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_month",
+            "description": "Duration of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.month"
+          },
+          {
+            "name": "ageRange_range_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_week",
+            "description": "Duration of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.week"
+          },
+          {
+            "name": "ageRange_range_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_year",
+            "description": "Duration of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.year"
+          },
+          {
+            "name": "gender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender_href",
+            "description": "Gender of the population considered. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "gender.xlink_href"
+          },
+          {
+            "name": "gender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender",
+            "description": "Gender of the population considered.",
+            "inspireSourcePath": "gender.xlink_title"
+          },
+          {
+            "name": "refersTo_studyType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_studyType",
+            "description": "The aim of the study (hypothesis driven, general population survey, opportunistic) when these choices are predefined.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.studyType"
+          },
+          {
+            "name": "refersTo_studyType_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_studyType_locale",
+            "description": "The aim of the study (hypothesis driven, general population survey, opportunistic) when these choices are predefined. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.studyType.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "refersTo_areaType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_areaType",
+            "description": "The characteristics of the sampling area (urban, rural, semi-urban) when these choices are predefined in a human biomonitoring study.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.areaType"
+          },
+          {
+            "name": "refersTo_areaType_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_areaType_locale",
+            "description": "The characteristics of the sampling area (urban, rural, semi-urban) when these choices are predefined in a human biomonitoring study. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.areaType.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "refersTo_specificSubPopulation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_specificSubPopulation",
+            "description": "The characteristics of the sampled population with respect to age, gender, and other population characteristics when these choices are predefined in a human biomonitoring survey.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.specificSubPopulation"
+          },
+          {
+            "name": "refersTo_specificSubPopulation_locale",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_specificSubPopulation_locale",
+            "description": "The characteristics of the sampled population with respect to age, gender, and other population characteristics when these choices are predefined in a human biomonitoring survey. — Language/locale (ISO code) of the text value.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.specificSubPopulation.LocalisedCharacterString.locale"
+          },
+          {
+            "name": "refersTo_meanAge_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_meanAge_month",
+            "description": "The mean age of the specific sub population in months.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.meanAge.Age.month"
+          },
+          {
+            "name": "refersTo_meanAge_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_meanAge_week",
+            "description": "The mean age of the specific sub population in weeks.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.meanAge.Age.week"
+          },
+          {
+            "name": "refersTo_meanAge_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "refersTo_meanAge_year",
+            "description": "The mean age of the specific sub population in years.",
+            "inspireSourcePath": "refersTo.BiomarkerThematicMetadata.meanAge.Age.year"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{A02278B4-C8FD-4134-9DCE-137051C616A8}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Disease",
+      "name": "Disease",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "aggregationUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aggregationUnit",
+            "description": "Statistical unit to which health statistical data refers.",
+            "inspireSourcePath": "aggregationUnit.xlink_href"
+          },
+          {
+            "name": "ageRange_startAge_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_month",
+            "description": "Beginning of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.month"
+          },
+          {
+            "name": "ageRange_startAge_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_week",
+            "description": "Beginning of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.week"
+          },
+          {
+            "name": "ageRange_startAge_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_year",
+            "description": "Beginning of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.year"
+          },
+          {
+            "name": "ageRange_range_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_month",
+            "description": "Duration of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.month"
+          },
+          {
+            "name": "ageRange_range_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_week",
+            "description": "Duration of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.week"
+          },
+          {
+            "name": "ageRange_range_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_year",
+            "description": "Duration of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.year"
+          },
+          {
+            "name": "diseaseMeasure_1_type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_1_type_href",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_href"
+          },
+          {
+            "name": "diseaseMeasure_1_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_1_type",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_title"
+          },
+          {
+            "name": "diseaseMeasure_1_value",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_1_value",
+            "description": "Value of the measured disease indicator.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.value"
+          },
+          {
+            "name": "diseaseMeasure_2_type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_2_type_href",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_href"
+          },
+          {
+            "name": "diseaseMeasure_2_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_2_type",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_title"
+          },
+          {
+            "name": "diseaseMeasure_2_value",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_2_value",
+            "description": "Value of the measured disease indicator.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.value"
+          },
+          {
+            "name": "diseaseMeasure_3_type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_3_type_href",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_href"
+          },
+          {
+            "name": "diseaseMeasure_3_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_3_type",
+            "description": "Different ways how data on diseases and related health problems in a population can be reported.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.diseaseMeasureType.xlink_title"
+          },
+          {
+            "name": "diseaseMeasure_3_value",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "diseaseMeasure_3_value",
+            "description": "Value of the measured disease indicator.",
+            "inspireSourcePath": "diseaseMeasure{}.DiseaseMeasure.value"
+          },
+          {
+            "name": "gender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender_href",
+            "description": "Gender of the population considered. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "gender.xlink_href"
+          },
+          {
+            "name": "gender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender",
+            "description": "Gender of the population considered.",
+            "inspireSourcePath": "gender.xlink_title"
+          },
+          {
+            "name": "referencePeriod_startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_startDate",
+            "description": "Begin of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.startDate"
+          },
+          {
+            "name": "referencePeriod_endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_endDate",
+            "description": "End of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.endDate"
+          },
+          {
+            "name": "pathology_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pathology_href",
+            "description": "Disease as defined in the ICD-10 update 2007 \"ICD (International Classification of Diseases, 10 th revision)\".\n\nAs values in the INSPIRE data, the code could be used (e.g A00, A01, A01.1, ...). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "pathology.xlink_href"
+          },
+          {
+            "name": "pathology",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pathology",
+            "description": "International classification of diseases . Disease as defined in the ICD-10 update 2007 \"ICD (International Classification of Diseases, 10th revision)\". As values in the INSPIRE data, the code could be used (e.g A00, A01, A01.1, ...).",
+            "inspireSourcePath": "pathology.xlink_title"
+          },
+          {
+            "name": "COD_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "COD_href",
+            "description": "Data on causes of death (COD) provide information on mortality patterns and form a major element of public health information.\n\nCOD data refer to the underlying cause which - according to the World Health Organisation (WHO) - is \"the disease or injury which initiated the train of morbid events leading directly to death, or the circumstances of the accident or violence which produced the fatal injury\". Causes of death are classified by the 65 causes of the \"European shortlist\" of causes of death. This shortlist is based on the International Statistical Classification of Diseases and Related Health Problems (ICD). As values in the INSPIRE data, the numeric code could be used (e.g 01, 02, 03...). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "COD.xlink_href"
+          },
+          {
+            "name": "COD",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "COD",
+            "description": "Data on causes of death (COD) provide information on mortality patterns and form a major element of public health information.\n\nCOD data refer to the underlying cause which - according to the World Health Organisation (WHO) - is \"the disease or injury which initiated the train of morbid events leading directly to death, or the circumstances of the accident or violence which produced the fatal injury\". Causes of death are classified by the 65 causes of the \"European shortlist\" of causes of death. This shortlist is based on the International Statistical Classification of Diseases and Related Health Problems (ICD). As values in the INSPIRE data, the numeric code could be used (e.g 01, 02, 03...).",
+            "inspireSourcePath": "COD.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{5082B6F0-03D4-4612-B4AB-820F638DA838}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantMeasureP",
+      "name": "EnvHealthDeterminantMeasureP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{ABF43F44-ACC0-4F8C-B8AF-AC00B99A504F}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantMeasureS",
+      "name": "EnvHealthDeterminantMeasureS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{82533A73-8AEB-4489-8EE8-4231D80948DE}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantConcentrationMeasureP",
+      "name": "EnvHealthDeterminantConcentrationMeasureP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          },
+          {
+            "name": "component_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "component_href",
+            "description": "The component whose concentration is measured. Description: EXAMPLE: SO2 (in ambient air), lead (in drinking water), benzo-a-pyrene (in indoor air), ragweed pollens (in ambient air), etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "component.xlink_href"
+          },
+          {
+            "name": "component",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "component",
+            "description": "The component whose concentration is measured. EXAMPLE: SO2 (in ambient air), lead (in drinking water), benzo-a-pyrene (in indoor air), ragweed pollens (in ambient air), etc.",
+            "inspireSourcePath": "component.xlink_title"
+          },
+          {
+            "name": "media_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "media_href",
+            "description": "The media in which the concentration is measured.\n\nEXAMPLE: ambient air (e.g. measuring SO2), drinking water (e.g. measuring lead), indoor air (e.g. measuring benzo-a-pyrene), ambient air (e.g. measuring ragweed pollens). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "media.xlink_href"
+          },
+          {
+            "name": "media",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "media",
+            "description": "The media in which the concentration is measured.\n\nEXAMPLE: ambient air (e.g. measuring SO2), drinking water (e.g. measuring lead), indoor air (e.g. measuring benzo-a-pyrene), ambient air (e.g. measuring ragweed pollens).",
+            "inspireSourcePath": "media.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{2B0ABC6B-1414-4F1F-8010-1CD07E2D718E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantConcentrationMeasureS",
+      "name": "EnvHealthDeterminantConcentrationMeasureS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          },
+          {
+            "name": "component_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "component_href",
+            "description": "The component whose concentration is measured. Description: EXAMPLE: SO2 (in ambient air), lead (in drinking water), benzo-a-pyrene (in indoor air), ragweed pollens (in ambient air), etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "component.xlink_href"
+          },
+          {
+            "name": "component",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "component",
+            "description": "The component whose concentration is measured. EXAMPLE: SO2 (in ambient air), lead (in drinking water), benzo-a-pyrene (in indoor air), ragweed pollens (in ambient air), etc.",
+            "inspireSourcePath": "component.xlink_title"
+          },
+          {
+            "name": "media_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "media_href",
+            "description": "The media in which the concentration is measured.\n\nEXAMPLE: ambient air (e.g. measuring SO2), drinking water (e.g. measuring lead), indoor air (e.g. measuring benzo-a-pyrene), ambient air (e.g. measuring ragweed pollens). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "media.xlink_href"
+          },
+          {
+            "name": "media",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "media",
+            "description": "The media in which the concentration is measured.\n\nEXAMPLE: ambient air (e.g. measuring SO2), drinking water (e.g. measuring lead), indoor air (e.g. measuring benzo-a-pyrene), ambient air (e.g. measuring ragweed pollens).",
+            "inspireSourcePath": "media.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{43DA3A75-53E4-4E65-8AC9-7A5BE61FB1D5}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantNoiseMeasureP",
+      "name": "EnvHealthDeterminantNoiseMeasureP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 9,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          },
+          {
+            "name": "source_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source_href",
+            "description": "The noise source type.\n\nEXAMPLE: Road traffic, rail traffic, air traffic, industrial activity, etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "source.xlink_href"
+          },
+          {
+            "name": "source",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source",
+            "description": "The noise source type.\n\nEXAMPLE: Road traffic, rail traffic, air traffic, industrial activity, etc.",
+            "inspireSourcePath": "source.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{5008BF68-F7C9-428C-ACD4-280EA0BD2447}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantNoiseMeasureS",
+      "name": "EnvHealthDeterminantNoiseMeasureS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 10,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measureTime_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_beginPosition",
+            "description": "Begin of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.beginPosition"
+          },
+          {
+            "name": "measureTime_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measureTime_endPosition",
+            "description": "End of the time period when the measure has been performed.",
+            "inspireSourcePath": "measureTime.endPosition"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the information will start being used.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time when the information will stop being used.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          },
+          {
+            "name": "category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category_href",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "category.xlink_href"
+          },
+          {
+            "name": "category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "category",
+            "description": "The category of the environmental health determinant measure\n\nEXAMPLE: the requirements for the noise contour maps and the strategic noise maps in the Directive 2002/49/EC, relating to the assessment and management of environmental noise (the Environmental Noise Directive – END). In these cases, the noise levels in a certain area (in the specific ‘noise contour’) is to be provided by means of a db range (e.g. 50-54) relating to a specific sound level indicator (e.g. Lden or Lnight).",
+            "inspireSourcePath": "category.xlink_title"
+          },
+          {
+            "name": "source_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source_href",
+            "description": "The noise source type.\n\nEXAMPLE: Road traffic, rail traffic, air traffic, industrial activity, etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "source.xlink_href"
+          },
+          {
+            "name": "source",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source",
+            "description": "The noise source type.\n\nEXAMPLE: Road traffic, rail traffic, air traffic, industrial activity, etc.",
+            "inspireSourcePath": "source.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{8177CA36-2179-481F-8FCE-13D606F000BD}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvHealthDeterminantStatisticalData",
+      "name": "EnvHealthDeterminantStatisticalData",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 11,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "aggregationUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aggregationUnit",
+            "description": "Statistical unit to which health statistical data refers.",
+            "inspireSourcePath": "aggregationUnit.xlink_href"
+          },
+          {
+            "name": "statisticalMethod_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "statisticalMethod_href",
+            "description": "The type of statistical method used to aggregate the raw measurement data on the statistical unit. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "statisticalMethod.xlink_href"
+          },
+          {
+            "name": "statisticalMethod",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "statisticalMethod",
+            "description": "The type of statistical method used to aggregate the raw measurement data on the statistical unit.",
+            "inspireSourcePath": "statisticalMethod.xlink_title"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "The type of environmental health determinant. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of environmental health determinant.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "measure",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure",
+            "description": "Raw measurements located within a statistical unit",
+            "inspireSourcePath": "measure"
+          },
+          {
+            "name": "measure_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measure_uom",
+            "description": "The units used by the measure. — Unit of measure of the value.",
+            "inspireSourcePath": "measure.uom"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{A662C4E3-3133-4753-8134-BFF30BCFD42B}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\GeneralHealthStatistics",
+      "name": "GeneralHealthStatistics",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 12,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "aggregationUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aggregationUnit",
+            "description": "Statistical unit to which health statistical data refers.",
+            "inspireSourcePath": "aggregationUnit.xlink_href"
+          },
+          {
+            "name": "ageRange_startAge_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_month",
+            "description": "Beginning of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.month"
+          },
+          {
+            "name": "ageRange_startAge_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_week",
+            "description": "Beginning of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.week"
+          },
+          {
+            "name": "ageRange_startAge_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_startAge_year",
+            "description": "Beginning of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.startAge.Age.year"
+          },
+          {
+            "name": "ageRange_range_month",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_month",
+            "description": "Duration of age interval in months.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.month"
+          },
+          {
+            "name": "ageRange_range_week",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_week",
+            "description": "Duration of age interval in weeks.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.week"
+          },
+          {
+            "name": "ageRange_range_year",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ageRange_range_year",
+            "description": "Duration of age interval in years.",
+            "inspireSourcePath": "ageRange.AgeRangeType.range.Age.year"
+          },
+          {
+            "name": "gender_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender_href",
+            "description": "Gender of the population considered. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "gender.xlink_href"
+          },
+          {
+            "name": "gender",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "gender",
+            "description": "Gender of the population considered.",
+            "inspireSourcePath": "gender.xlink_title"
+          },
+          {
+            "name": "generalHealthName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "generalHealthName_href",
+            "description": "Health status indicator. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "generalHealthName.xlink_href"
+          },
+          {
+            "name": "generalHealthName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "generalHealthName",
+            "description": "General health name. Health status indicator.",
+            "inspireSourcePath": "generalHealthName.xlink_title"
+          },
+          {
+            "name": "generalHealthValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "generalHealthValue",
+            "description": "A numerical expression of a health index/indicator.",
+            "inspireSourcePath": "generalHealthValue"
+          },
+          {
+            "name": "referencePeriod_startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_startDate",
+            "description": "Begin of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.startDate"
+          },
+          {
+            "name": "referencePeriod_endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_endDate",
+            "description": "End of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.endDate"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{D967C2C4-6B8D-4DE1-90E1-6407A25A312B}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\HealthServicesStatistic",
+      "name": "HealthServicesStatistic",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 13,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "aggregationUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aggregationUnit",
+            "description": "Statistical unit to which health statistical data refers.",
+            "inspireSourcePath": "aggregationUnit.xlink_href"
+          },
+          {
+            "name": "healthServiceType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "healthServiceType_href",
+            "description": "Type of health services. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "healthServiceType.xlink_href"
+          },
+          {
+            "name": "healthServiceType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "healthServiceType",
+            "description": "Type of health services.",
+            "inspireSourcePath": "healthServiceType.xlink_title"
+          },
+          {
+            "name": "healthServiceValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "healthServiceValue",
+            "description": "Number of the type considered.",
+            "inspireSourcePath": "healthServiceValue"
+          },
+          {
+            "name": "referencePeriod_startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_startDate",
+            "description": "Begin of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.startDate"
+          },
+          {
+            "name": "referencePeriod_endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referencePeriod_endDate",
+            "description": "End of the time period to which data is referred to.",
+            "inspireSourcePath": "referencePeriod.ReferencePeriodType.endDate"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{AD2FD4F2-6653-46E9-AB40-847E59FAE7E8}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    }
+  ]
+}

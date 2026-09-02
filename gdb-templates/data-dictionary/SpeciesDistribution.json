@@ -1,0 +1,1913 @@
+{
+  "dateExported": "2026-09-02T14:40:10",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\SpeciesDistribution.gdb",
+  "name": "SpeciesDistribution.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\SpeciesDistributionDataSet",
+      "name": "SpeciesDistributionDataSet",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Name of a specific data set provided for Species Distribution.\n\nA short descriptive identification name for a specific dataset provided by an institution. EXAMPLE 1 Redlisted_species_Norway EXAMPLE 2 Invasive_alien_species_ Ireland EXAMPLE 3 Articles17_report_Germany",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "documentBasis_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "documentBasis{}.citationDate"
+          },
+          {
+            "name": "documentBasis_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "documentBasis{}.citationLink"
+          },
+          {
+            "name": "documentBasis_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "documentBasis{}.citationName"
+          },
+          {
+            "name": "documentBasis_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_level_href",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "documentBasis{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "documentBasis_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_level",
+            "description": "Reference to or citation of a document describing a campaign or a legal act which is the basis for the data set.",
+            "inspireSourcePath": "documentBasis{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "documentBasis_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "documentBasis_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "documentBasis{}.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{0566985F-74A6-4E03-822E-C08730EF1242}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\SpeciesDistributionUnitP",
+      "name": "SpeciesDistributionUnitP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name_refSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesName",
+            "description": "The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.\n\nThe authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesName"
+          },
+          {
+            "name": "name_localSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId_href",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_localSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_localSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesScheme",
+            "description": "Name of local species classification scheme (bibliographic reference).",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesScheme"
+          },
+          {
+            "name": "name_localSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesName",
+            "description": "Scientific name, including the author, used in national nomenclature with its national taxonomic concept.\n\nThe LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesName"
+          },
+          {
+            "name": "name_qualifier_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier_href",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_href"
+          },
+          {
+            "name": "name_qualifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_title"
+          },
+          {
+            "name": "dI_occurrenceCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory_href",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href"
+          },
+          {
+            "name": "dI_occurrenceCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title"
+          },
+          {
+            "name": "dI_residencyStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus_href",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href"
+          },
+          {
+            "name": "dI_residencyStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingMethod_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod_href",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingMethod",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingUnit_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit_href",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title"
+          },
+          {
+            "name": "dI_popSize_upperBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_upperBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound"
+          },
+          {
+            "name": "dI_popSize_lowerBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_lowerBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound"
+          },
+          {
+            "name": "dI_sensitiveInfo",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_sensitiveInfo",
+            "description": "Boolean value that indicates whether the location of a specific species is sensitive.\n\nThis can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.sensitiveInfo"
+          },
+          {
+            "name": "dI_populationType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType_href",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_href"
+          },
+          {
+            "name": "dI_populationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_title"
+          },
+          {
+            "name": "dI_collectedFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedFrom",
+            "description": "The date when the collecting of the original species occurrence data started.\n\nThe starting date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedFrom"
+          },
+          {
+            "name": "dI_collectedTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedTo",
+            "description": "The date when the collecting of the original species occurrence data stopped.\n\nThe last date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "dataSet",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dataSet",
+            "description": "featureId of the SpeciesdistributiinDataset this feature belongs to.",
+            "inspireSourcePath": "dataSet.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{F7D03594-6BEE-45F3-A072-E1FCB00CAFB6}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\SpeciesDistributionUnitL",
+      "name": "SpeciesDistributionUnitL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name_refSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesName",
+            "description": "The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.\n\nThe authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesName"
+          },
+          {
+            "name": "name_localSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId_href",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_localSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_localSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesScheme",
+            "description": "Name of local species classification scheme (bibliographic reference).",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesScheme"
+          },
+          {
+            "name": "name_localSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesName",
+            "description": "Scientific name, including the author, used in national nomenclature with its national taxonomic concept.\n\nThe LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesName"
+          },
+          {
+            "name": "name_qualifier_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier_href",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_href"
+          },
+          {
+            "name": "name_qualifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_title"
+          },
+          {
+            "name": "dI_occurrenceCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory_href",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href"
+          },
+          {
+            "name": "dI_occurrenceCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title"
+          },
+          {
+            "name": "dI_residencyStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus_href",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href"
+          },
+          {
+            "name": "dI_residencyStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingMethod_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod_href",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingMethod",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingUnit_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit_href",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title"
+          },
+          {
+            "name": "dI_popSize_upperBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_upperBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound"
+          },
+          {
+            "name": "dI_popSize_lowerBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_lowerBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound"
+          },
+          {
+            "name": "dI_sensitiveInfo",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_sensitiveInfo",
+            "description": "Boolean value that indicates whether the location of a specific species is sensitive.\n\nThis can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.sensitiveInfo"
+          },
+          {
+            "name": "dI_populationType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType_href",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_href"
+          },
+          {
+            "name": "dI_populationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_title"
+          },
+          {
+            "name": "dI_collectedFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedFrom",
+            "description": "The date when the collecting of the original species occurrence data started.\n\nThe starting date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedFrom"
+          },
+          {
+            "name": "dI_collectedTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedTo",
+            "description": "The date when the collecting of the original species occurrence data stopped.\n\nThe last date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "dataSet",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dataSet",
+            "description": "featureId of the SpeciesdistributiinDataset this feature belongs to.",
+            "inspireSourcePath": "dataSet.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{693F3264-E10E-458C-88D7-57EC740478A3}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\SpeciesDistributionUnitS",
+      "name": "SpeciesDistributionUnitS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name_refSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.\n\nIn the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "name_refSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.\n\nCode list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "name_refSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_refSpeciesName",
+            "description": "The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.\n\nThe authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.referenceSpeciesName"
+          },
+          {
+            "name": "name_localSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId_href",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_href"
+          },
+          {
+            "name": "name_localSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesId",
+            "description": "Identifier used in national nomenclature.\n\nThe taxonID used in national nomenclature databases.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesId.xlink_title"
+          },
+          {
+            "name": "name_localSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesScheme",
+            "description": "Name of local species classification scheme (bibliographic reference).",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesScheme"
+          },
+          {
+            "name": "name_localSpeciesName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_localSpeciesName",
+            "description": "Scientific name, including the author, used in national nomenclature with its national taxonomic concept.\n\nThe LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.localSpeciesName"
+          },
+          {
+            "name": "name_qualifier_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier_href",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_href"
+          },
+          {
+            "name": "name_qualifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_qualifier",
+            "description": "Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.\n\nDefines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes",
+            "inspireSourcePath": "speciesName.SpeciesNameType.qualifier.xlink_title"
+          },
+          {
+            "name": "dI_occurrenceCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory_href",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href"
+          },
+          {
+            "name": "dI_occurrenceCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_occurrenceCategory",
+            "description": "The species population density in the species distribution unit.\n\nA species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title"
+          },
+          {
+            "name": "dI_residencyStatus_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus_href",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href"
+          },
+          {
+            "name": "dI_residencyStatus",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_residencyStatus",
+            "description": "Information on the status of residency of a species regarding nativeness versus introduction and permanency.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingMethod_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod_href",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingMethod",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingMethod",
+            "description": "Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.\n\nTo obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title"
+          },
+          {
+            "name": "dI_popSize_countingUnit_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit_href",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href"
+          },
+          {
+            "name": "dI_popSize_countingUnit",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_countingUnit",
+            "description": "What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.\n\nThis parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title"
+          },
+          {
+            "name": "dI_popSize_upperBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_upperBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound"
+          },
+          {
+            "name": "dI_popSize_lowerBound",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_popSize_lowerBound",
+            "description": "A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound"
+          },
+          {
+            "name": "dI_sensitiveInfo",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_sensitiveInfo",
+            "description": "Boolean value that indicates whether the location of a specific species is sensitive.\n\nThis can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.sensitiveInfo"
+          },
+          {
+            "name": "dI_populationType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType_href",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_href"
+          },
+          {
+            "name": "dI_populationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_populationType",
+            "description": "The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.populationType.xlink_title"
+          },
+          {
+            "name": "dI_collectedFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedFrom",
+            "description": "The date when the collecting of the original species occurrence data started.\n\nThe starting date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedFrom"
+          },
+          {
+            "name": "dI_collectedTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dI_collectedTo",
+            "description": "The date when the collecting of the original species occurrence data stopped.\n\nThe last date for the collection/registration of the primary species occurrence data.",
+            "inspireSourcePath": "distributionInfo{}.DistributionInfoType.collectedTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.\n\nNOTE This date is recorded to enable the generation of change only update files.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "dataSet",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dataSet",
+            "description": "featureId of the SpeciesdistributiinDataset this feature belongs to.",
+            "inspireSourcePath": "dataSet.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{62703977-7F6C-4BD8-BC16-8F630A49F8FB}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

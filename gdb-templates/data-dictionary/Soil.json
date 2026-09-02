@@ -1,0 +1,2316 @@
+{
+  "dateExported": "2026-09-02T14:40:09",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\Soil.gdb",
+  "name": "Soil.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\DerivedSoilProfile",
+      "name": "DerivedSoilProfile",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "localIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localIdentifier",
+            "description": "unique identifier of the soil profile given by the data provider of the dataset.",
+            "inspireSourcePath": "localIdentifier"
+          },
+          {
+            "name": "oSN_1_soilName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_soilName_href",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_href"
+          },
+          {
+            "name": "oSN_1_soilName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_soilName",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006).",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_title"
+          },
+          {
+            "name": "oSN_1_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified classification scheme was the original classification scheme to describe the profile.\n\nThis is to indicate whether the soil assignation has been determined in the field (or for - derived soil profiles during the original derivation process), or has been adapted, changed or re-assigned on the basis of the original soil description or assignation later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.isOriginalClassification"
+          },
+          {
+            "name": "oSN_2_soilName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_soilName_href",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_href"
+          },
+          {
+            "name": "oSN_2_soilName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_soilName",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006).",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_title"
+          },
+          {
+            "name": "oSN_2_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified classification scheme was the original classification scheme to describe the profile.\n\nThis is to indicate whether the soil assignation has been determined in the field (or for - derived soil profiles during the original derivation process), or has been adapted, changed or re-assigned on the basis of the original soil description or assignation later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.isOriginalClassification"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the phenomenon started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the phenomenon no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "isDerivedFrom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "isDerivedFrom",
+            "description": "featureId of ObservedSoilProfile",
+            "inspireSourcePath": "isDerivedFrom{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{D0DED2B4-4652-4427-98B4-CE08F35BF776}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ObservedSoilProfile",
+      "name": "ObservedSoilProfile",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "localIdentifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "localIdentifier",
+            "description": "unique identifier of the soil profile given by the data provider of the dataset.",
+            "inspireSourcePath": "localIdentifier"
+          },
+          {
+            "name": "oSN_1_soilName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_soilName_href",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_href"
+          },
+          {
+            "name": "oSN_1_soilName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_soilName",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006).",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_title"
+          },
+          {
+            "name": "oSN_1_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_1_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified classification scheme was the original classification scheme to describe the profile.\n\nThis is to indicate whether the soil assignation has been determined in the field (or for - derived soil profiles during the original derivation process), or has been adapted, changed or re-assigned on the basis of the original soil description or assignation later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.isOriginalClassification"
+          },
+          {
+            "name": "oSN_2_soilName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_soilName_href",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_href"
+          },
+          {
+            "name": "oSN_2_soilName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_soilName",
+            "description": "name of the soil profile according to a specific classification scheme.\n\nEXAMPLE Fluventic Haploxerept, according to Soil Taxonomy (USDA 2006).",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.soilName.xlink_title"
+          },
+          {
+            "name": "oSN_2_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oSN_2_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified classification scheme was the original classification scheme to describe the profile.\n\nThis is to indicate whether the soil assignation has been determined in the field (or for - derived soil profiles during the original derivation process), or has been adapted, changed or re-assigned on the basis of the original soil description or assignation later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherSoilName{}.OtherSoilNameType.isOriginalClassification"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the phenomenon started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the phenomenon no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "location",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "location",
+            "description": "featureId of the SoilPlot where this Profile is located.",
+            "inspireSourcePath": "location.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{CAA1D7ED-4BF1-4CEB-924B-E5E930D25037}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\SoilBody",
+      "name": "SoilBody",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "soilBodyLabel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "soilBodyLabel",
+            "description": "Label to identify the soil body according to the specified reference framework (metadata).\n\nNOTE in traditional soil maps, this is the identifier for the explanatory text of the mapping unit of the legend.",
+            "inspireSourcePath": "soilBodyLabel"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_SoilBody_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{0D35A948-67FA-4E25-A47F-216A4BC6EDA1}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\SoilBody_isDescribed",
+      "name": "SoilBody_isDescribed",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "isDescribedBy"
+          },
+          {
+            "name": "isDescribedBy",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "isDescribedBy",
+            "description": "featureId of the ObservedSoilProfile or DerivedSoilProfile Feature that describes this Soil Body.",
+            "inspireSourcePath": "isDescribedBy{}.DerivedProfilePresenceInSoilBody.isDescribedBy.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_SoilBody_isDescribed_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{E8AA0016-1FC4-4E9D-ACDA-63039DFB59C5}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\SoilHorizon",
+      "name": "SoilHorizon",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "pSF_1_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_1_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_1_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "pSF_2_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_2_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_2_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "pSF_3_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_3_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_3_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "elementDepthRange_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elementDepthRange_upperValue",
+            "description": "Upper and lower depth of the profile element (layer or horizon) measured from the surface (0 cm) of a soil profile (in cm).\n\nDepth range consists of the average upper and lower depth of appearance of the profile element from the surface. NOTE Most soil boundaries are zones of transition rather than sharp lines of division. The average depth of the upper boundaries and the average depth of the lower boundaries of each profile element are given in centimetres, measured from the surface (including organic and mineral covers) of the soil downwards, i.e. all depth values are positive numbers. EXAMPLE H horizon 0-5 cm, A horizon 5-30 cm, B horizon 30-80 cm NOTE Following rules should be taken into account lowerValue and upperValue: should be positive values, upperValue is the depth from the top of the element (e.g. 20) lowerValue is the depth of the bottom of the element (e.g. 40) if only upperValue is indicated: it is assumed that the lowerValue is unknown; this is only possible for the deepest layer or horizon of a profile. if only lowerValue is indicated: it is assumed that the upperValue equals 0, and thus the range is between 0 and the lowerValue value",
+            "inspireSourcePath": "profileElementDepthRange.RangeType.upperValue"
+          },
+          {
+            "name": "elementDepthRange_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elementDepthRange_lowerValue",
+            "description": "Upper and lower depth of the profile element (layer or horizon) measured from the surface (0 cm) of a soil profile (in cm).\n\nDepth range consists of the average upper and lower depth of appearance of the profile element from the surface. NOTE Most soil boundaries are zones of transition rather than sharp lines of division. The average depth of the upper boundaries and the average depth of the lower boundaries of each profile element are given in centimetres, measured from the surface (including organic and mineral covers) of the soil downwards, i.e. all depth values are positive numbers. EXAMPLE H horizon 0-5 cm, A horizon 5-30 cm, B horizon 30-80 cm NOTE Following rules should be taken into account lowerValue and upperValue: should be positive values, upperValue is the depth from the top of the element (e.g. 20) lowerValue is the depth of the bottom of the element (e.g. 40) if only upperValue is indicated: it is assumed that the lowerValue is unknown; this is only possible for the deepest layer or horizon of a profile. if only lowerValue is indicated: it is assumed that the upperValue equals 0, and thus the range is between 0 and the lowerValue value",
+            "inspireSourcePath": "profileElementDepthRange.RangeType.lowerValue"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "isPartOf",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "isPartOf",
+            "description": "featureID of the ObservedSoilProfile or DerivedSoilProfile that this SoilLayer is part of.",
+            "inspireSourcePath": "isPartOf.xlink_href"
+          },
+          {
+            "name": "FAOHN_FAOHorizonDiscontinuity",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOHorizonDiscontinuity",
+            "description": "A classification of a horizon according to the Horizon classification system specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006.\n\nA code system that denotes horizons in which the same dominant soil forming processes has been active similarly. This code summarizes many observations of the soil description and gives an impression about the genetic processes that have formed the soil under observation. NOTE The horizon notation according to FAO (2006) is a combination of several symbols: · A number that gives information about discontinuities, i.e. the number of the material in which the soil has formed, counted up from the soil surface, but not for the first material. · One or two capital letters that designate the type of master horizon (or transitional horizon), possibly separated by a slash · Lower case letters that designate subordinate characteristics of the horizon. · A number that designates horizontal subdivisions of otherwise similarly denoted horizon parts · A prime that enables to distinguish two horizons that have the same naming, but formed in different cycles of pedogenesis. EXAMPLE 2B' tg1 SOURCE 1 Page 67 - 77 of the Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006. (ISBN 92-5-105521-1)",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOHorizonDiscontinuity"
+          },
+          {
+            "name": "FAOHN_FAOHorizonMaster_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOHorizonMaster_href",
+            "description": "A code list of the master part of the horizon designation. The allowed values for this code list comprise only the values specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006, pp. 67-77. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOHorizonMaster.xlink_href"
+          },
+          {
+            "name": "FAOHN_FAOHorizonMaster",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOHorizonMaster",
+            "description": "A code list of the master part of the horizon designation. The allowed values for this code list comprise only the values specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006, pp. 67-77.",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOHorizonMaster.xlink_title"
+          },
+          {
+            "name": "FAOHN_FAOPrime_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOPrime_href",
+            "description": "A prime and double prime may be used to connotate the master horizon symbol of the lower of two (prime) or three (double prime) horizons having identical Arabic-numeral prefixes and letter combinations. The allowed values for this code list comprise only the values specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006, pp. 67-77.\n\nIdentical designations may be appropriate for two or more horizons or layers separated by at least one horizon or layer of a more different kind in the same pedon. The sequence A-E-Bt-E-Btx-C is an example - the soil has two E horizons. To make communication easier, a prime is used with the master horizon symbol of the lower of two horizons having identical letter designations: A-E-Bt-E’-Btx-C. The prime is applied to the capital letter designation, and any lower case symbol follows it: B’t. The prime is not used unless all letters of the designations of two different layers are identical. Prime can be used for both minerals and organic soils. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOPrime.xlink_href"
+          },
+          {
+            "name": "FAOHN_FAOPrime",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOPrime",
+            "description": "A prime and double prime may be used to connotate the master horizon symbol of the lower of two (prime) or three (double prime) horizons having identical Arabic-numeral prefixes and letter combinations. The allowed values for this code list comprise only the values specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006, pp. 67-77.\n\nIdentical designations may be appropriate for two or more horizons or layers separated by at least one horizon or layer of a more different kind in the same pedon. The sequence A-E-Bt-E-Btx-C is an example - the soil has two E horizons. To make communication easier, a prime is used with the master horizon symbol of the lower of two horizons having identical letter designations: A-E-Bt-E’-Btx-C. The prime is applied to the capital letter designation, and any lower case symbol follows it: B’t. The prime is not used unless all letters of the designations of two different layers are identical. Prime can be used for both minerals and organic soils.",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOPrime.xlink_title"
+          },
+          {
+            "name": "FAOHN_FAOHorizonVertical",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_FAOHorizonVertical",
+            "description": "A classification of a horizon according to the Horizon classification system specified in Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006.\n\nA code system that denotes horizons in which the same dominant soil forming processes has been active similarly. This code summarizes many observations of the soil description and gives an impression about the genetic processes that have formed the soil under observation. NOTE The horizon notation according to FAO (2006) is a combination of several symbols: · A number that gives information about discontinuities, i.e. the number of the material in which the soil has formed, counted up from the soil surface, but not for the first material. · One or two capital letters that designate the type of master horizon (or transitional horizon), possibly separated by a slash · Lower case letters that designate subordinate characteristics of the horizon. · A number that designates horizontal subdivisions of otherwise similarly denoted horizon parts · A prime that enables to distinguish two horizons that have the same naming, but formed in different cycles of pedogenesis. EXAMPLE 2B' tg1 SOURCE 1 Page 67 - 77 of the Guidelines for soil description, 4th edition , Food and Agriculture Organization of the United Nations, Rome, 2006. (ISBN 92-5-105521-1)",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.FAOHorizonVertical"
+          },
+          {
+            "name": "FAOHN_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "FAOHN_isOriginalClassification",
+            "description": "Boolean value to indicate whether the FAO horizon notation was the original notation to describe the horizon.\n\nThis is to indicate whether the horizon notation has been determined in the field (or for derived profiles during the original derivation), or has been adapted, changed or assigned on the basis of the original horizon description later. This might be relevant data quality information.",
+            "inspireSourcePath": "FAOHorizonNotation.FAOHorizonNotationType.isOriginalClassification"
+          },
+          {
+            "name": "oHN_1_horizonNotation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_1_horizonNotation_href",
+            "description": "notation characterizing the soil horizon according to a specified classification system.\n\nNOTE This is also called horizon designation value, horizon designation or horizon symbol. EXAMPLE “ss” connotes slickensides in Soil taxonomy (FAO uses “I” for this). The notation in several classification systems can be the same as well: “Ap” is a A horizon which has been ploughed (according German Bodenkundliche Kartieranleitung, 5th ed). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.horizonNotation.xlink_href"
+          },
+          {
+            "name": "oHN_1_horizonNotation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_1_horizonNotation",
+            "description": "notation characterizing the soil horizon according to a specified classification system.\n\nNOTE This is also called horizon designation value, horizon designation or horizon symbol. EXAMPLE “ss” connotes slickensides in Soil taxonomy (FAO uses “I” for this). The notation in several classification systems can be the same as well: “Ap” is a A horizon which has been ploughed (according German Bodenkundliche Kartieranleitung, 5th ed).",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.horizonNotation.xlink_title"
+          },
+          {
+            "name": "oHN_1_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_1_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified horizon notation system was the original notation system to describe the horizon.\n\nThis is to indicate whether the horizon notation has been determined in the field (or for derived soil profiles during the original derivation), or has been adapted, changed or assigned on the basis of the original horizon description later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.isOriginalClassification"
+          },
+          {
+            "name": "oHN_2_horizonNotation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_2_horizonNotation_href",
+            "description": "notation characterizing the soil horizon according to a specified classification system.\n\nNOTE This is also called horizon designation value, horizon designation or horizon symbol. EXAMPLE “ss” connotes slickensides in Soil taxonomy (FAO uses “I” for this). The notation in several classification systems can be the same as well: “Ap” is a A horizon which has been ploughed (according German Bodenkundliche Kartieranleitung, 5th ed). — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.horizonNotation.xlink_href"
+          },
+          {
+            "name": "oHN_2_horizonNotation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_2_horizonNotation",
+            "description": "notation characterizing the soil horizon according to a specified classification system.\n\nNOTE This is also called horizon designation value, horizon designation or horizon symbol. EXAMPLE “ss” connotes slickensides in Soil taxonomy (FAO uses “I” for this). The notation in several classification systems can be the same as well: “Ap” is a A horizon which has been ploughed (according German Bodenkundliche Kartieranleitung, 5th ed).",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.horizonNotation.xlink_title"
+          },
+          {
+            "name": "oHN_2_isOriginalClassification",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oHN_2_isOriginalClassification",
+            "description": "Boolean value to indicate whether the specified horizon notation system was the original notation system to describe the horizon.\n\nThis is to indicate whether the horizon notation has been determined in the field (or for derived soil profiles during the original derivation), or has been adapted, changed or assigned on the basis of the original horizon description later. This might be relevant for data quality information.",
+            "inspireSourcePath": "otherHorizonNotation{}.OtherHorizonNotationType.isOriginalClassification"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{01F368CA-09E2-48AB-87F4-167870CC6FE4}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\SoilLayer",
+      "name": "SoilLayer",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "pSF_1_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_1_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_1_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_1_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "pSF_2_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_2_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_2_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_2_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "pSF_3_fractionContent",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fractionContent",
+            "description": "Percentage of the defined fraction.\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 NOTE sum of the percentages of all the fractions should be equal to 100 percentage EXAMPLE percentage value (weight/weight)",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionContent"
+          },
+          {
+            "name": "pSF_3_fraction_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fraction_upperValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.upperValue"
+          },
+          {
+            "name": "pSF_3_fraction_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "pSF_3_fraction_lowerValue",
+            "description": "upper and lower limit of the particle size of the defined fraction (expressed in µm)\n\nSOURCE NRCS Natural Resources Conservation Service, Soil survey laboratory information manual, Soil survey investigation report n.45 version 1.0 May 1995 pag. 11 EXAMPLE upper limit = 63µm , lower limit =20µm",
+            "inspireSourcePath": "particleSizeFraction{}.ParticleSizeFractionType.fractionParticleSizeRange.RangeType.lowerValue"
+          },
+          {
+            "name": "elementDepthRange_upperValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elementDepthRange_upperValue",
+            "description": "Upper and lower depth of the profile element (layer or horizon) measured from the surface (0 cm) of a soil profile (in cm).\n\nDepth range consists of the average upper and lower depth of appearance of the profile element from the surface. NOTE Most soil boundaries are zones of transition rather than sharp lines of division. The average depth of the upper boundaries and the average depth of the lower boundaries of each profile element are given in centimetres, measured from the surface (including organic and mineral covers) of the soil downwards, i.e. all depth values are positive numbers. EXAMPLE H horizon 0-5 cm, A horizon 5-30 cm, B horizon 30-80 cm NOTE Following rules should be taken into account lowerValue and upperValue: should be positive values, upperValue is the depth from the top of the element (e.g. 20) lowerValue is the depth of the bottom of the element (e.g. 40) if only upperValue is indicated: it is assumed that the lowerValue is unknown; this is only possible for the deepest layer or horizon of a profile. if only lowerValue is indicated: it is assumed that the upperValue equals 0, and thus the range is between 0 and the lowerValue value",
+            "inspireSourcePath": "profileElementDepthRange.RangeType.upperValue"
+          },
+          {
+            "name": "elementDepthRange_lowerValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elementDepthRange_lowerValue",
+            "description": "Upper and lower depth of the profile element (layer or horizon) measured from the surface (0 cm) of a soil profile (in cm).\n\nDepth range consists of the average upper and lower depth of appearance of the profile element from the surface. NOTE Most soil boundaries are zones of transition rather than sharp lines of division. The average depth of the upper boundaries and the average depth of the lower boundaries of each profile element are given in centimetres, measured from the surface (including organic and mineral covers) of the soil downwards, i.e. all depth values are positive numbers. EXAMPLE H horizon 0-5 cm, A horizon 5-30 cm, B horizon 30-80 cm NOTE Following rules should be taken into account lowerValue and upperValue: should be positive values, upperValue is the depth from the top of the element (e.g. 20) lowerValue is the depth of the bottom of the element (e.g. 40) if only upperValue is indicated: it is assumed that the lowerValue is unknown; this is only possible for the deepest layer or horizon of a profile. if only lowerValue is indicated: it is assumed that the upperValue equals 0, and thus the range is between 0 and the lowerValue value",
+            "inspireSourcePath": "profileElementDepthRange.RangeType.lowerValue"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "isPartOf",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "isPartOf",
+            "description": "featureID of the ObservedSoilProfile or DerivedSoilProfile that this SoilLayer is part of.",
+            "inspireSourcePath": "isPartOf.xlink_href"
+          },
+          {
+            "name": "layerType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerType_href",
+            "description": "assignation of a layer according to the concept that fits its kind.\n\nEXAMPLE Topsoil: meaning the upper part of the natural mineral soil that is generally dark coloured and has a higher content of organic matter and nutrients when compared to the mineral horizons below. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerType.xlink_href"
+          },
+          {
+            "name": "layerType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerType",
+            "description": "assignation of a layer according to the concept that fits its kind.\n\nEXAMPLE Topsoil: meaning the upper part of the natural mineral soil that is generally dark coloured and has a higher content of organic matter and nutrients when compared to the mineral horizons below.",
+            "inspireSourcePath": "layerType.xlink_title"
+          },
+          {
+            "name": "layerRockType_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_1_href",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerRockType{}.xlink_href"
+          },
+          {
+            "name": "layerRockType_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_1",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units",
+            "inspireSourcePath": "layerRockType{}.xlink_title"
+          },
+          {
+            "name": "layerRockType_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_2_href",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerRockType{}.xlink_href"
+          },
+          {
+            "name": "layerRockType_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_2",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units",
+            "inspireSourcePath": "layerRockType{}.xlink_title"
+          },
+          {
+            "name": "layerRockType_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_3_href",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerRockType{}.xlink_href"
+          },
+          {
+            "name": "layerRockType_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerRockType_3",
+            "description": "type of the material in which the layer developed.\n\nsimplified list of terms to “classify” geologic units",
+            "inspireSourcePath": "layerRockType{}.xlink_title"
+          },
+          {
+            "name": "layerGenesisProcess_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisProcess_href",
+            "description": "last non-pedogenic process (geologic or anthropogenic) that coined the material composition and internal structure of the layer. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerGenesisProcess.xlink_href"
+          },
+          {
+            "name": "layerGenesisProcess",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisProcess",
+            "description": "last non-pedogenic process (geologic or anthropogenic) that coined the material composition and internal structure of the layer.",
+            "inspireSourcePath": "layerGenesisProcess.xlink_title"
+          },
+          {
+            "name": "layerGenesisEnvironment_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisEnvironment_href",
+            "description": "setting in which the last non-pedogenic process (geologic or anthropogenic) that coined the material composition and internal structure of the layer took place.\n\nThe material in which a soil develops is influenced by the environmental situation in which the processes of its formation took place, e.g. sedimentation from water results in quite differently structured layers when it has been deposited in running water than in a lake. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerGenesisEnvironment.xlink_href"
+          },
+          {
+            "name": "layerGenesisEnvironment",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisEnvironment",
+            "description": "setting in which the last non-pedogenic process (geologic or anthropogenic) that coined the material composition and internal structure of the layer took place.\n\nThe material in which a soil develops is influenced by the environmental situation in which the processes of its formation took place, e.g. sedimentation from water results in quite differently structured layers when it has been deposited in running water than in a lake.",
+            "inspireSourcePath": "layerGenesisEnvironment.xlink_title"
+          },
+          {
+            "name": "layerGenesisProcessState_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisProcessState_href",
+            "description": "indication whether the process specified in layerGenesisProcess is on-going or seized in the past.\n\nProcess state gives an idea whether current non-pedogenic processes affect the soil or not. E.g. on current floodplains, input of sediments during seasonal flooding events is received, with comparatively young soil development in it, while in older fluvial sediments that are no longer under a regime of seasonal or irregular flooding, soil development might be more advanced. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "layerGenesisProcessState.xlink_href"
+          },
+          {
+            "name": "layerGenesisProcessState",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "layerGenesisProcessState",
+            "description": "indication whether the process specified in layerGenesisProcess is on-going or seized in the past.\n\nProcess state gives an idea whether current non-pedogenic processes affect the soil or not. E.g. on current floodplains, input of sediments during seasonal flooding events is received, with comparatively young soil development in it, while in older fluvial sediments that are no longer under a regime of seasonal or irregular flooding, soil development might be more advanced.",
+            "inspireSourcePath": "layerGenesisProcessState.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{C1F0DD37-53AF-40EA-9D84-A60106743CE1}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\SoilPlot",
+      "name": "SoilPlot",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 9,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "soilPlotLocation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "soilPlotLocation",
+            "description": "a reference to a location on the earth; it can be a point location identified by coordinates or a description of the location using text or an identifier.\n\nEXAMPLE reference to a place name, municipality or reference to an exact X,Y location",
+            "inspireSourcePath": "soilPlotLocation.xlink_href"
+          },
+          {
+            "name": "soilPlotType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "soilPlotType",
+            "description": "gives information on what kind of plot the observation of the soil is made on.\n\nNOTE Trial pits, boreholes or samples can be seen as types of soil plots.",
+            "inspireSourcePath": "soilPlotType.xlink_href"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "observedProfile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "observedProfile",
+            "description": "Link to the observed soil profile for which the soil plot provides location information.\n\nthe soil plot is the location at which the profile has been observed.",
+            "inspireSourcePath": "observedProfile.xlink_href"
+          },
+          {
+            "name": "locatedOn",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "locatedOn",
+            "description": "link to the soil site on which the soil plot is located or to which the soil plot is belonging.\n\na soil plot (location of a soil observation) is located on maximum 1 soil site.",
+            "inspireSourcePath": "locatedOn.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{F535BAB0-D6C5-43ED-9823-1CB6C6AB5097}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\SoilSite",
+      "name": "SoilSite",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 10,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "soilInvestigationPurpose_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "soilInvestigationPurpose_href",
+            "description": "indication why a survey was conducted.\n\nFor soil two main purposes are identified to carry out soil surveys. One is to classify the soil as a result of soil forming processes (generalSurvey) and the other one is to investigate soil for a specific reason (specificSurvey) like a possible contamination as a result of contaminating activities. This information gives the data user an idea about possible bias in the selection of the site and therefore representativeness of the data that were obtained for a special purpose. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "soilInvestigationPurpose.xlink_href"
+          },
+          {
+            "name": "soilInvestigationPurpose",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "soilInvestigationPurpose",
+            "description": "indication why a survey was conducted.\n\nFor soil two main purposes are identified to carry out soil surveys. One is to classify the soil as a result of soil forming processes (generalSurvey) and the other one is to investigate soil for a specific reason (specificSurvey) like a possible contamination as a result of contaminating activities. This information gives the data user an idea about possible bias in the selection of the site and therefore representativeness of the data that were obtained for a special purpose.",
+            "inspireSourcePath": "soilInvestigationPurpose.xlink_title"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the phenomenon started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the phenomenon no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{D0A7FB7F-1187-4D1C-810D-614E51DCD4CD}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\Rel_SoilBody_isDescribed",
+      "name": "Rel_SoilBody_isDescribed",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 11,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{06099C15-3711-43EB-B5AE-FF911EEA19D6}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "SoilBody"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "SoilBody_isDescribed"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "SoilBody_isDescribed",
+      "backwardPathLabel": "SoilBody",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

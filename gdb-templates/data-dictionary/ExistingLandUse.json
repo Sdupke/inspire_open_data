@@ -1,0 +1,1721 @@
+{
+  "dateExported": "2026-09-02T14:39:43",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\ExistingLandUse.gdb",
+  "name": "ExistingLandUse.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\ExistingLandUseDataSet",
+      "name": "ExistingLandUseDataSet",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Human readable name of the data set.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "the time when the existing land use data set started to exist in the real world",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which this existing land use data set no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_ExistingLandUseDataSet_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{85FBABD8-07F6-406C-9C49-FA02299234BB}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ExistingLandUseDataSet_member",
+      "name": "ExistingLandUseDataSet_member",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "member"
+          },
+          {
+            "name": "member",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "member",
+            "description": "featureId of Existing land use objects that belong to this existing land use data set.",
+            "inspireSourcePath": "member{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_ExistingLandUseDataSet_member_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{B0263CD1-8ABE-48D5-8BBF-E84E7F0F01F6}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ExistingLandUseObject",
+      "name": "ExistingLandUseObject",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "observationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "observationDate",
+            "description": "Defines the observation date of the description. It could be the date of an aerial/satellital acquisition or a field survey. The observation date allows the user to have accurate date of when the description was made in the real word. In a database, not all object informations are necessarily captured at the same time.",
+            "inspireSourcePath": "observationDate"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the phenomenon started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the phenomenon no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "dataset",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dataset",
+            "description": "featureId of the Existing land use data set to which this land use object belongs.",
+            "inspireSourcePath": "dataset.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_ExistingLandUseObject_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{7CD56D02-F5C6-469F-ABAE-596B87EB1902}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ExistingLandUseObject_hilucsLandUse",
+      "name": "ExistingLandUseObject_hilucsLandUse",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "hilucsLandUse"
+          },
+          {
+            "name": "hilucsLandUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hilucsLandUse_href",
+            "description": "URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue",
+            "inspireSourcePath": "hilucsLandUse{}.xlink_href"
+          },
+          {
+            "name": "hilucsLandUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hilucsLandUse",
+            "description": "Land use HILUCS classes that are present in this existing land use sample.",
+            "inspireSourcePath": "hilucsLandUse{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_ExistingLandUseObject_hilucsLandUse_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{2BC060E5-2885-4558-9F63-23468F7EB81A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ExistingLandUseObject_hilucsPresence",
+      "name": "ExistingLandUseObject_hilucsPresence",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "hilucsPresence"
+          },
+          {
+            "name": "orderedList_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "orderedList_href",
+            "description": "URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue",
+            "inspireSourcePath": "hilucsPresence.HILUCSPresence.orderedList{}.xlink_href"
+          },
+          {
+            "name": "orderedList",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "orderedList",
+            "description": "Land use HILUCS classes that are present in this existing land use object.",
+            "inspireSourcePath": "hilucsPresence.HILUCSPresence.orderedList{}.xlink_title"
+          },
+          {
+            "name": "percentage_hilucsValue_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_hilucsValue_href",
+            "description": "URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue",
+            "inspireSourcePath": "hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.hilucsValue.xlink_href"
+          },
+          {
+            "name": "percentage_hilucsValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_hilucsValue",
+            "description": "Land use HILUCS classes that are present in this existing land use object.",
+            "inspireSourcePath": "hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.hilucsValue.xlink_title"
+          },
+          {
+            "name": "percentage_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_percentage",
+            "description": "Percentage of land use object that is covered by this specific presence.\n\nNOTE The percentage is according to the socio-economic importance of the use. In section 5.2.1.1.2. examples of the use of percentages are given.",
+            "inspireSourcePath": "hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.percentage"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "GDB_7_RID",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{211B6E9A-A40E-40A2-B180-181875D77B15}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ExistingLandUseObject_specificLandUse",
+      "name": "ExistingLandUseObject_specificLandUse",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "specificLandUse"
+          },
+          {
+            "name": "specificLandUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specificLandUse_href",
+            "description": "URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue",
+            "inspireSourcePath": "specificLandUse{}.xlink_href"
+          },
+          {
+            "name": "specificLandUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specificLandUse",
+            "description": "Specific value category for this specific percentage. Value from the LandUseClassificationValue Codelist.",
+            "inspireSourcePath": "specificLandUse{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "GDB_8_RID",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{6CE7B465-75B4-411E-8DF8-31F4CEF69AAF}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ExistingLandUseObject_specificPresence",
+      "name": "ExistingLandUseObject_specificPresence",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 10,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "specificPresence"
+          },
+          {
+            "name": "orderedList_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "orderedList_href",
+            "description": "URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue",
+            "inspireSourcePath": "specificPresence.SpecificPresence.orderedList{}.xlink_href"
+          },
+          {
+            "name": "orderedList",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "orderedList",
+            "description": "Presence of one or several land use classification values in an area according to the code list",
+            "inspireSourcePath": "specificPresence.SpecificPresence.orderedList{}.xlink_title"
+          },
+          {
+            "name": "percentage_specificValue_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_specificValue_href",
+            "description": "URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue",
+            "inspireSourcePath": "specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.specificValue.xlink_href"
+          },
+          {
+            "name": "percentage_specificValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_specificValue",
+            "description": "Presence of one or several land use classification values in an area according to the code list",
+            "inspireSourcePath": "specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.specificValue.xlink_title"
+          },
+          {
+            "name": "percentage_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "percentage_percentage",
+            "description": "Percentage of land use object that is covered by a specific presence.\n\nNOTE The percentage is according to the socio-economic importance of the use. In section 5.2.1.1.2. examples of the use of percentages are given.",
+            "inspireSourcePath": "specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.percentage"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "GDB_10_RID",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{375AFC4A-FCF3-4699-BF12-0093FA331BA9}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Rel_ExistingLandUseDataSet_member",
+      "name": "Rel_ExistingLandUseDataSet_member",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 11,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{7CC6F796-C92F-4382-BE8A-F71EDE560E75}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "ExistingLandUseDataSet"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "ExistingLandUseDataSet_member"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "ExistingLandUseDataSet_member",
+      "backwardPathLabel": "ExistingLandUseDataSet",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_ExistingLandUseObject_hilucsLandUse",
+      "name": "Rel_ExistingLandUseObject_hilucsLandUse",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 12,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{46C28A98-E8AD-49E7-AA6A-D63632509D10}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "ExistingLandUseObject"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "ExistingLandUseObject_hilucsLandUse"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "ExistingLandUseObject_hilucsLandUse",
+      "backwardPathLabel": "ExistingLandUseObject",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_ExistingLandUseObject_hilucsPresence",
+      "name": "Rel_ExistingLandUseObject_hilucsPresence",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 13,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{F0BE3BE5-1231-46AE-819B-99B16883E7D1}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "ExistingLandUseObject"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "ExistingLandUseObject_hilucsPresence"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "ExistingLandUseObject_hilucsPresence",
+      "backwardPathLabel": "ExistingLandUseObject",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_ExistingLandUseObject_specificLandUse",
+      "name": "Rel_ExistingLandUseObject_specificLandUse",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 14,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{E852A94D-7FB3-4E09-8727-FFCCC61AFEAD}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "ExistingLandUseObject"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "ExistingLandUseObject_specificLandUse"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "ExistingLandUseObject_specificLandUse",
+      "backwardPathLabel": "ExistingLandUseObject",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_ExistingLandUseObject_specificPresence",
+      "name": "Rel_ExistingLandUseObject_specificPresence",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 15,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{2EDF7424-5E63-4AFC-A03D-A81FAE004993}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "ExistingLandUseObject"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "ExistingLandUseObject_specificPresence"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "ExistingLandUseObject_specificPresence",
+      "backwardPathLabel": "ExistingLandUseObject",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

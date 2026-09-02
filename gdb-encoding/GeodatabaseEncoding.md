@@ -1,7 +1,7 @@
 # INSPIRE UML-to-Geodatabase encoding rule
 
-`Version: 0.1`
-`Date: 2021-03-01`
+`Version: 1.0.0`
+`Date: 2026-07-25`
 
 ## Table of Contents
 
@@ -26,9 +26,9 @@
     * Identifiers
 * [INSPIRE Theme Encoding Rules](#inspire-theme-encoding-rules)
 
-[comment]: <>  (## Preface)
+## Preface
 
-[comment]: <>  (todo)
+todo
 
 
 
@@ -65,9 +65,7 @@ Currently these Application Schemas are covered:
 * [`Buildings3D`](Buildings3D.md)
 * [`EnvironmentalManagementFacilities`](EnvironmentalManagementFacilities.md)
 * [`ExistingLandUse`](ExistingLandUse.md)
-* [`NaturalRiskZones`](NaturalRiskZones.md)
 * [`PlannedLandUse`](PlannedLandUse.md)
-* [`ProtectedSites`](ProtectedSites.md)
 * [`SampledLandUse`](SampledLandUse.md)
 
 
@@ -112,7 +110,7 @@ D2.7 also contains a relevant recommendation:
 
 This section contains references to standards documents and related resources.
 
-[comment]: <>  (*To Do: Good Reference for the GDB format* *To Do: REVIEW THIS XX*)
+*To Do: Good Reference for the GDB format* *To Do: REVIEW THIS XX*
 
 * [Sustainability of Digital Formats: Planning for Library of Congress Collections – ESRI Geodatabase XML](https://www.loc.gov/preservation/digital/formats/fdd/fdd000295.shtml)
 * [GeoJSON - IETF RFC 7946](https://tools.ietf.org/html/rfc7946)
@@ -212,7 +210,7 @@ NOTE The INSPIRE Registry can provide the JSON representation of the code list a
 Property names remain as they are.
 
 *To Do: REVIEW THIS XX*
-If a property has a cardinality > 1, a suitable mapping needs to be found on a case-by-case basis. There is a [model transformation rule](/model-transformations/ExtraTablesMultiplicity.md) that describes how an extra table/featurclass can be used if the number of occurences of such a property can be very high. 
+If a property has a cardinality > 1, a suitable mapping needs to be found on a case-by-case basis. There is a [model transformation rule](/model-transformations/ExtraTablesMultiplicity.md) that describes how an extra table/featurclass can be used if the number of occurrences of such a property can be very high. 
 
 Properties that represent values from code lists are encoded using the `SimpleCodelistReference` [rule described here](/model-transformations/SimpleCodelistReference.md).
 

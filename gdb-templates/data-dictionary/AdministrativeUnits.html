@@ -1,3779 +1,1895 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20210702115739.0638327<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 13
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">1 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">6 Relationship
-			Classes</a><br/><a href="#Domains">1 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassAdministrativeBoundary">AdministrativeBoundary - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit1stOrder">AdministrativeUnit1stOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit1stOrder_residenceOfAuthority">AdministrativeUnit1stOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit2ndOrder">AdministrativeUnit2ndOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit2ndOrder_residenceOfAuthority">AdministrativeUnit2ndOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit3rdOrder">AdministrativeUnit3rdOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit3rdOrder_residenceOfAuthority">AdministrativeUnit3rdOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit4thOrder">AdministrativeUnit4thOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit4thOrder_residenceOfAuthority">AdministrativeUnit4thOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit5thOrder">AdministrativeUnit5thOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit5thOrder_residenceOfAuthority">AdministrativeUnit5thOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit6thOrder">AdministrativeUnit6thOrder - FeatureClass</a><br/><a href="#FeatureClassAdministrativeUnit6thOrder_residenceOfAuthority">AdministrativeUnit6thOrder_residenceOfAuthority - FeatureClass</a><br/><a href="#TableRelation_Unit_Boundary">Relation_Unit_Boundary - Table</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    <a href="#RelationshipClassRelAU1O_AU1O_residenceOfAuthority">RelAU1O_AU1O_residenceOfAuthority</a><br/><a href="#RelationshipClassRelAU2O_AU2O_residenceOfAuthority">RelAU2O_AU2O_residenceOfAuthority</a><br/><a href="#RelationshipClassRelAU3O_AU3O_residenceOfAuthority">RelAU3O_AU3O_residenceOfAuthority</a><br/><a href="#RelationshipClassRelAU4O_AU4O_residenceOfAuthority">RelAU4O_AU4O_residenceOfAuthority</a><br/><a href="#RelationshipClassRelAU5O_AU5O_residenceOfAuthority">RelAU5O_AU5O_residenceOfAuthority</a><br/><a href="#RelationshipClassRelAU6O_AU6O_residenceOfAuthority">RelAU6O_AU6O_residenceOfAuthority</a><br/>
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassAdministrativeBoundary"/>
-	<p><strong>AdministrativeBoundary - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeBoundary</td>
+				<td>Name</td>
+				<td id="Workspace_AdministrativeUnits.gdb">AdministrativeUnits.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeBoundary</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:34</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeBoundary</td>
+				<td><a href="#Table_AdministrativeUnit">AdministrativeUnit</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority">AdministrativeUnit_residenceOfAuthority</a></td>
+				<td>Table</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_Relation_Unit_Boundary">Relation_Unit_Boundary</a></td>
+				<td>Table</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_AdministrativeBoundary">AdministrativeBoundary</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_AdministrativeUnit_residenceOfAuthority">Rel_AdministrativeUnit_residenceOfAuthority</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>7</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">legalStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">legalStatus</td>
-	<td width="8%">Legal status of this administrative boundary.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_1</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_2</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_3</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_4</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_4</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_4_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_4_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_5</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_5</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_5_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_5_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_6</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_6</td>
-	<td width="8%">The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_6_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_6_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">technicalStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">technicalStatus</td>
-	<td width="8%">The technical status of the administrative boundary.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_AdministrativeUnit">AdministrativeUnit</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AdministrativeUnit">AdministrativeUnit</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AdministrativeUnit-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AdministrativeUnit-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{A1006290-89DB-49C3-BC13-29D4AFC9DF9C}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit1stOrder"/>
-	<p><strong>AdministrativeUnit1stOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder</td>
+				<td id="Table_AdministrativeUnit-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_AdministrativeUnit-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_AdministrativeUnit-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder</td>
+				<td id="Table_AdministrativeUnit-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AdministrativeUnit-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AdministrativeUnit-Field_nationalCode">nationalCode</td>
+				<td>nationalCode</td>
+				<td>String</td>
+				<td>Thematic identifier corresponding to the national administrative codes defined in each country.</td>
+				<td>nationalCode</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_AdministrativeUnit-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevel_href">nationalLevel_href</td>
+				<td>nationalLevel_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevel">nationalLevel</td>
+				<td>nationalLevel</td>
+				<td>String</td>
+				<td>Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
+				<td>nationalLevel.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_1">nationalLevelName_1</td>
+				<td>nationalLevelName_1</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established.</td>
+				<td>nationalLevelName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_1_locale">nationalLevelName_1_locale</td>
+				<td>nationalLevelName_1_locale</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established. — Language/locale (ISO code) of the text value.</td>
+				<td>nationalLevelName{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_2">nationalLevelName_2</td>
+				<td>nationalLevelName_2</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established.</td>
+				<td>nationalLevelName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_2_locale">nationalLevelName_2_locale</td>
+				<td>nationalLevelName_2_locale</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established. — Language/locale (ISO code) of the text value.</td>
+				<td>nationalLevelName{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_3">nationalLevelName_3</td>
+				<td>nationalLevelName_3</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established.</td>
+				<td>nationalLevelName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_nationalLevelName_3_locale">nationalLevelName_3_locale</td>
+				<td>nationalLevelName_3_locale</td>
+				<td>String</td>
+				<td>Name of the level in the national administrative hierarchy, at which the administrative unit is established. — Language/locale (ISO code) of the text value.</td>
+				<td>nationalLevelName{}.LocalisedCharacterString.locale</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_country">country</td>
+				<td>country</td>
+				<td>String</td>
+				<td>Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
+				<td>country.Country</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_1">name_1</td>
+				<td>name_1</td>
+				<td>String</td>
+				<td>Official national geographical name of the administrative unit, given in several languages where required.</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_1_lang">name_1_lang</td>
+				<td>name_1_lang</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_2">name_2</td>
+				<td>name_2</td>
+				<td>String</td>
+				<td>Official national geographical name of the administrative unit, given in several languages where required.</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_2_lang">name_2_lang</td>
+				<td>name_2_lang</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_3">name_3</td>
+				<td>name_3</td>
+				<td>String</td>
+				<td>Official national geographical name of the administrative unit, given in several languages where required.</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_name_3_lang">name_3_lang</td>
+				<td>name_3_lang</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Field_upperLevelUnit">upperLevelUnit</td>
+				<td>upperLevelUnit</td>
+				<td>Long Integer</td>
+				<td>A unit established at a higher level of national administrative hierarchy that this administrative unit administers.<br/><br/>NOTE Administrative units at the highest level of national hierarchy (i.e. the country) do not have upper level units. CONSTRAINT Each administrative unit at the level other than &#x27;1st order&#x27; (i.e. nationalLevel &lt;&gt; &#x27;1st order&#x27;) shall refer their upper level unit.</td>
+				<td>upperLevelUnit.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder</td>
+				<td id="Table_AdministrativeUnit-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeUnit-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeUnit-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit-Index_idx_AdministrativeUnit_fid">idx_AdministrativeUnit_fid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeUnit-Field_featureId">featureId</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_AdministrativeUnit_residenceOfAuthority">AdministrativeUnit_residenceOfAuthority</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority">AdministrativeUnit_residenceOfAuthority</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{F1A6BB2C-EFA5-4AE8-B6B6-E9D9D3714614}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>residenceOfAuthority</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Field_name">name</td>
+				<td>name</td>
+				<td>String</td>
+				<td>Name of the residence of authority.</td>
+				<td>residenceOfAuthority{}.ResidenceOfAuthority.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Field_name_lang">name_lang</td>
+				<td>name_lang</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe.</td>
+				<td>residenceOfAuthority{}.ResidenceOfAuthority.name.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeUnit_residenceOfAuthority-Index_idx_AdministrativeUnit_residenceOfAuthority_rid">idx_AdministrativeUnit_residenceOfAuthority_rid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_Relation_Unit_Boundary">Relation_Unit_Boundary</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_Relation_Unit_Boundary">Relation_Unit_Boundary</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_Relation_Unit_Boundary-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{2E8B6853-6DC1-4934-9231-5B5B07B091F9}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_Relation_Unit_Boundary-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_Relation_Unit_Boundary-Field_boundaryId">boundaryId</td>
+				<td>boundaryId</td>
+				<td>Long Integer</td>
+				<td>Reference to featureId field in table &#x27;AdministrativeBoundary&#x27;</td>
+				<td>boundary</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Relation_Unit_Boundary-Field_unitId">unitId</td>
+				<td>unitId</td>
+				<td>Long Integer</td>
+				<td>Reference to featureId field in table &#x27;AdministrativeUnit&#x27;</td>
+				<td>admUnit</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_Relation_Unit_Boundary-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_Relation_Unit_Boundary-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_AdministrativeBoundary">AdministrativeBoundary</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_AdministrativeBoundary">AdministrativeBoundary</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_AdministrativeBoundary-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_AdministrativeBoundary-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{3DF4DB7F-8D77-4BB9-AA5A-8FDC80583E35}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_country">country</td>
+				<td>country</td>
+				<td>String</td>
+				<td>Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
+				<td>country.Country</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_1_href">nationalLevel_1_href</td>
+				<td>nationalLevel_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_1">nationalLevel_1</td>
+				<td>nationalLevel_1</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_2_href">nationalLevel_2_href</td>
+				<td>nationalLevel_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_2">nationalLevel_2</td>
+				<td>nationalLevel_2</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_3_href">nationalLevel_3_href</td>
+				<td>nationalLevel_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_3">nationalLevel_3</td>
+				<td>nationalLevel_3</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_4_href">nationalLevel_4_href</td>
+				<td>nationalLevel_4_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_4">nationalLevel_4</td>
+				<td>nationalLevel_4</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_5_href">nationalLevel_5_href</td>
+				<td>nationalLevel_5_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_5">nationalLevel_5</td>
+				<td>nationalLevel_5</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_6_href">nationalLevel_6_href</td>
+				<td>nationalLevel_6_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - AdministrativeHierarchyLevel https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</td>
+				<td>nationalLevel{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_nationalLevel_6">nationalLevel_6</td>
+				<td>nationalLevel_6</td>
+				<td>String</td>
+				<td>The hierarchy levels of all adjacent administrative units this boundary is part of.</td>
+				<td>nationalLevel{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_legalStatus_href">legalStatus_href</td>
+				<td>legalStatus_href</td>
+				<td>String</td>
+				<td>Legal status of this administrative boundary.<br/><br/>NOTE The legal status is considered in terms of political agreement or disagreement of the administrative units separated by this boundary. — Code-list reference (URI) for the value.</td>
+				<td>legalStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_legalStatus">legalStatus</td>
+				<td>legalStatus</td>
+				<td>String</td>
+				<td>Legal status of this administrative boundary.<br/><br/>NOTE The legal status is considered in terms of political agreement or disagreement of the administrative units separated by this boundary.</td>
+				<td>legalStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_technicalStatus_href">technicalStatus_href</td>
+				<td>technicalStatus_href</td>
+				<td>String</td>
+				<td>The technical status of the administrative boundary.<br/><br/>NOTE The technical status of the boundary is considered in terms of its topological matching or not-matching with the borders of all separated administrative units. Edge-matched means that the same set of coordinates is used. — Code-list reference (URI) for the value.</td>
+				<td>technicalStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_technicalStatus">technicalStatus</td>
+				<td>technicalStatus</td>
+				<td>String</td>
+				<td>The technical status of the administrative boundary.<br/><br/>NOTE The technical status of the boundary is considered in terms of its topological matching or not-matching with the borders of all separated administrative units. Edge-matched means that the same set of coordinates is used.</td>
+				<td>technicalStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeBoundary-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_AdministrativeBoundary-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_AdministrativeBoundary-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_AdministrativeUnit_residenceOfAuthority">Rel_AdministrativeUnit_residenceOfAuthority</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_AdministrativeUnit_residenceOfAuthority">Rel_AdministrativeUnit_residenceOfAuthority</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_AdministrativeUnit">AdministrativeUnit</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_AdministrativeUnit-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_AdministrativeUnit_residenceOfAuthority">AdministrativeUnit_residenceOfAuthority</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>AdministrativeUnit_residenceOfAuthority</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>AdministrativeUnit</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{8656FD1E-CE25-44C1-890E-F1A55DDF5D9A}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit1stOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit1stOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit2ndOrder"/>
-	<p><strong>AdministrativeUnit2ndOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit2ndOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit2ndOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit3rdOrder"/>
-	<p><strong>AdministrativeUnit3rdOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit3rdOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit3rdOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit4thOrder"/>
-	<p><strong>AdministrativeUnit4thOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit4thOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit4thOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit5thOrder"/>
-	<p><strong>AdministrativeUnit5thOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit5thOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit5thOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit6thOrder"/>
-	<p><strong>AdministrativeUnit6thOrder - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">country</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">country</td>
-	<td width="8%">Two-character country code according to the Interinstitutional style guide published by the Publications Office of the European Union.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_lang</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_lang</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Official national geographical name of the administrative unit, given in several languages where required.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_lang</td>
-	<td width="8%">Language used in the name_3 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalCode</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalCode</td>
-	<td width="8%">Thematic identifier corresponding to the national administrative codes defined in each country.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel</td>
-	<td width="8%">Level in the national administrative hierarchy, at which the administrative unit is established. Value from the AdminstrativeHierarchyLevel Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevel_href</td>
-	<td width="8%">URI from the INSPIRE code list register - AdministrativeHierarchyLevel <a href="https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel">https://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel</a></td>
-	<td width="8%"><a href="#DomainAdministrativeHierarchyLevel">AdministrativeHierarchyLevel</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_1_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_2_locale</td>
-	<td width="8%">Locale of nationalLevelName_2</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3</td>
-	<td width="8%">Name of the level in the national administrative hierarchy, at which  the administrative unit is established.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">nationalLevelName_3_locale</td>
-	<td width="8%">Locale of nationalLevelName_1</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">upperLevelUnit</td>
-	<td width="8%">A unit established at a higher level of national administrative hierarchy that this administrative unit administers.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassAdministrativeUnit6thOrder_residenceOfAuthority"/>
-	<p><strong>AdministrativeUnit6thOrder_residenceOfAuthority - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_lang</td>
-	<td width="8%">Language used in the name field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'AdministrativeUnit'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	<p><hr/><a name="TableRelation_Unit_Boundary"/>
-	<p><strong>Relation_Unit_Boundary - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">Relation_Unit_Boundary</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">Relation_Unit_Boundary</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">Relation_Unit_Boundary</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">boundaryId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">boundaryId</td>
-	<td width="8%">Reference to featureId field in table 'AdministrativeBoundary'</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">unitId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">unitId</td>
-	<td width="8%">Reference to featureId field in table 'AdministrativeUnit'</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p>
-
-    <p><hr/><a name="RelationshipClassRelAU1O_AU1O_residenceOfAuthority"/>
-	<p><strong>RelAU1O_AU1O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU1O_AU1O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit1stOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU1O_AU1O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit1stOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit1stOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelAU2O_AU2O_residenceOfAuthority"/>
-	<p><strong>RelAU2O_AU2O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU2O_AU2O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit2ndOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU2O_AU2O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit2ndOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit2ndOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelAU3O_AU3O_residenceOfAuthority"/>
-	<p><strong>RelAU3O_AU3O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU3O_AU3O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit3rdOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU3O_AU3O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit3rdOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit3rdOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelAU4O_AU4O_residenceOfAuthority"/>
-	<p><strong>RelAU4O_AU4O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU4O_AU4O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit4thOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU4O_AU4O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit4thOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit4thOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelAU5O_AU5O_residenceOfAuthority"/>
-	<p><strong>RelAU5O_AU5O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU5O_AU5O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit5thOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU5O_AU5O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit5thOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit5thOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelAU6O_AU6O_residenceOfAuthority"/>
-	<p><strong>RelAU6O_AU6O_residenceOfAuthority - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelAU6O_AU6O_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder_residenceOfAuthority</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">AdministrativeUnit6thOrder</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelAU6O_AU6O_residenceOfAuthority</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">AdministrativeUnit6thOrder</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">AdministrativeUnit6thOrder_residenceOfAuthority</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p>
-	
-    <p>
-    <hr/><a name="DomainAdministrativeHierarchyLevel"/>
-	<p><strong>AdministrativeHierarchyLevel - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">AdministrativeHierarchyLevel</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/1stOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/1stOrder</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/2ndOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/2ndOrder</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/3rdOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/3rdOrder</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/4thOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/4thOrder</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/5thOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/5thOrder</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/6thOrder</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/AdministrativeHierarchyLevel/6thOrder</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

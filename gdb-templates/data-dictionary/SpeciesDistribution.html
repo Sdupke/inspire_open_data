@@ -1,2097 +1,2904 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20251028125915.4109073<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 4
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">0 Relationship
-			Classes</a><br/><a href="#Domains">9 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassSpeciesDistributionDataSet">SpeciesDistributionDataSet - FeatureClass</a><br/><a href="#FeatureClassSpeciesDistributionUnitL">SpeciesDistributionUnitL - FeatureClass</a><br/><a href="#FeatureClassSpeciesDistributionUnitP">SpeciesDistributionUnitP - FeatureClass</a><br/><a href="#FeatureClassSpeciesDistributionUnitS">SpeciesDistributionUnitS - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainCountingMethodValue">CountingMethodValue</a><br/><a href="#DomainCountingMethodValue_value">CountingMethodValue_value</a><br/><a href="#DomainLegislationLevelValue">LegislationLevelValue</a><br/><a href="#DomainOccurrenceCategoryValue">OccurrenceCategoryValue</a><br/><a href="#DomainOccurrenceCategoryValue_value">OccurrenceCategoryValue_value</a><br/><a href="#DomainQualifierValue">QualifierValue</a><br/><a href="#DomainQualifierValue_value">QualifierValue_value</a><br/><a href="#DomainReferenceSpeciesSchemeValue">ReferenceSpeciesSchemeValue</a><br/><a href="#DomainReferenceSpeciesSchemeValue_value">ReferenceSpeciesSchemeValue_value</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassSpeciesDistributionDataSet"/>
-	<p><strong>SpeciesDistributionDataSet - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionDataSet</td>
+				<td>Name</td>
+				<td id="Workspace_SpeciesDistribution.gdb">SpeciesDistribution.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionDataSet</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:40:10</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionDataSet</td>
+				<td><a href="#Table_SpeciesDistributionDataSet">SpeciesDistributionDataSet</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_SpeciesDistributionUnitP">SpeciesDistributionUnitP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_SpeciesDistributionUnitL">SpeciesDistributionUnitL</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_SpeciesDistributionUnitS">SpeciesDistributionUnitS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>6</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">documentBasis_date</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">documentBasis_date</td>
-	<td width="8%">Date of creation, publication or revision of the document.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">documentBasis_level_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">documentBasis_level_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LegislationLevelValue <a href="https://inspire.ec.europa.eu/codelist/LegislationLevelValue">https://inspire.ec.europa.eu/codelist/LegislationLevelValue</a></td>
-	<td width="8%"><a href="#DomainLegislationLevelValue">LegislationLevelValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">documentBasis_link</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">documentBasis_link</td>
-	<td width="8%">Link to an online version of the document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">documentBasis_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">documentBasis_name</td>
-	<td width="8%">Name of the document.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">documentBasis_type</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">documentBasis_type</td>
-	<td width="8%">Type of the Document. Either DocumentCitation or LegislationCitation.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Name of the residence of authority.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_SpeciesDistributionDataSet">SpeciesDistributionDataSet</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_SpeciesDistributionDataSet">SpeciesDistributionDataSet</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_SpeciesDistributionDataSet-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_SpeciesDistributionDataSet-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{0566985F-74A6-4E03-822E-C08730EF1242}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassSpeciesDistributionUnitL"/>
-	<p><strong>SpeciesDistributionUnitL - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitL</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitL</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_SpeciesDistributionDataSet-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_name">name</td>
+				<td>name</td>
+				<td>String</td>
+				<td>Name of a specific data set provided for Species Distribution.<br/><br/>A short descriptive identification name for a specific dataset provided by an institution. EXAMPLE 1 Redlisted_species_Norway EXAMPLE 2 Invasive_alien_species_ Ireland EXAMPLE 3 Articles17_report_Germany</td>
+				<td>name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_date">documentBasis_date</td>
+				<td>documentBasis_date</td>
+				<td>Date</td>
+				<td>Date of creation, publication or revision of the document.</td>
+				<td>documentBasis{}.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_link">documentBasis_link</td>
+				<td>documentBasis_link</td>
+				<td>String</td>
+				<td>Link to an online version of the document</td>
+				<td>documentBasis{}.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_name">documentBasis_name</td>
+				<td>documentBasis_name</td>
+				<td>String</td>
+				<td>Name of the document.</td>
+				<td>documentBasis{}.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_level_href">documentBasis_level_href</td>
+				<td>documentBasis_level_href</td>
+				<td>String</td>
+				<td>The level at which the legislative instrument is adopted.</td>
+				<td>documentBasis{}.citationLevel.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_level">documentBasis_level</td>
+				<td>documentBasis_level</td>
+				<td>String</td>
+				<td>Reference to or citation of a document describing a campaign or a legal act which is the basis for the data set.</td>
+				<td>documentBasis{}.citationLevel.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Field_documentBasis_type">documentBasis_type</td>
+				<td>documentBasis_type</td>
+				<td>String</td>
+				<td>Type of the Document. Either DocumentCitation or LegislationCitation.</td>
+				<td>documentBasis{}.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitL</td>
+				<td id="Table_SpeciesDistributionDataSet-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionDataSet-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionDataSet-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionDataSet-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_SpeciesDistributionUnitP">SpeciesDistributionUnitP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_SpeciesDistributionUnitP">SpeciesDistributionUnitP</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dataSet</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dataSet</td>
-	<td width="8%">featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">The date when the collecting of the original species occurrence data started.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">The date when the collecting of the original species occurrence data stopped.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">The species population density in the species distribution unit. A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue_value">OccurrenceCategoryValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">URI from the INSPIRE code list register - OccurrenceCategoryValue <a href="https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue">https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue</a></td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue">OccurrenceCategoryValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">Method of providing a number for the indication of the abundance of a species within a specific species distribution unit. To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
-	<td width="8%"><a href="#DomainCountingMethodValue_value">CountingMethodValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingMethodValue <a href="https://inspire.ec.europa.eu/codelist/CountingMethodValue">https://inspire.ec.europa.eu/codelist/CountingMethodValue</a></td>
-	<td width="8%"><a href="#DomainCountingMethodValue">CountingMethodValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit. This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
-	<td width="8%"><a href="#DomainCountingUnitValue_value">CountingUnitValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingUnitValue <a href="https://inspire.ec.europa.eu/codelist/CountingUnitValue">https://inspire.ec.europa.eu/codelist/CountingUnitValue</a></td>
-	<td width="8%"><a href="#DomainCountingUnitValue">CountingUnitValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
-	<td width="8%"><a href="#DomainPopulationTypeValue_value">PopulationTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - PopulationTypeValue <a href="https://inspire.ec.europa.eu/codelist/PopulationTypeValue">https://inspire.ec.europa.eu/codelist/PopulationTypeValue</a></td>
-	<td width="8%"><a href="#DomainPopulationTypeValue">PopulationTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">Boolean value that indicates whether the location of a specific species is sensitive.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">Identifier used in national nomenclature. The taxonID used in national nomenclature databases.</td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue_value">LocalSpeciesNameCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LocalSpeciesNameCodeValue <a href="https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue">https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue">LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">Scientific name, including the author, used in national nomenclature with its national taxonomic concept.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">Name of local species classification scheme (bibliographic reference).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">Specifies the taxonomic concept relationship between local species identifier and the reference species identifier. Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes,  overlaps or excludes</td>
-	<td width="8%"><a href="#DomainQualifierValue_value">QualifierValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">URI from the INSPIRE code list register - QualifierValue <a href="https://inspire.ec.europa.eu/codelist/QualifierValue">https://inspire.ec.europa.eu/codelist/QualifierValue</a></td>
-	<td width="8%"><a href="#DomainQualifierValue">QualifierValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">Identifier of one of the reference lists given by the referenceSpeciesScheme. In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue_value">ReferenceSpeciesCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesCodeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue">ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">The scientific name, including the author, used in the authorized ReferenceSpeciesScheme. The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped. Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue_value">ReferenceSpeciesSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesSchemeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue">ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{F7D03594-6BEE-45F3-A072-E1FCB00CAFB6}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_refSpeciesId_href">name_refSpeciesId_href</td>
+				<td>name_refSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_refSpeciesId">name_refSpeciesId</td>
+				<td>name_refSpeciesId</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_refSpeciesScheme_href">name_refSpeciesScheme_href</td>
+				<td>name_refSpeciesScheme_href</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_refSpeciesScheme">name_refSpeciesScheme</td>
+				<td>name_refSpeciesScheme</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_refSpeciesName">name_refSpeciesName</td>
+				<td>name_refSpeciesName</td>
+				<td>String</td>
+				<td>The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.<br/><br/>The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_localSpeciesId_href">name_localSpeciesId_href</td>
+				<td>name_localSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_localSpeciesId">name_localSpeciesId</td>
+				<td>name_localSpeciesId</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_localSpeciesScheme">name_localSpeciesScheme</td>
+				<td>name_localSpeciesScheme</td>
+				<td>String</td>
+				<td>Name of local species classification scheme (bibliographic reference).</td>
+				<td>speciesName.SpeciesNameType.localSpeciesScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_localSpeciesName">name_localSpeciesName</td>
+				<td>name_localSpeciesName</td>
+				<td>String</td>
+				<td>Scientific name, including the author, used in national nomenclature with its national taxonomic concept.<br/><br/>The LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_qualifier_href">name_qualifier_href</td>
+				<td>name_qualifier_href</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_name_qualifier">name_qualifier</td>
+				<td>name_qualifier</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_occurrenceCategory_href">dI_occurrenceCategory_href</td>
+				<td>dI_occurrenceCategory_href</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_occurrenceCategory">dI_occurrenceCategory</td>
+				<td>dI_occurrenceCategory</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_residencyStatus_href">dI_residencyStatus_href</td>
+				<td>dI_residencyStatus_href</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_residencyStatus">dI_residencyStatus</td>
+				<td>dI_residencyStatus</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_countingMethod_href">dI_popSize_countingMethod_href</td>
+				<td>dI_popSize_countingMethod_href</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_countingMethod">dI_popSize_countingMethod</td>
+				<td>dI_popSize_countingMethod</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_countingUnit_href">dI_popSize_countingUnit_href</td>
+				<td>dI_popSize_countingUnit_href</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_countingUnit">dI_popSize_countingUnit</td>
+				<td>dI_popSize_countingUnit</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_upperBound">dI_popSize_upperBound</td>
+				<td>dI_popSize_upperBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_popSize_lowerBound">dI_popSize_lowerBound</td>
+				<td>dI_popSize_lowerBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_sensitiveInfo">dI_sensitiveInfo</td>
+				<td>dI_sensitiveInfo</td>
+				<td>Short Integer</td>
+				<td>Boolean value that indicates whether the location of a specific species is sensitive.<br/><br/>This can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.</td>
+				<td>distributionInfo{}.DistributionInfoType.sensitiveInfo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_populationType_href">dI_populationType_href</td>
+				<td>dI_populationType_href</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_populationType">dI_populationType</td>
+				<td>dI_populationType</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_collectedFrom">dI_collectedFrom</td>
+				<td>dI_collectedFrom</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data started.<br/><br/>The starting date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dI_collectedTo">dI_collectedTo</td>
+				<td>dI_collectedTo</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data stopped.<br/><br/>The last date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Field_dataSet">dataSet</td>
+				<td>dataSet</td>
+				<td>Long Integer</td>
+				<td>featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
+				<td>dataSet.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitP-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_SpeciesDistributionUnitL">SpeciesDistributionUnitL</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_SpeciesDistributionUnitL">SpeciesDistributionUnitL</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitL-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{693F3264-E10E-458C-88D7-57EC740478A3}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_refSpeciesId_href">name_refSpeciesId_href</td>
+				<td>name_refSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_refSpeciesId">name_refSpeciesId</td>
+				<td>name_refSpeciesId</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_refSpeciesScheme_href">name_refSpeciesScheme_href</td>
+				<td>name_refSpeciesScheme_href</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_refSpeciesScheme">name_refSpeciesScheme</td>
+				<td>name_refSpeciesScheme</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_refSpeciesName">name_refSpeciesName</td>
+				<td>name_refSpeciesName</td>
+				<td>String</td>
+				<td>The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.<br/><br/>The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_localSpeciesId_href">name_localSpeciesId_href</td>
+				<td>name_localSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_localSpeciesId">name_localSpeciesId</td>
+				<td>name_localSpeciesId</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_localSpeciesScheme">name_localSpeciesScheme</td>
+				<td>name_localSpeciesScheme</td>
+				<td>String</td>
+				<td>Name of local species classification scheme (bibliographic reference).</td>
+				<td>speciesName.SpeciesNameType.localSpeciesScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_localSpeciesName">name_localSpeciesName</td>
+				<td>name_localSpeciesName</td>
+				<td>String</td>
+				<td>Scientific name, including the author, used in national nomenclature with its national taxonomic concept.<br/><br/>The LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_qualifier_href">name_qualifier_href</td>
+				<td>name_qualifier_href</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_name_qualifier">name_qualifier</td>
+				<td>name_qualifier</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_occurrenceCategory_href">dI_occurrenceCategory_href</td>
+				<td>dI_occurrenceCategory_href</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_occurrenceCategory">dI_occurrenceCategory</td>
+				<td>dI_occurrenceCategory</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_residencyStatus_href">dI_residencyStatus_href</td>
+				<td>dI_residencyStatus_href</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_residencyStatus">dI_residencyStatus</td>
+				<td>dI_residencyStatus</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_countingMethod_href">dI_popSize_countingMethod_href</td>
+				<td>dI_popSize_countingMethod_href</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_countingMethod">dI_popSize_countingMethod</td>
+				<td>dI_popSize_countingMethod</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_countingUnit_href">dI_popSize_countingUnit_href</td>
+				<td>dI_popSize_countingUnit_href</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_countingUnit">dI_popSize_countingUnit</td>
+				<td>dI_popSize_countingUnit</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_upperBound">dI_popSize_upperBound</td>
+				<td>dI_popSize_upperBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_popSize_lowerBound">dI_popSize_lowerBound</td>
+				<td>dI_popSize_lowerBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_sensitiveInfo">dI_sensitiveInfo</td>
+				<td>dI_sensitiveInfo</td>
+				<td>Short Integer</td>
+				<td>Boolean value that indicates whether the location of a specific species is sensitive.<br/><br/>This can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.</td>
+				<td>distributionInfo{}.DistributionInfoType.sensitiveInfo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_populationType_href">dI_populationType_href</td>
+				<td>dI_populationType_href</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_populationType">dI_populationType</td>
+				<td>dI_populationType</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_collectedFrom">dI_collectedFrom</td>
+				<td>dI_collectedFrom</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data started.<br/><br/>The starting date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dI_collectedTo">dI_collectedTo</td>
+				<td>dI_collectedTo</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data stopped.<br/><br/>The last date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Field_dataSet">dataSet</td>
+				<td>dataSet</td>
+				<td>Long Integer</td>
+				<td>featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
+				<td>dataSet.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitL-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitL-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_SpeciesDistributionUnitS">SpeciesDistributionUnitS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_SpeciesDistributionUnitS">SpeciesDistributionUnitS</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_SpeciesDistributionUnitS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{62703977-7F6C-4BD8-BC16-8F630A49F8FB}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_refSpeciesId_href">name_refSpeciesId_href</td>
+				<td>name_refSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_refSpeciesId">name_refSpeciesId</td>
+				<td>name_refSpeciesId</td>
+				<td>String</td>
+				<td>Identifier of one of the reference lists given by the referenceSpeciesScheme.<br/><br/>In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_refSpeciesScheme_href">name_refSpeciesScheme_href</td>
+				<td>name_refSpeciesScheme_href</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_refSpeciesScheme">name_refSpeciesScheme</td>
+				<td>name_refSpeciesScheme</td>
+				<td>String</td>
+				<td>Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped.<br/><br/>Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_refSpeciesName">name_refSpeciesName</td>
+				<td>name_refSpeciesName</td>
+				<td>String</td>
+				<td>The scientific name, including the author, used in the authorized ReferenceSpeciesScheme.<br/><br/>The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
+				<td>speciesName.SpeciesNameType.referenceSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_localSpeciesId_href">name_localSpeciesId_href</td>
+				<td>name_localSpeciesId_href</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases. — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_localSpeciesId">name_localSpeciesId</td>
+				<td>name_localSpeciesId</td>
+				<td>String</td>
+				<td>Identifier used in national nomenclature.<br/><br/>The taxonID used in national nomenclature databases.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesId.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_localSpeciesScheme">name_localSpeciesScheme</td>
+				<td>name_localSpeciesScheme</td>
+				<td>String</td>
+				<td>Name of local species classification scheme (bibliographic reference).</td>
+				<td>speciesName.SpeciesNameType.localSpeciesScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_localSpeciesName">name_localSpeciesName</td>
+				<td>name_localSpeciesName</td>
+				<td>String</td>
+				<td>Scientific name, including the author, used in national nomenclature with its national taxonomic concept.<br/><br/>The LocalSpeciesName provides nomenclatural and taxonomical information about the locally used species name and the taxonomic concepts implied by the use of this name according to a given reference. If omitted the name and concept given by the referenceSpeciesId according to the referenceSpeciesScheme has been used locally.</td>
+				<td>speciesName.SpeciesNameType.localSpeciesName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_qualifier_href">name_qualifier_href</td>
+				<td>name_qualifier_href</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes — Code-list reference (URI) for the value.</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_name_qualifier">name_qualifier</td>
+				<td>name_qualifier</td>
+				<td>String</td>
+				<td>Specifies the taxonomic concept relationship between local species identifier and the reference species identifier.<br/><br/>Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes, overlaps or excludes</td>
+				<td>speciesName.SpeciesNameType.qualifier.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_occurrenceCategory_href">dI_occurrenceCategory_href</td>
+				<td>dI_occurrenceCategory_href</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_occurrenceCategory">dI_occurrenceCategory</td>
+				<td>dI_occurrenceCategory</td>
+				<td>String</td>
+				<td>The species population density in the species distribution unit.<br/><br/>A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
+				<td>distributionInfo{}.DistributionInfoType.occurrenceCategory.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_residencyStatus_href">dI_residencyStatus_href</td>
+				<td>dI_residencyStatus_href</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_residencyStatus">dI_residencyStatus</td>
+				<td>dI_residencyStatus</td>
+				<td>String</td>
+				<td>Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
+				<td>distributionInfo{}.DistributionInfoType.residencyStatus.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_countingMethod_href">dI_popSize_countingMethod_href</td>
+				<td>dI_popSize_countingMethod_href</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_countingMethod">dI_popSize_countingMethod</td>
+				<td>dI_popSize_countingMethod</td>
+				<td>String</td>
+				<td>Method of providing a number for the indication of the abundance of a species within a specific species distribution unit.<br/><br/>To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingMethod.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_countingUnit_href">dI_popSize_countingUnit_href</td>
+				<td>dI_popSize_countingUnit_href</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts. — Code-list reference (URI) for the value.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_countingUnit">dI_popSize_countingUnit</td>
+				<td>dI_popSize_countingUnit</td>
+				<td>String</td>
+				<td>What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit.<br/><br/>This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.countingUnit.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_upperBound">dI_popSize_upperBound</td>
+				<td>dI_popSize_upperBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_popSize_lowerBound">dI_popSize_lowerBound</td>
+				<td>dI_popSize_lowerBound</td>
+				<td>Long Integer</td>
+				<td>A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
+				<td>distributionInfo{}.DistributionInfoType.populationSize.PopulationSizeType.populationSize.RangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_sensitiveInfo">dI_sensitiveInfo</td>
+				<td>dI_sensitiveInfo</td>
+				<td>Short Integer</td>
+				<td>Boolean value that indicates whether the location of a specific species is sensitive.<br/><br/>This can be used to filter out or generalize sensitive data. Generalized representation can be larger spatial objects e.g. grid cells. NOTE A species location e.g. breeding location, of vulnerable, endangered or protected species may by law be excluded from distribution or spatially generalised from detailed locations to lower resolutions in more extensive grid cells to avoid environmental crime.</td>
+				<td>distributionInfo{}.DistributionInfoType.sensitiveInfo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_populationType_href">dI_populationType_href</td>
+				<td>dI_populationType_href</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_populationType">dI_populationType</td>
+				<td>dI_populationType</td>
+				<td>String</td>
+				<td>The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
+				<td>distributionInfo{}.DistributionInfoType.populationType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_collectedFrom">dI_collectedFrom</td>
+				<td>dI_collectedFrom</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data started.<br/><br/>The starting date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dI_collectedTo">dI_collectedTo</td>
+				<td>dI_collectedTo</td>
+				<td>Date</td>
+				<td>The date when the collecting of the original species occurrence data stopped.<br/><br/>The last date for the collection/registration of the primary species occurrence data.</td>
+				<td>distributionInfo{}.DistributionInfoType.collectedTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>NOTE This date is recorded to enable the generation of change only update files.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Field_dataSet">dataSet</td>
+				<td>dataSet</td>
+				<td>Long Integer</td>
+				<td>featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
+				<td>dataSet.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_SpeciesDistributionUnitS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_SpeciesDistributionUnitS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassSpeciesDistributionUnitP"/>
-	<p><strong>SpeciesDistributionUnitP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitP</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitP</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitP</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dataSet</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dataSet</td>
-	<td width="8%">featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">The date when the collecting of the original species occurrence data started.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">The date when the collecting of the original species occurrence data stopped.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">The species population density in the species distribution unit. A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue_value">OccurrenceCategoryValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">URI from the INSPIRE code list register - OccurrenceCategoryValue <a href="https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue">https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue</a></td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue">OccurrenceCategoryValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">Method of providing a number for the indication of the abundance of a species within a specific species distribution unit. To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
-	<td width="8%"><a href="#DomainCountingMethodValue_value">CountingMethodValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingMethodValue <a href="https://inspire.ec.europa.eu/codelist/CountingMethodValue">https://inspire.ec.europa.eu/codelist/CountingMethodValue</a></td>
-	<td width="8%"><a href="#DomainCountingMethodValue">CountingMethodValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit. This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
-	<td width="8%"><a href="#DomainCountingUnitValue_value">CountingUnitValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingUnitValue <a href="https://inspire.ec.europa.eu/codelist/CountingUnitValue">https://inspire.ec.europa.eu/codelist/CountingUnitValue</a></td>
-	<td width="8%"><a href="#DomainCountingUnitValue">CountingUnitValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
-	<td width="8%"><a href="#DomainPopulationTypeValue_value">PopulationTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - PopulationTypeValue <a href="https://inspire.ec.europa.eu/codelist/PopulationTypeValue">https://inspire.ec.europa.eu/codelist/PopulationTypeValue</a></td>
-	<td width="8%"><a href="#DomainPopulationTypeValue">PopulationTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">Boolean value that indicates whether the location of a specific species is sensitive.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">Identifier used in national nomenclature. The taxonID used in national nomenclature databases.</td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue_value">LocalSpeciesNameCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LocalSpeciesNameCodeValue <a href="https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue">https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue">LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">Scientific name, including the author, used in national nomenclature with its national taxonomic concept.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">Name of local species classification scheme (bibliographic reference).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">Specifies the taxonomic concept relationship between local species identifier and the reference species identifier. Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes,  overlaps or excludes</td>
-	<td width="8%"><a href="#DomainQualifierValue_value">QualifierValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">URI from the INSPIRE code list register - QualifierValue <a href="https://inspire.ec.europa.eu/codelist/QualifierValue">https://inspire.ec.europa.eu/codelist/QualifierValue</a></td>
-	<td width="8%"><a href="#DomainQualifierValue">QualifierValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">Identifier of one of the reference lists given by the referenceSpeciesScheme. In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue_value">ReferenceSpeciesCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesCodeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue">ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">The scientific name, including the author, used in the authorized ReferenceSpeciesScheme. The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped. Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue_value">ReferenceSpeciesSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesSchemeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue">ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassSpeciesDistributionUnitS"/>
-	<p><strong>SpeciesDistributionUnitS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">SpeciesDistributionUnitS</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dataSet</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dataSet</td>
-	<td width="8%">featureId of the SpeciesdistributiinDataset this feature belongs to.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedFrom</td>
-	<td width="8%">The date when the collecting of the original species occurrence data started.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dI_collectedTo</td>
-	<td width="8%">The date when the collecting of the original species occurrence data stopped.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory</td>
-	<td width="8%">The species population density in the species distribution unit. A species abundance (population density) in classes (common, rare, very rare, present or absent) in an individual species distribution unit.</td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue_value">OccurrenceCategoryValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_occurrenceCategory_href</td>
-	<td width="8%">URI from the INSPIRE code list register - OccurrenceCategoryValue <a href="https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue">https://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue</a></td>
-	<td width="8%"><a href="#DomainOccurrenceCategoryValue">OccurrenceCategoryValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod</td>
-	<td width="8%">Method of providing a number for the indication of the abundance of a species within a specific species distribution unit. To obtain a density or abundance estimate the data set provider can either count, estimate or calculate the population abundance.</td>
-	<td width="8%"><a href="#DomainCountingMethodValue_value">CountingMethodValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingMethod_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingMethodValue <a href="https://inspire.ec.europa.eu/codelist/CountingMethodValue">https://inspire.ec.europa.eu/codelist/CountingMethodValue</a></td>
-	<td width="8%"><a href="#DomainCountingMethodValue">CountingMethodValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit</td>
-	<td width="8%">What has been counted, estimated or calculated when compiling information on the abundance of a species within the species distribution unit. This parameter defines which species population units that has collected or retrieved. EXAMPLE Colonies, individuals, juvenile, larvae, pairs, shoals, shoots, tufts.</td>
-	<td width="8%"><a href="#DomainCountingUnitValue_value">CountingUnitValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_popSize_countingUnit_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CountingUnitValue <a href="https://inspire.ec.europa.eu/codelist/CountingUnitValue">https://inspire.ec.europa.eu/codelist/CountingUnitValue</a></td>
-	<td width="8%"><a href="#DomainCountingUnitValue">CountingUnitValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_lowerBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of upper bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dI_popSize_upperBound</td>
-	<td width="8%">A range value indicating the counted, estimated or calculated occurrences or population sizes using upper and lower bounds. Value of lower bound.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType</td>
-	<td width="8%">The permanency of populations, particularly with regard to migratory species within a given species distribution unit. These values are used for Natura2000 (revised SDF).</td>
-	<td width="8%"><a href="#DomainPopulationTypeValue_value">PopulationTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_populationType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - PopulationTypeValue <a href="https://inspire.ec.europa.eu/codelist/PopulationTypeValue">https://inspire.ec.europa.eu/codelist/PopulationTypeValue</a></td>
-	<td width="8%"><a href="#DomainPopulationTypeValue">PopulationTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dI_residencyStatus_href</td>
-	<td width="8%">Information on the status of residency of a species regarding nativeness versus introduction and permanency.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">SmallInteger</td>
-	<td width="3%">2</td>
-	<td width="8%">dI_sensitiveInfo</td>
-	<td width="8%">Boolean value that indicates whether the location of a specific species is sensitive.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId</td>
-	<td width="8%">Identifier used in national nomenclature. The taxonID used in national nomenclature databases.</td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue_value">LocalSpeciesNameCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LocalSpeciesNameCodeValue <a href="https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue">https://inspire.ec.europa.eu/codelist/LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"><a href="#DomainLocalSpeciesNameCodeValue">LocalSpeciesNameCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesName</td>
-	<td width="8%">Scientific name, including the author, used in national nomenclature with its national taxonomic concept.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_localSpeciesScheme</td>
-	<td width="8%">Name of local species classification scheme (bibliographic reference).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier</td>
-	<td width="8%">Specifies the taxonomic concept relationship between local species identifier and the reference species identifier. Defines how the local species name conceptually is related to the referenceSpeciesID, either congruent, included in, includes,  overlaps or excludes</td>
-	<td width="8%"><a href="#DomainQualifierValue_value">QualifierValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_qualifier_href</td>
-	<td width="8%">URI from the INSPIRE code list register - QualifierValue <a href="https://inspire.ec.europa.eu/codelist/QualifierValue">https://inspire.ec.europa.eu/codelist/QualifierValue</a></td>
-	<td width="8%"><a href="#DomainQualifierValue">QualifierValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId</td>
-	<td width="8%">Identifier of one of the reference lists given by the referenceSpeciesScheme. In the referenceSpeciesScheme the species IDs are linked to scientific names and corresponding authors using GUIDs</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue_value">ReferenceSpeciesCodeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesId_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesCodeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesCodeValue">ReferenceSpeciesCodeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesName</td>
-	<td width="8%">The scientific name, including the author, used in the authorized ReferenceSpeciesScheme. The authorized ReferenceSpeciesScheme (EU-Nomen, Unis and Nature Directives) provides reference species lists which defines the ReferenceSpeciesName with its scientific name plus author and ReferenceSpeciesId.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme</td>
-	<td width="8%">Reference list defining a nomenclatural and taxonomical standard to which all local names and taxonomic concepts shall be mapped. Code list of accepted PAN-European taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) Natura2000. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, Natura2000 can be used.</td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue_value">ReferenceSpeciesSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_refSpeciesScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ReferenceSpeciesSchemeValue <a href="https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue">https://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"><a href="#DomainReferenceSpeciesSchemeValue">ReferenceSpeciesSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    
-	
-    <p>
-    <hr/><a name="DomainCountingMethodValue"/>
-	<p><strong>CountingMethodValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">CountingMethodValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/counted</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/counted</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/estimated</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/estimated</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/calculated</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CountingMethodValue/calculated</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainCountingMethodValue_value"/>
-	<p><strong>CountingMethodValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">CountingMethodValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">counted</td>
-				<td width="20%">counted</td>
-			</tr><tr>
-				<td width="20%">estimated</td>
-				<td width="20%">estimated</td>
-			</tr><tr>
-				<td width="20%">calculated</td>
-				<td width="20%">calculated</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainLegislationLevelValue"/>
-	<p><strong>LegislationLevelValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">LegislationLevelValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/international</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/international</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/european</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/european</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/national</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/national</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/sub-national</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/LegislationLevelValue/sub-national</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainOccurrenceCategoryValue"/>
-	<p><strong>OccurrenceCategoryValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">OccurrenceCategoryValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/common</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/common</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/rare</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/rare</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/veryRare</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/veryRare</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/present</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/present</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/absent</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/OccurrenceCategoryValue/absent</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainOccurrenceCategoryValue_value"/>
-	<p><strong>OccurrenceCategoryValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">OccurrenceCategoryValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">common</td>
-				<td width="20%">common</td>
-			</tr><tr>
-				<td width="20%">rare</td>
-				<td width="20%">rare</td>
-			</tr><tr>
-				<td width="20%">veryRare</td>
-				<td width="20%">veryRare</td>
-			</tr><tr>
-				<td width="20%">present</td>
-				<td width="20%">present</td>
-			</tr><tr>
-				<td width="20%">absent</td>
-				<td width="20%">absent</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainQualifierValue"/>
-	<p><strong>QualifierValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">QualifierValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/congruent</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/congruent</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/includedIn</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/includedIn</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/includes</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/includes</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/overlaps</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/overlaps</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/excludes</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/QualifierValue/excludes</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainQualifierValue_value"/>
-	<p><strong>QualifierValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">QualifierValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">congruent</td>
-				<td width="20%">congruent</td>
-			</tr><tr>
-				<td width="20%">includedIn</td>
-				<td width="20%">includedIn</td>
-			</tr><tr>
-				<td width="20%">includes</td>
-				<td width="20%">includes</td>
-			</tr><tr>
-				<td width="20%">overlaps</td>
-				<td width="20%">overlaps</td>
-			</tr><tr>
-				<td width="20%">excludes</td>
-				<td width="20%">excludes</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainReferenceSpeciesSchemeValue"/>
-	<p><strong>ReferenceSpeciesSchemeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ReferenceSpeciesSchemeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/eunomen</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/eunomen</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/eunis</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/eunis</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/natureDirectives</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ReferenceSpeciesSchemeValue/natureDirectives</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainReferenceSpeciesSchemeValue_value"/>
-	<p><strong>ReferenceSpeciesSchemeValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ReferenceSpeciesSchemeValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">eunomen</td>
-				<td width="20%">eunomen</td>
-			</tr><tr>
-				<td width="20%">eunis</td>
-				<td width="20%">eunis</td>
-			</tr><tr>
-				<td width="20%">natureDirectives</td>
-				<td width="20%">natureDirectives</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

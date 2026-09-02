@@ -1,596 +1,942 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20250228144319.0628493<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 2
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">0 Relationship
-			Classes</a><br/><a href="#Domains">2 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassCablewayLink">CablewayLink - FeatureClass</a><br/><a href="#FeatureClassCablewayNode">CablewayNode - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainCablewayTypeValue">CablewayTypeValue</a><br/><a href="#DomainCablewayTypeValue_value">CablewayTypeValue_value</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassCablewayLink"/>
-	<p><strong>CablewayLink - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">CablewayLink</td>
+				<td>Name</td>
+				<td id="Workspace_CableTransportNetwork.gdb">CableTransportNetwork.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">CablewayLink</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:37</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">CablewayLink</td>
+				<td><a href="#Table_CablewayLink">CablewayLink</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_CablewayNode">CablewayNode</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">cablewayType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">cablewayType</td>
-	<td width="8%">The type of a cableway transport.</td>
-	<td width="8%"><a href="#DomainCablewayTypeValue_value">CablewayTypeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">cablewayType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">cablewayType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CablewayTypeValue <a href="https://inspire.ec.europa.eu/codelist/CablewayTypeValue">https://inspire.ec.europa.eu/codelist/CablewayTypeValue</a></td>
-	<td width="8%"><a href="#DomainCablewayTypeValue">CablewayTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">fictitious</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">fictitious</td>
-	<td width="8%">Indicator that the centreline geometry of the link is a straight line with no intermediate control points – unless the straight line represents the geography in the resolution of the data set appropriately. 0 indicates false, 1 indicates true.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_CablewayLink">CablewayLink</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_CablewayLink">CablewayLink</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_CablewayLink-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_CablewayLink-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{8E785A3D-676C-4A38-8710-11A014701A33}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassCablewayNode"/>
-	<p><strong>CablewayNode - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">CablewayNode</td>
+				<td id="Table_CablewayLink-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
+				<td id="Table_CablewayLink-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_CablewayLink-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">CablewayNode</td>
+				<td id="Table_CablewayLink-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_CablewayLink-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_CablewayLink-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_CablewayLink-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_fictitious">fictitious</td>
+				<td>fictitious</td>
+				<td>Short Integer</td>
+				<td>Indicator that the centreline geometry of the link is a straight line with no intermediate control points – unless the straight line represents the geography in the resolution of the data set appropriately. 0 indicates false, 1 indicates true.</td>
+				<td>fictitious</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport link started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport link no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_cablewayType_href">cablewayType_href</td>
+				<td>cablewayType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CablewayTypeValue https://inspire.ec.europa.eu/codelist/CablewayTypeValue</td>
+				<td>cablewayType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Field_cablewayType">cablewayType</td>
+				<td>cablewayType</td>
+				<td>String</td>
+				<td>The type of a cableway transport.</td>
+				<td>cablewayType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">CablewayNode</td>
+				<td id="Table_CablewayLink-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_CablewayLink-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayLink-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_CablewayLink-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_CablewayNode">CablewayNode</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_CablewayNode">CablewayNode</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_language</td>
-	<td width="8%">Language of the geographical name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">geographicalName_name</td>
-	<td width="8%">A geographical name that is used to identify the transport network object in the real world. It provides a 'key' for implicitly associating different representations of the object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">The time when the transport property started to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">The time from which the transport property no longer exists in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_CablewayNode-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_CablewayNode-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{63EEE7C7-7443-48AB-B70E-CBEA9AEAD10E}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_CablewayNode-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_geographicalName_name">geographicalName_name</td>
+				<td>geographicalName_name</td>
+				<td>String</td>
+				<td>A geographical name that is used to identify the transport network object in the real world. It provides a &#x27;key&#x27; for implicitly associating different representations of the object.</td>
+				<td>geographicalName.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_geographicalName_language">geographicalName_language</td>
+				<td>geographicalName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>geographicalName.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the transport node started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the transport node no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_CablewayNode-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_CablewayNode-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_CablewayNode-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_CablewayNode-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    
-	
-    <p>
-    <hr/><a name="DomainCablewayTypeValue"/>
-	<p><strong>CablewayTypeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">CablewayTypeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/cabinCableCar</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/cabinCableCar</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/chairLift</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/chairLift</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/skiTow</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CablewayTypeValue/skiTow</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainCablewayTypeValue_value"/>
-	<p><strong>CablewayTypeValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">CablewayTypeValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">cabinCableCar</td>
-				<td width="20%">cabinCableCar</td>
-			</tr><tr>
-				<td width="20%">chairLift</td>
-				<td width="20%">chairLift</td>
-			</tr><tr>
-				<td width="20%">skiTow</td>
-				<td width="20%">skiTow</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

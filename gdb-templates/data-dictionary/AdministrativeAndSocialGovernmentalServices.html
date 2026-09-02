@@ -1,1373 +1,1897 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20210702115740.3029692<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 4
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">3 Relationship
-			Classes</a><br/><a href="#Domains">1 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassGovernmentalServiceL">GovernmentalServiceL - FeatureClass</a><br/><a href="#FeatureClassGovernmentalServiceP">GovernmentalServiceP - FeatureClass</a><br/><a href="#FeatureClassGovernmentalServiceS">GovernmentalServiceS - FeatureClass</a><br/><a href="#FeatureClassGovernmentalService_areaOfResponsibility">GovernmentalService_areaOfResponsibility - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    <a href="#RelationshipClassRelGSL_GS_areaOfResponsibility">RelGSL_GS_areaOfResponsibility</a><br/><a href="#RelationshipClassRelGSP_GS_areaOfResponsibility">RelGSP_GS_areaOfResponsibility</a><br/><a href="#RelationshipClassRelGSS_GS_areaOfResponsibility">RelGSS_GS_areaOfResponsibility</a><br/>
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainServiceTypeValue">ServiceTypeValue</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassGovernmentalServiceL"/>
-	<p><strong>GovernmentalServiceL - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceL</td>
+				<td>Name</td>
+				<td id="Workspace_AdministrativeAndSocialGovernmentalServices.gdb">AdministrativeAndSocialGovernmentalServices.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceL</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:34</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceL</td>
+				<td><a href="#Table_GovernmentalServiceP">GovernmentalServiceP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_GovernmentalServiceL">GovernmentalServiceL</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_GovernmentalServiceS">GovernmentalServiceS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility">GovernmentalService_areaOfResponsibility</a></td>
+				<td>Table</td>
+				<td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_GovernmentalService_areaOfResponsibility">Rel_GovernmentalService_areaOfResponsibility</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>7</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_address</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_address</td>
-	<td width="8%">An address provided as free text.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">Supplementary instructions on how or when to contact an individual or organisation.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">An address of the organisation's or individual's electronic mailbox.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">Periods of time when the organisation or individual can be contacted.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">Number of a facsimile machine of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">Telephone number of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_website</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_website</td>
-	<td width="8%">Pages provided on the World Wide Web by the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType</td>
-	<td width="8%">Type of an administrative and governmental service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ServiceTypeValue <a href="https://inspire.ec.europa.eu/codelist/ServiceTypeValue">https://inspire.ec.europa.eu/codelist/ServiceTypeValue</a></td>
-	<td width="8%"><a href="#DomainServiceTypeValue">ServiceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_GovernmentalServiceP">GovernmentalServiceP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_GovernmentalServiceP">GovernmentalServiceP</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{BA4F7528-BE8B-496E-9B21-9C73FA56C671}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassGovernmentalServiceP"/>
-	<p><strong>GovernmentalServiceP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceP</td>
+				<td id="Table_GovernmentalServiceP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_GovernmentalServiceP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_GovernmentalServiceP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceP</td>
+				<td id="Table_GovernmentalServiceP-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_GovernmentalServiceP-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_GovernmentalServiceP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_GovernmentalServiceP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_address">contact_address</td>
+				<td>contact_address</td>
+				<td>String</td>
+				<td>An address provided as free text.</td>
+				<td>pointOfContact{}.address</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_contactInstructions">contact_contactInstructions</td>
+				<td>contact_contactInstructions</td>
+				<td>String</td>
+				<td>Supplementary instructions on how or when to contact an individual or organisation.</td>
+				<td>pointOfContact{}.contactInstructions</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_electronicMailAddress">contact_electronicMailAddress</td>
+				<td>contact_electronicMailAddress</td>
+				<td>String</td>
+				<td>An address of the organisation&#x27;s or individual&#x27;s electronic mailbox.</td>
+				<td>pointOfContact{}.electronicMailAddress</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_hoursOfService">contact_hoursOfService</td>
+				<td>contact_hoursOfService</td>
+				<td>String</td>
+				<td>Periods of time when the organisation or individual can be contacted.</td>
+				<td>pointOfContact{}.hoursOfService</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_telephoneFacsimile">contact_telephoneFacsimile</td>
+				<td>contact_telephoneFacsimile</td>
+				<td>String</td>
+				<td>Number of a facsimile machine of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneFacsimile{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_telephoneVoice">contact_telephoneVoice</td>
+				<td>contact_telephoneVoice</td>
+				<td>String</td>
+				<td>Telephone number of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneVoice{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_contact_website">contact_website</td>
+				<td>contact_website</td>
+				<td>String</td>
+				<td>Pages provided on the World Wide Web by the organisation or individual.</td>
+				<td>pointOfContact{}.website</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_serviceType_href">serviceType_href</td>
+				<td>serviceType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ServiceTypeValue https://inspire.ec.europa.eu/codelist/ServiceTypeValue</td>
+				<td>serviceType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Field_serviceType">serviceType</td>
+				<td>serviceType</td>
+				<td>String</td>
+				<td>Type of an administrative and governmental service.</td>
+				<td>serviceType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceP</td>
+				<td id="Table_GovernmentalServiceP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceP-Index_idx_GovernmentalServiceP_fid">idx_GovernmentalServiceP_fid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_featureId">featureId</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_GovernmentalServiceL">GovernmentalServiceL</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_GovernmentalServiceL">GovernmentalServiceL</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_address</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_address</td>
-	<td width="8%">An address provided as free text.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">Supplementary instructions on how or when to contact an individual or organisation.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">An address of the organisation's or individual's electronic mailbox.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">Periods of time when the organisation or individual can be contacted.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">Number of a facsimile machine of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">Telephone number of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_website</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_website</td>
-	<td width="8%">Pages provided on the World Wide Web by the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType</td>
-	<td width="8%">Type of an administrative and governmental service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ServiceTypeValue <a href="https://inspire.ec.europa.eu/codelist/ServiceTypeValue">https://inspire.ec.europa.eu/codelist/ServiceTypeValue</a></td>
-	<td width="8%"><a href="#DomainServiceTypeValue">ServiceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_GovernmentalServiceL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_GovernmentalServiceL-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{037BF1D3-31FA-48AF-912A-B571F8F429E6}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_address">contact_address</td>
+				<td>contact_address</td>
+				<td>String</td>
+				<td>An address provided as free text.</td>
+				<td>pointOfContact{}.address</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_contactInstructions">contact_contactInstructions</td>
+				<td>contact_contactInstructions</td>
+				<td>String</td>
+				<td>Supplementary instructions on how or when to contact an individual or organisation.</td>
+				<td>pointOfContact{}.contactInstructions</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_electronicMailAddress">contact_electronicMailAddress</td>
+				<td>contact_electronicMailAddress</td>
+				<td>String</td>
+				<td>An address of the organisation&#x27;s or individual&#x27;s electronic mailbox.</td>
+				<td>pointOfContact{}.electronicMailAddress</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_hoursOfService">contact_hoursOfService</td>
+				<td>contact_hoursOfService</td>
+				<td>String</td>
+				<td>Periods of time when the organisation or individual can be contacted.</td>
+				<td>pointOfContact{}.hoursOfService</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_telephoneFacsimile">contact_telephoneFacsimile</td>
+				<td>contact_telephoneFacsimile</td>
+				<td>String</td>
+				<td>Number of a facsimile machine of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneFacsimile{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_telephoneVoice">contact_telephoneVoice</td>
+				<td>contact_telephoneVoice</td>
+				<td>String</td>
+				<td>Telephone number of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneVoice{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_contact_website">contact_website</td>
+				<td>contact_website</td>
+				<td>String</td>
+				<td>Pages provided on the World Wide Web by the organisation or individual.</td>
+				<td>pointOfContact{}.website</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_serviceType_href">serviceType_href</td>
+				<td>serviceType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ServiceTypeValue https://inspire.ec.europa.eu/codelist/ServiceTypeValue</td>
+				<td>serviceType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Field_serviceType">serviceType</td>
+				<td>serviceType</td>
+				<td>String</td>
+				<td>Type of an administrative and governmental service.</td>
+				<td>serviceType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceL-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceL-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_GovernmentalServiceS">GovernmentalServiceS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_GovernmentalServiceS">GovernmentalServiceS</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_GovernmentalServiceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_GovernmentalServiceS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{EDA5C824-D2E0-4BC3-A604-2DE5B84C4958}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.<br/><br/>Related to the life-cycle of the spatial object in the data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_address">contact_address</td>
+				<td>contact_address</td>
+				<td>String</td>
+				<td>An address provided as free text.</td>
+				<td>pointOfContact{}.address</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_contactInstructions">contact_contactInstructions</td>
+				<td>contact_contactInstructions</td>
+				<td>String</td>
+				<td>Supplementary instructions on how or when to contact an individual or organisation.</td>
+				<td>pointOfContact{}.contactInstructions</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_electronicMailAddress">contact_electronicMailAddress</td>
+				<td>contact_electronicMailAddress</td>
+				<td>String</td>
+				<td>An address of the organisation&#x27;s or individual&#x27;s electronic mailbox.</td>
+				<td>pointOfContact{}.electronicMailAddress</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_hoursOfService">contact_hoursOfService</td>
+				<td>contact_hoursOfService</td>
+				<td>String</td>
+				<td>Periods of time when the organisation or individual can be contacted.</td>
+				<td>pointOfContact{}.hoursOfService</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_telephoneFacsimile">contact_telephoneFacsimile</td>
+				<td>contact_telephoneFacsimile</td>
+				<td>String</td>
+				<td>Number of a facsimile machine of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneFacsimile{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_telephoneVoice">contact_telephoneVoice</td>
+				<td>contact_telephoneVoice</td>
+				<td>String</td>
+				<td>Telephone number of the organisation or individual.</td>
+				<td>pointOfContact{}.telephoneVoice{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_contact_website">contact_website</td>
+				<td>contact_website</td>
+				<td>String</td>
+				<td>Pages provided on the World Wide Web by the organisation or individual.</td>
+				<td>pointOfContact{}.website</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_serviceType_href">serviceType_href</td>
+				<td>serviceType_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ServiceTypeValue https://inspire.ec.europa.eu/codelist/ServiceTypeValue</td>
+				<td>serviceType.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Field_serviceType">serviceType</td>
+				<td>serviceType</td>
+				<td>String</td>
+				<td>Type of an administrative and governmental service.</td>
+				<td>serviceType.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalServiceS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalServiceS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_GovernmentalService_areaOfResponsibility">GovernmentalService_areaOfResponsibility</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_GovernmentalService_areaOfResponsibility">GovernmentalService_areaOfResponsibility</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{8B1064F0-A815-48A7-8FDD-05A0785631D4}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalService_areaOfResponsibility-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalService_areaOfResponsibility-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>areaOfResponsibility</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_GovernmentalService_areaOfResponsibility-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_GovernmentalService_areaOfResponsibility-Index_idx_GovernmentalService_areaOfResponsibility_rid">idx_GovernmentalService_areaOfResponsibility_rid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_GovernmentalService_areaOfResponsibility">Rel_GovernmentalService_areaOfResponsibility</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_GovernmentalService_areaOfResponsibility">Rel_GovernmentalService_areaOfResponsibility</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_GovernmentalServiceP">GovernmentalServiceP</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_GovernmentalServiceP-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_GovernmentalService_areaOfResponsibility">GovernmentalService_areaOfResponsibility</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>GovernmentalService_areaOfResponsibility</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>GovernmentalServiceP</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{1A4B8C70-2E7D-4A40-B886-83AB0F2032EB}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassGovernmentalServiceS"/>
-	<p><strong>GovernmentalServiceS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceS</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_address</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_address</td>
-	<td width="8%">An address provided as free text.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_contactInstructions</td>
-	<td width="8%">Supplementary instructions on how or when to contact an individual or organisation.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_electronicMailAddress</td>
-	<td width="8%">An address of the organisation's or individual's electronic mailbox.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_hoursOfService</td>
-	<td width="8%">Periods of time when the organisation or individual can be contacted.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneFacsimile</td>
-	<td width="8%">Number of a facsimile machine of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_telephoneVoice</td>
-	<td width="8%">Telephone number of the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">contact_website</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">contact_website</td>
-	<td width="8%">Pages provided on the World Wide Web by the organisation or individual.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType</td>
-	<td width="8%">Type of an administrative and governmental service.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">serviceType_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ServiceTypeValue <a href="https://inspire.ec.europa.eu/codelist/ServiceTypeValue">https://inspire.ec.europa.eu/codelist/ServiceTypeValue</a></td>
-	<td width="8%"><a href="#DomainServiceTypeValue">ServiceTypeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassGovernmentalService_areaOfResponsibility"/>
-	<p><strong>GovernmentalService_areaOfResponsibility - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'GovernmentalService'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    <p><hr/><a name="RelationshipClassRelGSL_GS_areaOfResponsibility"/>
-	<p><strong>RelGSL_GS_areaOfResponsibility - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelGSL_GS_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceL</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelGSL_GS_areaOfResponsibility</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">GovernmentalServiceL</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">GovernmentalService_areaOfResponsibility</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelGSP_GS_areaOfResponsibility"/>
-	<p><strong>RelGSP_GS_areaOfResponsibility - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelGSP_GS_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceP</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelGSP_GS_areaOfResponsibility</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">GovernmentalServiceP</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">GovernmentalService_areaOfResponsibility</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelGSS_GS_areaOfResponsibility"/>
-	<p><strong>RelGSS_GS_areaOfResponsibility - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelGSS_GS_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalService_areaOfResponsibility</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">GovernmentalServiceS</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelGSS_GS_areaOfResponsibility</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">GovernmentalServiceS</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">GovernmentalService_areaOfResponsibility</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p>
-	
-    <p>
-    <hr/><a name="DomainServiceTypeValue"/>
-	<p><strong>ServiceTypeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ServiceTypeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/publicAdministrationOffice</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/publicAdministrationOffice</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalAdministrationOffice</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalAdministrationOffice</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedAdministrationOffice</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedAdministrationOffice</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/publicOrderAndSafety</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/publicOrderAndSafety</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForPublicOrderAndSafety</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForPublicOrderAndSafety</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/policeService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/policeService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireProtectionService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireProtectionService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireStation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireStation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/siren</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/siren</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/hydrant</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/hydrant</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/antiFireWaterProvision</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/antiFireWaterProvision</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireDetectionAndObservationSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/fireDetectionAndObservationSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueStation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueStation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueHelicopterLandingSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/rescueHelicopterLandingSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/marineRescueStation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/marineRescueStation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/civilProtectionSite</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/civilProtectionSite</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/emergencyCallPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/emergencyCallPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/standaloneFirstAidEquipment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/standaloneFirstAidEquipment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/defence</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/defence</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/barrack</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/barrack</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/camp</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/camp</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/environmentalProtection</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/environmentalProtection</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForEnvironmentalProtection</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForEnvironmentalProtection</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/environmentalEducationCentre</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/environmentalEducationCentre</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/health</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/health</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForHealth</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForHealth</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/medicalProductsAppliancesAndEquipment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/medicalProductsAppliancesAndEquipment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/outpatientService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/outpatientService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalMedicalService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalMedicalService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedMedicalServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedMedicalServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/paramedicalService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/paramedicalService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/hospitalService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/hospitalService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalHospital</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/generalHospital</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedHospital</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedHospital</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/nursingAndConvalescentHomeService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/nursingAndConvalescentHomeService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/medicalAndDiagnosticLaboratory</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/medicalAndDiagnosticLaboratory</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/education</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/education</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/earlyChildhoodEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/earlyChildhoodEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/primaryEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/primaryEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/lowerSecondaryEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/lowerSecondaryEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/upperSecondaryEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/upperSecondaryEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/postSecondaryNonTertiaryEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/postSecondaryNonTertiaryEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/shortCycleTertiaryEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/shortCycleTertiaryEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/bachelorOrEquivalentEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/bachelorOrEquivalentEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/masterOrEquivalentEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/masterOrEquivalentEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/doctoralOrEquivalentEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/doctoralOrEquivalentEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/educationNotElsewhereClassified</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/educationNotElsewhereClassified</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/subsidiaryServicesToEducation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/subsidiaryServicesToEducation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/socialService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/socialService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForSocialProtection</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/administrationForSocialProtection</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedServiceOfSocialProtection</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/specializedServiceOfSocialProtection</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/housing</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/housing</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/childCareService</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/childCareService</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/charityAndCounselling</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ServiceTypeValue/charityAndCounselling</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

@@ -1,0 +1,2011 @@
+{
+  "dateExported": "2026-09-02T14:39:38",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\EnergyResources.gdb",
+  "name": "EnergyResources.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\FossilFuelResourceP",
+      "name": "FossilFuelResourceP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "ClassAndQuantFramework_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework_href",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_href"
+          },
+          {
+            "name": "ClassAndQuantFramework",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_title"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "exploitationPeriod_beginTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_beginTime",
+            "description": "The time when the exploitation started.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.beginTime"
+          },
+          {
+            "name": "exploitationPeriod_endTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_endTime",
+            "description": "The time when the exploitation ended.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.endTime"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "reportingAuthority_orgName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "reportingAuthority_orgName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "reportingAuthority{}.organisationName"
+          },
+          {
+            "name": "resourceName_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_name",
+            "description": "The name of the energy resource\n\nNOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.",
+            "inspireSourcePath": "resourceName{}.name"
+          },
+          {
+            "name": "resourceName_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "resourceName{}.language"
+          },
+          {
+            "name": "vertExt_range_lowerBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound"
+          },
+          {
+            "name": "vertExt_range_lowerBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound_uom",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom"
+          },
+          {
+            "name": "vertExt_range_upperBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound"
+          },
+          {
+            "name": "vertExt_range_upperBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound_uom",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom"
+          },
+          {
+            "name": "vertExt_scalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar"
+          },
+          {
+            "name": "vertExt_scalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar_uom",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom"
+          },
+          {
+            "name": "vertExt_verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference_href",
+            "description": "Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_href"
+          },
+          {
+            "name": "vertExt_verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference",
+            "description": "Reference level that was chosen to determine the vertical height/depth.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_title"
+          },
+          {
+            "name": "dateOfDiscovery",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDiscovery",
+            "description": "The date the energy source was discovered.",
+            "inspireSourcePath": "dateOfDiscovery"
+          },
+          {
+            "name": "res_calVal_range_lowerB",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_lowerB",
+            "description": "Value indicating the lower bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound"
+          },
+          {
+            "name": "res_calVal_range_lowerB_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_lowerB_uom",
+            "description": "Value indicating the lower bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound.uom"
+          },
+          {
+            "name": "res_calVal_range_upperB",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_upperB",
+            "description": "Value indicating the upper bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound"
+          },
+          {
+            "name": "res_calVal_range_upperB_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_upperB_uom",
+            "description": "Value indicating the upper bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound.uom"
+          },
+          {
+            "name": "res_calVal_calorificScalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_calorificScalar",
+            "description": "Measure quantifying the calorific property of an Energy Resource.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar"
+          },
+          {
+            "name": "res_calVal_calorificScalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_calorificScalar_uom",
+            "description": "Measure quantifying the calorific property of an Energy Resource.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar.uom"
+          },
+          {
+            "name": "res_quantity_amount",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_amount",
+            "description": "Amount of resource present in the spatial object.\n\nNOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount"
+          },
+          {
+            "name": "res_quantity_amount_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_amount_uom",
+            "description": "Amount of resource present in the spatial object.\n\nNOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount.uom"
+          },
+          {
+            "name": "res_quantity_dateOfDeterm",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_dateOfDeterm",
+            "description": "Date on which the resource was quantified.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.dateOfDetermination"
+          },
+          {
+            "name": "res_quantity_resClass_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_resClass_href",
+            "description": "Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.\n\nA particular class within the classification framework. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_href"
+          },
+          {
+            "name": "res_quantity_resClass",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_resClass",
+            "description": "Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.\n\nA particular class within the classification framework.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_title"
+          },
+          {
+            "name": "res_typeOfResource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_typeOfResource_href",
+            "description": "Type of fossil fuel. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.typeOfResource.xlink_href"
+          },
+          {
+            "name": "res_typeOfResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_typeOfResource",
+            "description": "Type of fossil fuel.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.typeOfResource.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{E3AA8800-56C4-4E88-B40F-39FEE680D19E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\FossilFuelResourceS",
+      "name": "FossilFuelResourceS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "ClassAndQuantFramework_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework_href",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_href"
+          },
+          {
+            "name": "ClassAndQuantFramework",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_title"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "exploitationPeriod_beginTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_beginTime",
+            "description": "The time when the exploitation started.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.beginTime"
+          },
+          {
+            "name": "exploitationPeriod_endTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_endTime",
+            "description": "The time when the exploitation ended.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.endTime"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "reportingAuthority_orgName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "reportingAuthority_orgName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "reportingAuthority{}.organisationName"
+          },
+          {
+            "name": "resourceName_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_name",
+            "description": "The name of the energy resource\n\nNOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.",
+            "inspireSourcePath": "resourceName{}.name"
+          },
+          {
+            "name": "resourceName_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "resourceName{}.language"
+          },
+          {
+            "name": "vertExt_range_lowerBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound"
+          },
+          {
+            "name": "vertExt_range_lowerBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound_uom",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom"
+          },
+          {
+            "name": "vertExt_range_upperBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound"
+          },
+          {
+            "name": "vertExt_range_upperBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound_uom",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom"
+          },
+          {
+            "name": "vertExt_scalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar"
+          },
+          {
+            "name": "vertExt_scalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar_uom",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom"
+          },
+          {
+            "name": "vertExt_verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference_href",
+            "description": "Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_href"
+          },
+          {
+            "name": "vertExt_verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference",
+            "description": "Reference level that was chosen to determine the vertical height/depth.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_title"
+          },
+          {
+            "name": "dateOfDiscovery",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDiscovery",
+            "description": "The date the energy source was discovered.",
+            "inspireSourcePath": "dateOfDiscovery"
+          },
+          {
+            "name": "res_calVal_range_lowerB",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_lowerB",
+            "description": "Value indicating the lower bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound"
+          },
+          {
+            "name": "res_calVal_range_lowerB_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_lowerB_uom",
+            "description": "Value indicating the lower bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound.uom"
+          },
+          {
+            "name": "res_calVal_range_upperB",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_upperB",
+            "description": "Value indicating the upper bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound"
+          },
+          {
+            "name": "res_calVal_range_upperB_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_range_upperB_uom",
+            "description": "Value indicating the upper bound of the calorific range.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound.uom"
+          },
+          {
+            "name": "res_calVal_calorificScalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_calorificScalar",
+            "description": "Measure quantifying the calorific property of an Energy Resource.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar"
+          },
+          {
+            "name": "res_calVal_calorificScalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_calVal_calorificScalar_uom",
+            "description": "Measure quantifying the calorific property of an Energy Resource.\n\nNOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar.uom"
+          },
+          {
+            "name": "res_quantity_amount",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_amount",
+            "description": "Amount of resource present in the spatial object.\n\nNOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount"
+          },
+          {
+            "name": "res_quantity_amount_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_amount_uom",
+            "description": "Amount of resource present in the spatial object.\n\nNOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil. — Unit of measure of the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount.uom"
+          },
+          {
+            "name": "res_quantity_dateOfDeterm",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_dateOfDeterm",
+            "description": "Date on which the resource was quantified.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.dateOfDetermination"
+          },
+          {
+            "name": "res_quantity_resClass_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_resClass_href",
+            "description": "Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.\n\nA particular class within the classification framework. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_href"
+          },
+          {
+            "name": "res_quantity_resClass",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_quantity_resClass",
+            "description": "Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.\n\nA particular class within the classification framework.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_title"
+          },
+          {
+            "name": "res_typeOfResource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_typeOfResource_href",
+            "description": "Type of fossil fuel. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.typeOfResource.xlink_href"
+          },
+          {
+            "name": "res_typeOfResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "res_typeOfResource",
+            "description": "Type of fossil fuel.",
+            "inspireSourcePath": "resource{}.FossilFuelResourceType.typeOfResource.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{316169AA-04CC-4D0C-834C-A92F6E1815E7}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\RenewableAndWasteResourceP",
+      "name": "RenewableAndWasteResourceP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "ClassAndQuantFramework_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework_href",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_href"
+          },
+          {
+            "name": "ClassAndQuantFramework",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_title"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "exploitationPeriod_beginTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_beginTime",
+            "description": "The time when the exploitation started.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.beginTime"
+          },
+          {
+            "name": "exploitationPeriod_endTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_endTime",
+            "description": "The time when the exploitation ended.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.endTime"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "reportingAuthority_orgName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "reportingAuthority_orgName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "reportingAuthority{}.organisationName"
+          },
+          {
+            "name": "resourceName_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_name",
+            "description": "The name of the energy resource\n\nNOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.",
+            "inspireSourcePath": "resourceName{}.name"
+          },
+          {
+            "name": "resourceName_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "resourceName{}.language"
+          },
+          {
+            "name": "vertExt_range_lowerBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound"
+          },
+          {
+            "name": "vertExt_range_lowerBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound_uom",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom"
+          },
+          {
+            "name": "vertExt_range_upperBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound"
+          },
+          {
+            "name": "vertExt_range_upperBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound_uom",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom"
+          },
+          {
+            "name": "vertExt_scalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar"
+          },
+          {
+            "name": "vertExt_scalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar_uom",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom"
+          },
+          {
+            "name": "vertExt_verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference_href",
+            "description": "Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_href"
+          },
+          {
+            "name": "vertExt_verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference",
+            "description": "Reference level that was chosen to determine the vertical height/depth.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_title"
+          },
+          {
+            "name": "Capacity",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "Capacity",
+            "description": "A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.\n\nNOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”.",
+            "inspireSourcePath": "Capacity"
+          },
+          {
+            "name": "Capacity_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "Capacity_uom",
+            "description": "A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.\n\nNOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”. — Unit of measure of the value.",
+            "inspireSourcePath": "Capacity.uom"
+          },
+          {
+            "name": "dateOfDetermination",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDetermination",
+            "description": "Date on which the capacity of the resource has been determined.",
+            "inspireSourcePath": "dateOfDetermination"
+          },
+          {
+            "name": "typeOfResource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "typeOfResource_href",
+            "description": "The type of renewable energy or waste resource. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "typeOfResource.xlink_href"
+          },
+          {
+            "name": "typeOfResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "typeOfResource",
+            "description": "The type of renewable energy or waste resource.",
+            "inspireSourcePath": "typeOfResource.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{535700C7-EA95-4B78-93FC-4F71EFCE1524}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\RenewableAndWasteResourceS",
+      "name": "RenewableAndWasteResourceS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "ClassAndQuantFramework_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework_href",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_href"
+          },
+          {
+            "name": "ClassAndQuantFramework",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "ClassAndQuantFramework",
+            "description": "Values for the most widely used classification schemes to classify and quantify energy resources.\n\nNOTE Most of the listed classification frameworks only focus on fossil fuels.",
+            "inspireSourcePath": "ClassificationAndQuantificationFramework.xlink_title"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "exploitationPeriod_beginTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_beginTime",
+            "description": "The time when the exploitation started.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.beginTime"
+          },
+          {
+            "name": "exploitationPeriod_endTime",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exploitationPeriod_endTime",
+            "description": "The time when the exploitation ended.\n\nThis is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.",
+            "inspireSourcePath": "exploitationPeriod{}.ExploitationPeriodType.endTime"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "reportingAuthority_orgName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "reportingAuthority_orgName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "reportingAuthority{}.organisationName"
+          },
+          {
+            "name": "resourceName_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_name",
+            "description": "The name of the energy resource\n\nNOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.",
+            "inspireSourcePath": "resourceName{}.name"
+          },
+          {
+            "name": "resourceName_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resourceName_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "resourceName{}.language"
+          },
+          {
+            "name": "vertExt_range_lowerBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound"
+          },
+          {
+            "name": "vertExt_range_lowerBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_lowerBound_uom",
+            "description": "Value indicating the lower bound of the height/depth range.\n\nIn the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom"
+          },
+          {
+            "name": "vertExt_range_upperBound",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound"
+          },
+          {
+            "name": "vertExt_range_upperBound_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_range_upperBound_uom",
+            "description": "Value indicating the upper bound of the height/depth range.\n\nIn the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom"
+          },
+          {
+            "name": "vertExt_scalar",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar"
+          },
+          {
+            "name": "vertExt_scalar_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_scalar_uom",
+            "description": "Number representing the height or depth of an Energy Resource.\n\nNOTE depth values are represented by negative numbers. — Unit of measure of the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom"
+          },
+          {
+            "name": "vertExt_verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference_href",
+            "description": "Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_href"
+          },
+          {
+            "name": "vertExt_verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "vertExt_verticalReference",
+            "description": "Reference level that was chosen to determine the vertical height/depth.",
+            "inspireSourcePath": "verticalExtent.VerticalExtentType.verticalReference.xlink_title"
+          },
+          {
+            "name": "Capacity",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "Capacity",
+            "description": "A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.\n\nNOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”.",
+            "inspireSourcePath": "Capacity"
+          },
+          {
+            "name": "Capacity_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "Capacity_uom",
+            "description": "A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.\n\nNOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”. — Unit of measure of the value.",
+            "inspireSourcePath": "Capacity.uom"
+          },
+          {
+            "name": "dateOfDetermination",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDetermination",
+            "description": "Date on which the capacity of the resource has been determined.",
+            "inspireSourcePath": "dateOfDetermination"
+          },
+          {
+            "name": "typeOfResource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "typeOfResource_href",
+            "description": "The type of renewable energy or waste resource. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "typeOfResource.xlink_href"
+          },
+          {
+            "name": "typeOfResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "typeOfResource",
+            "description": "The type of renewable energy or waste resource.",
+            "inspireSourcePath": "typeOfResource.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{82FA1F8E-BC59-4619-81AB-662AC373B7FC}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

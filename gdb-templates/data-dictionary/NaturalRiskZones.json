@@ -1,0 +1,3573 @@
+{
+  "dateExported": "2026-09-02T14:39:56",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\NaturalRiskZones.gdb",
+  "name": "NaturalRiskZones.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\RiskZone",
+      "name": "RiskZone",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "sOR_hazardCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sOR_hazardCategory_href",
+            "description": "URI from the INSPIRE code list register - NaturalHazardCategoryValuee https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue",
+            "inspireSourcePath": "sourceOfRisk.NaturalHazardClassification.hazardCategory.xlink_href"
+          },
+          {
+            "name": "sOR_hazardCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sOR_hazardCategory",
+            "description": "A generic classification of types of natural hazards or risks.",
+            "inspireSourcePath": "sourceOfRisk.NaturalHazardClassification.hazardCategory.xlink_title"
+          },
+          {
+            "name": "sOR_specificHazardType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sOR_specificHazardType_href",
+            "description": "URI from the INSPIRE code list register - SpecificHazardTypeValue https://inspire.ec.europa.eu/codelist/SpecificHazardTypeValue",
+            "inspireSourcePath": "sourceOfRisk.NaturalHazardClassification.specificHazardType.xlink_href"
+          },
+          {
+            "name": "sOR_specificHazardType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sOR_specificHazardType",
+            "description": "Additional classification of the natural hazard that further specifies the hazard type according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "sourceOfRisk.NaturalHazardClassification.specificHazardType.xlink_title"
+          },
+          {
+            "name": "validityPeriod_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validityPeriod_beginPosition",
+            "description": "Begin of time frame where the model applies.",
+            "inspireSourcePath": "validityPeriod{}.beginPosition"
+          },
+          {
+            "name": "validityPeriod_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validityPeriod_endPosition",
+            "description": "End of Time frame where the model applies.",
+            "inspireSourcePath": "validityPeriod{}.endPosition"
+          },
+          {
+            "name": "source",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source",
+            "description": "featureId of the HazardArea feature which is considered for the creation of the risk zone object.",
+            "inspireSourcePath": "source.xlink_href"
+          },
+          {
+            "name": "lOR_qualitativeValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_qualitativeValue",
+            "description": "A qualitative assessment of the level or intensity.",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.qualitativeValue"
+          },
+          {
+            "name": "lOR_quantitativeValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_quantitativeValue",
+            "description": "A quantitative assessment of the level or intensity.",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.quantitativeValue"
+          },
+          {
+            "name": "lOR_quantitativeValue_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_quantitativeValue_uom",
+            "description": "Unit of Measure for the quantitative assessment value.",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.quantitativeValue.uom"
+          },
+          {
+            "name": "lOR_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "lOR_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "lOR_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "lOR_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "lOR_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOR_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "levelOfRisk.LevelOrIntensity.assessmentMethod.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_RiskZone_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{D89B52E0-D978-498E-9781-2E8111B99DEE}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\RiskZone_exposedElement",
+      "name": "RiskZone_exposedElement",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "exposedElement"
+          },
+          {
+            "name": "exposedElement",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "exposedElement",
+            "description": "featureId of the ExposedElement. The element that is within a hazardous area.",
+            "inspireSourcePath": "exposedElement{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_RiskZone_exposedElement_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{9E4D409F-ED35-4BF5-81DE-9666DA1C311A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\HazardArea",
+      "name": "HazardArea",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "determinationMethod_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "determinationMethod_href",
+            "description": "URI from the INSPIRE code list register - DeterminationMethodValue https://inspire.ec.europa.eu/codelist/DeterminationMethodValue",
+            "inspireSourcePath": "determinationMethod.xlink_href"
+          },
+          {
+            "name": "determinationMethod",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "determinationMethod",
+            "description": "An enumeration to describe the method used to define the area of hazard or risk.",
+            "inspireSourcePath": "determinationMethod.xlink_title"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "tOH_hazardCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory_href",
+            "description": "URI from the INSPIRE code list register - NaturalHazardCategoryValuee https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_href"
+          },
+          {
+            "name": "tOH_hazardCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory",
+            "description": "A generic classification of types of natural hazards or risks.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_title"
+          },
+          {
+            "name": "tOH_specificHazardType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType_href",
+            "description": "URI from the INSPIRE code list register - SpecificHazardTypeValue https://inspire.ec.europa.eu/codelist/SpecificHazardTypeValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_href"
+          },
+          {
+            "name": "tOH_specificHazardType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType",
+            "description": "Additional classification of the natural hazard that further specifies the hazard type according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_title"
+          },
+          {
+            "name": "lOO_qualitativeLikelihood",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_qualitativeLikelihood",
+            "description": "A qualitative assessment of the likelihood of occurrence of a hazard.\n\nSometimes, this is known as susceptibility.",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.qualitativeLikelihood"
+          },
+          {
+            "name": "lOO_quantitative_probability",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_quantitative_probability",
+            "description": "The probability of occurrence of a hazard event, expressed as a value between 0 and 1.\n\nThis is the inverse value of the return period.",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.quantitativeLikelihood.QuantitativeLikelihood.probabilityOfOccurrence"
+          },
+          {
+            "name": "lOO_quantitative_retPeriod",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_quantitative_retPeriod",
+            "description": "Long-term average interval of time or number of years within which an event will be equalled or exceeded [UNESCO].",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.quantitativeLikelihood.QuantitativeLikelihood.returnPeriod"
+          },
+          {
+            "name": "lOO_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.assessmentMethod.citationDate"
+          },
+          {
+            "name": "lOO_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.assessmentMethod.citationLink"
+          },
+          {
+            "name": "lOO_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.assessmentMethod.citationName"
+          },
+          {
+            "name": "lOO_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "lOO_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lOO_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "likelihoodOfOccurrence.LikelihoodOfOccurrence.assessmentMethod.citationType"
+          },
+          {
+            "name": "mOI_qualitativeValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_qualitativeValue",
+            "description": "A qualitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.qualitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue",
+            "description": "A quantitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue_uom",
+            "description": "Unit of Measure for the quantitative assessment value.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue.uom"
+          },
+          {
+            "name": "mOI_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "mOI_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "mOI_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "mOI_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "mOI_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_HazardArea_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{FC1DA019-7A0F-40CC-8859-275673F1A8D9}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\HazardArea_source",
+      "name": "HazardArea_source",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "source"
+          },
+          {
+            "name": "source",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source",
+            "description": "featureId of the ObservedEvent. The observed event that triggered the modelling of a hazard area.",
+            "inspireSourcePath": "source{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_HazardArea_source_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{39ACC039-6DA8-4685-81D6-416EA10202BF}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\ExposedElementP",
+      "name": "ExposedElementP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the exposed element started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the exposed element no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "aOV_mOIHazard_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "aOV_mOIHazard_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "aOV_mOIHazard_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationType"
+          },
+          {
+            "name": "aOV_elementCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory_href",
+            "description": "URI from the INSPIRE code list register - ExposedElementCategoryValue https://inspire.ec.europa.eu/codelist/ExposedElementCategoryValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_href"
+          },
+          {
+            "name": "aOV_elementCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory",
+            "description": "A generic classification of the types of elements that are exposed to a risk.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_title"
+          },
+          {
+            "name": "aOV_specificElementType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType_href",
+            "description": "URI from the INSPIRE code list register - SpecificExposedElementTypeValue https://inspire.ec.europa.eu/codelist/SpecificExposedElementTypeValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_href"
+          },
+          {
+            "name": "aOV_specificElementType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType",
+            "description": "An additional denomination of exposed element according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{EC3A2A7B-75A8-4CCD-AD6E-DA00D7849F0F}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ExposedElementL",
+      "name": "ExposedElementL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the exposed element started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the exposed element no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "aOV_mOIHazard_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "aOV_mOIHazard_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "aOV_mOIHazard_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationType"
+          },
+          {
+            "name": "aOV_elementCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory_href",
+            "description": "URI from the INSPIRE code list register - ExposedElementCategoryValue https://inspire.ec.europa.eu/codelist/ExposedElementCategoryValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_href"
+          },
+          {
+            "name": "aOV_elementCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory",
+            "description": "A generic classification of the types of elements that are exposed to a risk.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_title"
+          },
+          {
+            "name": "aOV_specificElementType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType_href",
+            "description": "URI from the INSPIRE code list register - SpecificExposedElementTypeValue https://inspire.ec.europa.eu/codelist/SpecificExposedElementTypeValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_href"
+          },
+          {
+            "name": "aOV_specificElementType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType",
+            "description": "An additional denomination of exposed element according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{EAED6E88-3554-4682-B95F-2C7696FC98B8}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ExposedElementS",
+      "name": "ExposedElementS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 9,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the exposed element started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the exposed element no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "aOV_mOIHazard_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "aOV_mOIHazard_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "aOV_mOIHazard_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "aOV_mOIHazard_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_mOIHazard_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.magnitudeOrIntensityOfHazard.LevelOrIntensity.assessmentMethod.citationType"
+          },
+          {
+            "name": "aOV_elementCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory_href",
+            "description": "URI from the INSPIRE code list register - ExposedElementCategoryValue https://inspire.ec.europa.eu/codelist/ExposedElementCategoryValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_href"
+          },
+          {
+            "name": "aOV_elementCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_elementCategory",
+            "description": "A generic classification of the types of elements that are exposed to a risk.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.exposedElementCategory.xlink_title"
+          },
+          {
+            "name": "aOV_specificElementType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType_href",
+            "description": "URI from the INSPIRE code list register - SpecificExposedElementTypeValue https://inspire.ec.europa.eu/codelist/SpecificExposedElementTypeValue",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_href"
+          },
+          {
+            "name": "aOV_specificElementType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "aOV_specificElementType",
+            "description": "An additional denomination of exposed element according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "assessmentOfVulnerability{}.VulnerabilityAssessment.typeOfElement.ExposedElementClassification.specificExposedElementType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{CF2FF995-D1A4-48C0-93AB-7EA7689E1D16}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ObservedEventP",
+      "name": "ObservedEventP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 10,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "nameOfEvent",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "nameOfEvent",
+            "description": "common name of the observed event.",
+            "inspireSourcePath": "nameOfEvent"
+          },
+          {
+            "name": "tOH_hazardCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory_href",
+            "description": "URI from the INSPIRE code list register - NaturalHazardCategoryValuee https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_href"
+          },
+          {
+            "name": "tOH_hazardCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory",
+            "description": "A generic classification of types of natural hazards or risks.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_title"
+          },
+          {
+            "name": "tOH_specificHazardType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType_href",
+            "description": "URI from the INSPIRE code list register - SpecificHazardTypeValue https://inspire.ec.europa.eu/codelist/SpecificHazardTypeValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_href"
+          },
+          {
+            "name": "tOH_specificHazardType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType",
+            "description": "Additional classification of the natural hazard that further specifies the hazard type according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_title"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the observed event started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the observed event no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "mOI_qualitativeValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_qualitativeValue",
+            "description": "A qualitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.qualitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue",
+            "description": "A quantitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue_uom",
+            "description": "Unit of Measure for the quantitative assessment value.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue.uom"
+          },
+          {
+            "name": "mOI_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "mOI_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "mOI_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "mOI_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "mOI_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{07127859-2D39-4C1F-BA6F-C8DC0EA7A015}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ObservedEventL",
+      "name": "ObservedEventL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 11,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "nameOfEvent",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "nameOfEvent",
+            "description": "common name of the observed event.",
+            "inspireSourcePath": "nameOfEvent"
+          },
+          {
+            "name": "tOH_hazardCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory_href",
+            "description": "URI from the INSPIRE code list register - NaturalHazardCategoryValuee https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_href"
+          },
+          {
+            "name": "tOH_hazardCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory",
+            "description": "A generic classification of types of natural hazards or risks.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_title"
+          },
+          {
+            "name": "tOH_specificHazardType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType_href",
+            "description": "URI from the INSPIRE code list register - SpecificHazardTypeValue https://inspire.ec.europa.eu/codelist/SpecificHazardTypeValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_href"
+          },
+          {
+            "name": "tOH_specificHazardType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType",
+            "description": "Additional classification of the natural hazard that further specifies the hazard type according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_title"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the observed event started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the observed event no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "mOI_qualitativeValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_qualitativeValue",
+            "description": "A qualitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.qualitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue",
+            "description": "A quantitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue_uom",
+            "description": "Unit of Measure for the quantitative assessment value.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue.uom"
+          },
+          {
+            "name": "mOI_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "mOI_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "mOI_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "mOI_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "mOI_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{4065CC45-9C59-44A7-8349-FA403325FFD6}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ObservedEventS",
+      "name": "ObservedEventS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 12,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifeSpanVersion"
+          },
+          {
+            "name": "endLifeSpanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifeSpanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifeSpanVersion"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "nameOfEvent",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "nameOfEvent",
+            "description": "common name of the observed event.",
+            "inspireSourcePath": "nameOfEvent"
+          },
+          {
+            "name": "tOH_hazardCategory_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory_href",
+            "description": "URI from the INSPIRE code list register - NaturalHazardCategoryValuee https://inspire.ec.europa.eu/codelist/NaturalHazardCategoryValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_href"
+          },
+          {
+            "name": "tOH_hazardCategory",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_hazardCategory",
+            "description": "A generic classification of types of natural hazards or risks.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.hazardCategory.xlink_title"
+          },
+          {
+            "name": "tOH_specificHazardType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType_href",
+            "description": "URI from the INSPIRE code list register - SpecificHazardTypeValue https://inspire.ec.europa.eu/codelist/SpecificHazardTypeValue",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_href"
+          },
+          {
+            "name": "tOH_specificHazardType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "tOH_specificHazardType",
+            "description": "Additional classification of the natural hazard that further specifies the hazard type according to a nomenclature that is specific to this dataset.",
+            "inspireSourcePath": "typeOfHazard.NaturalHazardClassification.specificHazardType.xlink_title"
+          },
+          {
+            "name": "validFrom",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validFrom",
+            "description": "The time when the observed event started to exist in the real world.",
+            "inspireSourcePath": "validFrom"
+          },
+          {
+            "name": "validTo",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "validTo",
+            "description": "The time from which the observed event no longer exists in the real world.",
+            "inspireSourcePath": "validTo"
+          },
+          {
+            "name": "mOI_qualitativeValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_qualitativeValue",
+            "description": "A qualitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.qualitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue",
+            "description": "A quantitative assessment of the level or intensity.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue"
+          },
+          {
+            "name": "mOI_quantitativeValue_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_quantitativeValue_uom",
+            "description": "Unit of Measure for the quantitative assessment value.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.quantitativeValue.uom"
+          },
+          {
+            "name": "mOI_method_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationDate"
+          },
+          {
+            "name": "mOI_method_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLink"
+          },
+          {
+            "name": "mOI_method_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationName"
+          },
+          {
+            "name": "mOI_method_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationLevel"
+          },
+          {
+            "name": "mOI_method_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mOI_method_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "magnitudeOrIntensity{}.LevelOrIntensity.assessmentMethod.citationType"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{DDF3164F-0A0D-40C7-B9CD-7D344E8301B7}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\Rel_RiskZone_exposedElement",
+      "name": "Rel_RiskZone_exposedElement",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 13,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{DF272E91-B840-4C90-BC2F-A79961FCFB40}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "RiskZone"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "RiskZone_exposedElement"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "RiskZone_exposedElement",
+      "backwardPathLabel": "RiskZone",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_HazardArea_source",
+      "name": "Rel_HazardArea_source",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 14,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{647087A4-2EE2-444D-911A-C535E6FB8D3B}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "HazardArea"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "HazardArea_source"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "HazardArea_source",
+      "backwardPathLabel": "HazardArea",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

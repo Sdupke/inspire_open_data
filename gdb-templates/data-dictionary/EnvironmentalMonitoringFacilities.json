@@ -1,0 +1,4007 @@
+{
+  "dateExported": "2026-09-02T14:39:42",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\EnvironmentalMonitoringFacilities.gdb",
+  "name": "EnvironmentalMonitoringFacilities.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\EnvironmentalMonitoringActivity",
+      "name": "EnvironmentalMonitoringActivity",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty.role"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringFacility.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "setUpFor",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "setUpFor",
+            "description": "EnvironmentalMonitoringProgramme(s) for which the EnvironmentalMonitoringActivity is set up.",
+            "inspireSourcePath": "setUpFor{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringActivity_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{9124AE10-FA6C-4936-8622-0D1CBBEF43DC}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringActivity_uses",
+      "name": "EnvironmentalMonitoringActivity_uses",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "uses"
+          },
+          {
+            "name": "uses",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "uses",
+            "description": "featureId of AbstractMonitoringFeature(EnvironmentalMonitoringFacility or EnvironmentalMonitoringNetwork) used by an EnvironmentalMonitoringActivity.",
+            "inspireSourcePath": "uses{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringActivity_uses_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{40E97020-60C4-4079-8A61-BC3BCE999F77}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringFacilityP",
+      "name": "EnvironmentalMonitoringFacilityP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Unique identifier used to identify the spatial object within the specified identification scheme.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Plain text denotation of the AbstractMonitoringObject.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "additionalDescription",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "additionalDescription",
+            "description": "Plain text description of additional information not fitting in other attributes.",
+            "inspireSourcePath": "additionalDescription"
+          },
+          {
+            "name": "mediaMonitored_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "legalBackground_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "legalBackground{}.citationDate"
+          },
+          {
+            "name": "legalBackground_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "legalBackground{}.citationLink"
+          },
+          {
+            "name": "legalBackground_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "legalBackground{}.citationName"
+          },
+          {
+            "name": "legalBackground_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "legalBackground{}.citationLevel"
+          },
+          {
+            "name": "legalBackground_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "legalBackground{}.citationType"
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty{}.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty{}.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty{}.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty{}.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty{}.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty{}.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty{}.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty{}.role"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringFacility.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "purpose_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "purpose_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "measurementRegime_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime_href",
+            "description": "Link to Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_href"
+          },
+          {
+            "name": "measurementRegime",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime",
+            "description": "Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_title"
+          },
+          {
+            "name": "mobile",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mobile",
+            "description": "Indicate whether the EnvironmentalMonitoringFacility is mobile (repositionable) during the acquisition of the observation.",
+            "inspireSourcePath": "mobile"
+          },
+          {
+            "name": "resultAcquisitionSource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource_href",
+            "description": "Link to Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_href"
+          },
+          {
+            "name": "resultAcquisitionSource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource",
+            "description": "Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_title"
+          },
+          {
+            "name": "specialisedEMFType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType_href",
+            "description": "Link to Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.",
+            "inspireSourcePath": "specialisedEMFType.xlink_href"
+          },
+          {
+            "name": "specialisedEMFType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType",
+            "description": "Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.\n\nEXAMPLE: platform, site, station, sensor, ...",
+            "inspireSourcePath": "specialisedEMFType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringFacilityP_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{15B39F0A-B8B3-4EDE-A841-121C93E7C4A7}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringFacilityL",
+      "name": "EnvironmentalMonitoringFacilityL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Unique identifier used to identify the spatial object within the specified identification scheme.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Plain text denotation of the AbstractMonitoringObject.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "additionalDescription",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "additionalDescription",
+            "description": "Plain text description of additional information not fitting in other attributes.",
+            "inspireSourcePath": "additionalDescription"
+          },
+          {
+            "name": "mediaMonitored_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "legalBackground_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "legalBackground{}.citationDate"
+          },
+          {
+            "name": "legalBackground_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "legalBackground{}.citationLink"
+          },
+          {
+            "name": "legalBackground_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "legalBackground{}.citationName"
+          },
+          {
+            "name": "legalBackground_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "legalBackground{}.citationLevel"
+          },
+          {
+            "name": "legalBackground_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "legalBackground{}.citationType"
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty{}.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty{}.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty{}.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty{}.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty{}.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty{}.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty{}.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty{}.role"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringFacility.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "purpose_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "purpose_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "measurementRegime_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime_href",
+            "description": "Link to Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_href"
+          },
+          {
+            "name": "measurementRegime",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime",
+            "description": "Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_title"
+          },
+          {
+            "name": "mobile",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mobile",
+            "description": "Indicate whether the EnvironmentalMonitoringFacility is mobile (repositionable) during the acquisition of the observation.",
+            "inspireSourcePath": "mobile"
+          },
+          {
+            "name": "resultAcquisitionSource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource_href",
+            "description": "Link to Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_href"
+          },
+          {
+            "name": "resultAcquisitionSource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource",
+            "description": "Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_title"
+          },
+          {
+            "name": "specialisedEMFType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType_href",
+            "description": "Link to Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.",
+            "inspireSourcePath": "specialisedEMFType.xlink_href"
+          },
+          {
+            "name": "specialisedEMFType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType",
+            "description": "Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.\n\nEXAMPLE: platform, site, station, sensor, ...",
+            "inspireSourcePath": "specialisedEMFType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{61CAE153-3DE3-4DFA-A2B2-230ABCEC3388}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringFacilityS",
+      "name": "EnvironmentalMonitoringFacilityS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Unique identifier used to identify the spatial object within the specified identification scheme.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Plain text denotation of the AbstractMonitoringObject.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "additionalDescription",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "additionalDescription",
+            "description": "Plain text description of additional information not fitting in other attributes.",
+            "inspireSourcePath": "additionalDescription"
+          },
+          {
+            "name": "mediaMonitored_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "legalBackground_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "legalBackground{}.citationDate"
+          },
+          {
+            "name": "legalBackground_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "legalBackground{}.citationLink"
+          },
+          {
+            "name": "legalBackground_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "legalBackground{}.citationName"
+          },
+          {
+            "name": "legalBackground_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "legalBackground{}.citationLevel"
+          },
+          {
+            "name": "legalBackground_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "legalBackground{}.citationType"
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty{}.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty{}.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty{}.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty{}.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty{}.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty{}.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty{}.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty{}.role"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringFacility.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "purpose_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "purpose_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "measurementRegime_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime_href",
+            "description": "Link to Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_href"
+          },
+          {
+            "name": "measurementRegime",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "measurementRegime",
+            "description": "Categories for different types of the MeasurementRegime.",
+            "inspireSourcePath": "measurementRegime.xlink_title"
+          },
+          {
+            "name": "mobile",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mobile",
+            "description": "Indicate whether the EnvironmentalMonitoringFacility is mobile (repositionable) during the acquisition of the observation.",
+            "inspireSourcePath": "mobile"
+          },
+          {
+            "name": "resultAcquisitionSource_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource_href",
+            "description": "Link to Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_href"
+          },
+          {
+            "name": "resultAcquisitionSource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resultAcquisitionSource",
+            "description": "Source of result acquisition",
+            "inspireSourcePath": "resultAcquisitionSource{}.xlink_title"
+          },
+          {
+            "name": "specialisedEMFType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType_href",
+            "description": "Link to Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.",
+            "inspireSourcePath": "specialisedEMFType.xlink_href"
+          },
+          {
+            "name": "specialisedEMFType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "specialisedEMFType",
+            "description": "Categorisation of EnvironmentalMonitoringFacilities generally used by domain and in national settings.\n\nEXAMPLE: platform, site, station, sensor, ...",
+            "inspireSourcePath": "specialisedEMFType.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{D9FA4DDA-495D-481B-9075-B9CADE412BAA}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringFacility_belongsTo",
+      "name": "EnvironmentalMonitoringFacility_belongsTo",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "belongsTo"
+          },
+          {
+            "name": "belongsTo",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "belongsTo",
+            "description": "featureId of the EnvironmentalMonitoringNetwork this EnvironmentalMonitoringFacility pertains to.",
+            "inspireSourcePath": "belongsTo{}.NetworkFacility.belongsTo.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringFacility_belongsTo_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{99FF9E85-8973-4021-B867-3BCD49CC44A9}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringNetwork",
+      "name": "EnvironmentalMonitoringNetwork",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 9,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Unique identifier used to identify the spatial object within the specified identification scheme.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Plain text denotation of the AbstractMonitoringObject.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "additionalDescription",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "additionalDescription",
+            "description": "Plain text description of additional information not fitting in other attributes.",
+            "inspireSourcePath": "additionalDescription"
+          },
+          {
+            "name": "mediaMonitored_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "legalBackground_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "legalBackground{}.citationDate"
+          },
+          {
+            "name": "legalBackground_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "legalBackground{}.citationLink"
+          },
+          {
+            "name": "legalBackground_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "legalBackground{}.citationName"
+          },
+          {
+            "name": "legalBackground_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "legalBackground{}.citationLevel"
+          },
+          {
+            "name": "legalBackground_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "legalBackground{}.citationType"
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty{}.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty{}.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty{}.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty{}.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty{}.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty{}.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty{}.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty{}.role"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringNetwork.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "purpose_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "purpose_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "legalAct_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalAct_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "reportedTo{}.ReportToLegalAct.legalAct.citationDate"
+          },
+          {
+            "name": "legalAct_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalAct_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "reportedTo{}.ReportToLegalAct.legalAct.citationLink"
+          },
+          {
+            "name": "legalAct_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalAct_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "reportedTo{}.ReportToLegalAct.legalAct.citationName"
+          },
+          {
+            "name": "legalAct_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalAct_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "reportedTo{}.ReportToLegalAct.legalAct.citationLevel"
+          },
+          {
+            "name": "legalAct_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalAct_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "reportedTo{}.ReportToLegalAct.legalAct.citationType"
+          },
+          {
+            "name": "organisationLevel_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "organisationLevel_href",
+            "description": "Link to Level of legal organisation the EnvironmentalMonitoringNetwork is affiliated with.",
+            "inspireSourcePath": "organisationLevel.xlink_href"
+          },
+          {
+            "name": "organisationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "organisationLevel",
+            "description": "Level of legal organisation the EnvironmentalMonitoringNetwork is affiliated with.",
+            "inspireSourcePath": "organisationLevel.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{F3988A24-6B9E-4F0F-B98E-1739D914F682}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringProgramme",
+      "name": "EnvironmentalMonitoringProgramme",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 10,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "Unique identifier used to identify the spatial object within the specified identification scheme.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "Plain text denotation of the AbstractMonitoringObject.",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "additionalDescription",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "additionalDescription",
+            "description": "Plain text description of additional information not fitting in other attributes.",
+            "inspireSourcePath": "additionalDescription"
+          },
+          {
+            "name": "mediaMonitored_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_1",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_2",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "mediaMonitored_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3_href",
+            "description": "URI from the INSPIRE code list register - MediaValue https://inspire.ec.europa.eu/codelist/MediaValue",
+            "inspireSourcePath": "mediaMonitored{}.xlink_href"
+          },
+          {
+            "name": "mediaMonitored_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mediaMonitored_3",
+            "description": "Categories for different types of media.",
+            "inspireSourcePath": "mediaMonitored{}.xlink_title"
+          },
+          {
+            "name": "legalBackground_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "legalBackground{}.citationDate"
+          },
+          {
+            "name": "legalBackground_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "legalBackground{}.citationLink"
+          },
+          {
+            "name": "legalBackground_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "legalBackground{}.citationName"
+          },
+          {
+            "name": "legalBackground_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "legalBackground{}.citationLevel"
+          },
+          {
+            "name": "legalBackground_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "legalBackground_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "legalBackground{}.citationType"
+          },
+          {
+            "name": "resParty_individualName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_individualName",
+            "description": "Name of the related person.",
+            "inspireSourcePath": "responsibleParty{}.individualName"
+          },
+          {
+            "name": "resParty_organisationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_organisationName",
+            "description": "Name of the related organisation.",
+            "inspireSourcePath": "responsibleParty{}.organisationName"
+          },
+          {
+            "name": "resParty_positionName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_positionName",
+            "description": "Position of the party in relation to a resource, such as head of department.",
+            "inspireSourcePath": "responsibleParty{}.positionName"
+          },
+          {
+            "name": "resParty_address",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_address",
+            "description": "An address provided as free text.",
+            "inspireSourcePath": "responsibleParty{}.address"
+          },
+          {
+            "name": "resParty_contactInstructions",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_contactInstructions",
+            "description": "Supplementary instructions on how or when to contact an individual or organisation.",
+            "inspireSourcePath": "responsibleParty{}.contactInstructions"
+          },
+          {
+            "name": "resParty_electronicMailAddress",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_electronicMailAddress",
+            "description": "An address of the organisation's or individual's electronic mailbox.",
+            "inspireSourcePath": "responsibleParty{}.electronicMailAddress"
+          },
+          {
+            "name": "resParty_hoursOfService",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_hoursOfService",
+            "description": "Periods of time when the organisation or individual can be contacted.",
+            "inspireSourcePath": "responsibleParty{}.hoursOfService"
+          },
+          {
+            "name": "resParty_telephoneFacsimile",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneFacsimile",
+            "description": "Number of a facsimile machine of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneFacsimile"
+          },
+          {
+            "name": "resParty_telephoneVoice",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_telephoneVoice",
+            "description": "Telephone number of the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.telephoneVoice"
+          },
+          {
+            "name": "resParty_website",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_website",
+            "description": "Pages provided on the World Wide Web by the organisation or individual.",
+            "inspireSourcePath": "responsibleParty{}.website"
+          },
+          {
+            "name": "resParty_role",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "resParty_role",
+            "description": "Role(s) of the party in relation to a resource, such as owner.",
+            "inspireSourcePath": "responsibleParty{}.role"
+          },
+          {
+            "name": "onlineResource",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "onlineResource",
+            "description": "A link to an external document providing further information on the EnvironmentalMonitoringProgramme.",
+            "inspireSourcePath": "onlineResource{}"
+          },
+          {
+            "name": "purpose_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_1",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          },
+          {
+            "name": "purpose_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2_href",
+            "description": "Link to Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_href"
+          },
+          {
+            "name": "purpose_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "purpose_2",
+            "description": "Categories for different purposes of collections.",
+            "inspireSourcePath": "purpose{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringProgramme_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{7112184E-F098-420E-A648-5B8C2CA17FDA}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\EnvironmentalMonitoringProgramme_triggers",
+      "name": "EnvironmentalMonitoringProgramme_triggers",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 11,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "triggers"
+          },
+          {
+            "name": "triggers",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "triggers",
+            "description": "featureId of triggered EnvironmentalMonitoringActivity",
+            "inspireSourcePath": "triggers{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_EnvironmentalMonitoringProgramme_triggers_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{81B589F3-1441-40AE-ACDC-35C9C9BF055A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Rel_EnvironmentalMonitoringActivity_uses",
+      "name": "Rel_EnvironmentalMonitoringActivity_uses",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 12,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{606DF48A-0706-460E-85C1-1559F705DECB}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "EnvironmentalMonitoringActivity"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "EnvironmentalMonitoringActivity_uses"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "EnvironmentalMonitoringActivity_uses",
+      "backwardPathLabel": "EnvironmentalMonitoringActivity",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_EnvironmentalMonitoringFacility_belongsTo",
+      "name": "Rel_EnvironmentalMonitoringFacility_belongsTo",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 13,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{8CF0FFD5-2797-476F-B02A-9C4C99C240E5}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "EnvironmentalMonitoringFacilityP"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "EnvironmentalMonitoringFacility_belongsTo"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "EnvironmentalMonitoringFacility_belongsTo",
+      "backwardPathLabel": "EnvironmentalMonitoringFacilityP",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    },
+    {
+      "catalogPath": "\\Rel_EnvironmentalMonitoringProgramme_triggers",
+      "name": "Rel_EnvironmentalMonitoringProgramme_triggers",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 14,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{9D1A1B80-E82E-486C-9133-427E3B7CF82D}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "EnvironmentalMonitoringProgramme"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "EnvironmentalMonitoringProgramme_triggers"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "EnvironmentalMonitoringProgramme_triggers",
+      "backwardPathLabel": "EnvironmentalMonitoringProgramme",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

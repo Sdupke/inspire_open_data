@@ -1,0 +1,1728 @@
+{
+  "dateExported": "2026-09-02T14:39:48",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\HabitatsAndBiotopes.gdb",
+  "name": "HabitatsAndBiotopes.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\HabitatP",
+      "name": "HabitatP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "h_rHabitatTypeId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId_href",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\". — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\".",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme_href",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeName",
+            "description": "Name of a habitat type according to one Pan-European classification scheme.\n\nIn the given Pan-European habitat classification systems, the habitat types can be identified by both: a short \"identifier\" (code) and a name in natural language, which is meant in this attribute. EXAMPLE Habitats Directive habitat type 3260 (code) \"Floating vegetation of Ranunculus\" or \"Chenopodietum rubri of submountainous rivers\" (name).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeName"
+          },
+          {
+            "name": "h_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localScheme"
+          },
+          {
+            "name": "h_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "h_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "h_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localName"
+          },
+          {
+            "name": "h_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "h_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "h_areaCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered",
+            "description": "The area covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe surface area should be expressed in square meters. It can be used only in the case that the geometry provided in the Habitat feature represents an area in which more than one habitat type exists in other words a complex of different habitat types. In this case, for each habitat type the surface of the covered area can be provided within this attribute. Since the geometry provided in the Habitat feature can be larger than the total surface of the habitat types listed within that geometry, the total surface of the habitat types can be smaller than the surface of the provided geometry. On the other hand, since some habitat types may overlap (e.g. subterranean caves / habitat type on the surface) or may cover a steep inclination (cliff) the total area of the habitat types can be bigger than the area of the provided geometry. EXAMPLE Within a given habitat geometry of 30.2 hectares there are several habitat types, out of which two are natural habitat types of community interest, ”91D0” covering 22.5 hectares and ”7110” covering 5.3 hectares, thus in total are smaller than the total area.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered"
+          },
+          {
+            "name": "h_areaCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered_uom",
+            "description": "Units used for measuring area in this measure. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered.uom"
+          },
+          {
+            "name": "h_lengthCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered"
+          },
+          {
+            "name": "h_lengthCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered_uom",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m). — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered.uom"
+          },
+          {
+            "name": "h_volumeCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered"
+          },
+          {
+            "name": "h_volumeCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered_uom",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered.uom"
+          },
+          {
+            "name": "hS_rSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "hS_rSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "hS_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hS_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hS_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hS_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localName"
+          },
+          {
+            "name": "hS_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hS_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "hVeg_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hVeg_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hVeg_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hVeg_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localName"
+          },
+          {
+            "name": "hVeg_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hVeg_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{4CF7113E-8FA7-4A57-91B8-4F33F9157BE9}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\HabitatL",
+      "name": "HabitatL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "h_rHabitatTypeId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId_href",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\". — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\".",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme_href",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeName",
+            "description": "Name of a habitat type according to one Pan-European classification scheme.\n\nIn the given Pan-European habitat classification systems, the habitat types can be identified by both: a short \"identifier\" (code) and a name in natural language, which is meant in this attribute. EXAMPLE Habitats Directive habitat type 3260 (code) \"Floating vegetation of Ranunculus\" or \"Chenopodietum rubri of submountainous rivers\" (name).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeName"
+          },
+          {
+            "name": "h_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localScheme"
+          },
+          {
+            "name": "h_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "h_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "h_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localName"
+          },
+          {
+            "name": "h_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "h_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "h_areaCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered",
+            "description": "The area covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe surface area should be expressed in square meters. It can be used only in the case that the geometry provided in the Habitat feature represents an area in which more than one habitat type exists in other words a complex of different habitat types. In this case, for each habitat type the surface of the covered area can be provided within this attribute. Since the geometry provided in the Habitat feature can be larger than the total surface of the habitat types listed within that geometry, the total surface of the habitat types can be smaller than the surface of the provided geometry. On the other hand, since some habitat types may overlap (e.g. subterranean caves / habitat type on the surface) or may cover a steep inclination (cliff) the total area of the habitat types can be bigger than the area of the provided geometry. EXAMPLE Within a given habitat geometry of 30.2 hectares there are several habitat types, out of which two are natural habitat types of community interest, ”91D0” covering 22.5 hectares and ”7110” covering 5.3 hectares, thus in total are smaller than the total area.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered"
+          },
+          {
+            "name": "h_areaCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered_uom",
+            "description": "Units used for measuring area in this measure. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered.uom"
+          },
+          {
+            "name": "h_lengthCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered"
+          },
+          {
+            "name": "h_lengthCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered_uom",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m). — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered.uom"
+          },
+          {
+            "name": "h_volumeCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered"
+          },
+          {
+            "name": "h_volumeCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered_uom",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered.uom"
+          },
+          {
+            "name": "hS_rSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "hS_rSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "hS_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hS_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hS_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hS_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localName"
+          },
+          {
+            "name": "hS_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hS_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "hVeg_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hVeg_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hVeg_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hVeg_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localName"
+          },
+          {
+            "name": "hVeg_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hVeg_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{57213218-02C7-4F1F-B4A7-21F5B718C9D3}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\HabitatS",
+      "name": "HabitatS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "h_rHabitatTypeId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId_href",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\". — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeId",
+            "description": "Habitat type unique identifier (code) according to one Pan-European classification scheme.\n\nEXAMPLE \"1110\", \"40C0\", \"95A0\", etc., if the referenceHabitatScheme is \"habitatsDirective\", or \"A1.111\", \"A1.1121\", \"G1.1111\", \"X34\", etc., if the ReferenceHabitatScheme is \"eunis\".",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeId.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme_href",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_href"
+          },
+          {
+            "name": "h_rHabitatTypeScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeScheme",
+            "description": "One of the Pan-European classification schemes, that are widely used in Europe.\n\nThe list includes at least the classification of the natural habitat types of community interest listed in Annex I of the Habitats Directive, as well as the hierarchic classification of the habitat types of interest for biodiversity and nature protection listed in the EUNIS database, which is maintained by the EEA.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeScheme.xlink_title"
+          },
+          {
+            "name": "h_rHabitatTypeName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_rHabitatTypeName",
+            "description": "Name of a habitat type according to one Pan-European classification scheme.\n\nIn the given Pan-European habitat classification systems, the habitat types can be identified by both: a short \"identifier\" (code) and a name in natural language, which is meant in this attribute. EXAMPLE Habitats Directive habitat type 3260 (code) \"Floating vegetation of Ranunculus\" or \"Chenopodietum rubri of submountainous rivers\" (name).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.referenceHabitatTypeName"
+          },
+          {
+            "name": "h_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localScheme"
+          },
+          {
+            "name": "h_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "h_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "h_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.localName"
+          },
+          {
+            "name": "h_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "h_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.localHabitatName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "h_areaCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered",
+            "description": "The area covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe surface area should be expressed in square meters. It can be used only in the case that the geometry provided in the Habitat feature represents an area in which more than one habitat type exists in other words a complex of different habitat types. In this case, for each habitat type the surface of the covered area can be provided within this attribute. Since the geometry provided in the Habitat feature can be larger than the total surface of the habitat types listed within that geometry, the total surface of the habitat types can be smaller than the surface of the provided geometry. On the other hand, since some habitat types may overlap (e.g. subterranean caves / habitat type on the surface) or may cover a steep inclination (cliff) the total area of the habitat types can be bigger than the area of the provided geometry. EXAMPLE Within a given habitat geometry of 30.2 hectares there are several habitat types, out of which two are natural habitat types of community interest, ”91D0” covering 22.5 hectares and ”7110” covering 5.3 hectares, thus in total are smaller than the total area.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered"
+          },
+          {
+            "name": "h_areaCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_areaCovered_uom",
+            "description": "Units used for measuring area in this measure. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.areaCovered.uom"
+          },
+          {
+            "name": "h_lengthCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m).",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered"
+          },
+          {
+            "name": "h_lengthCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_lengthCovered_uom",
+            "description": "The length covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe length should be expressed in meters. EXAMPLE Within a given habitat geometry of 300 square meters there are several habitat types. Two natural habitat types of community interest, ”91F0” and ”9160” cover this total area. However, a third natural habitat types of community interest ”3260” is listed, which is a linear feature and thus expressed in meters of its length (e.g. 120 m). — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.lengthCovered.uom"
+          },
+          {
+            "name": "h_volumeCovered",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered"
+          },
+          {
+            "name": "h_volumeCovered_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "h_volumeCovered_uom",
+            "description": "The volume covered by a certain habitat type within the provided geometry of the habitat spatial object.\n\nThe volume should be expressed in cubic meters. — Unit of measure of the value.",
+            "inspireSourcePath": "habitat{}.HabitatTypeCoverType.volumeCovered.uom"
+          },
+          {
+            "name": "hS_rSpeciesId_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId_href",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesId",
+            "description": "Identifier of one of the reference lists given by the referenceSpeciesScheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesId.xlink_title"
+          },
+          {
+            "name": "hS_rSpeciesScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme_href",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_href"
+          },
+          {
+            "name": "hS_rSpeciesScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_rSpeciesScheme",
+            "description": "Reference list defining a nomenclatural and taxonomical standard to which all local species names and taxonomic concepts shall be mapped to.\n\nClosed codelist of accepted PAN-european taxonomical reference lists defining the nomenclature and taxonomical concept of a given species name. This must not be regarded as the ultimate taxonomic truth: this will always change. It serves as a definition of a taxonomic concept described by systematic and synonym relations where other names and there inherent taxonomic concepts can be mapped to. The code list comprises of Eu-Nomen, EUNIS and Natura2000. In these sources harmonized species GUIDs and names are maintained by institutions with an assignment outside INSPIRE and the species names are to be retrieved through webservices using GUIDs. Only one of these list must be used for one taxon. The priority is as follows: 1) EU-Nomen, 2) EUNIS, 3) NatureDirectives. This implies: if a taxon is listed in EU-Nomen, this reference must be used as first choice. If it is not listed in EU-Nomen, the second choice is EUNIS, if not in EUNIS, NatureDirectives can be used.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.referenceSpeciesScheme.xlink_title"
+          },
+          {
+            "name": "hS_l_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hS_l_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hS_l_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hS_l_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.localName"
+          },
+          {
+            "name": "hS_l_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hS_l_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hS_l_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatSpecies{}.HabitatSpeciesType.localSpeciesName.LocalNameType.qualifierLocalName.xlink_title"
+          },
+          {
+            "name": "hVeg_localScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localScheme",
+            "description": "Uniform resource identifier of a local classification scheme.\n\nClassification scheme, which is used locally and contains all classification types, their codes and/or very often their names in natural language. EXAMPLE \"http://www.rac-spa.org/sites/default/files/doc_fsd/lchm_en.pdf\", for the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"http://www.lifenatura2000.ro/doc/Habitatele din Romania.pdf\", for the Romanian habitats classification.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localScheme"
+          },
+          {
+            "name": "hVeg_localNameCode_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode_href",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_href"
+          },
+          {
+            "name": "hVeg_localNameCode",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localNameCode",
+            "description": "Natural language name according to a local classification scheme.\n\nEXAMPLE: \"Comunitati vest-pontice cu Camphosma annua si Kochia laniflora\" for the habitat „R1508\" from the Romanian habitat classification or „Biocenosis of abyssal muds\" for the habitat „VI.1.1.\" from the Classification of Benthic Marine Habitat Types for the Mediterranean Region or \"Stellario alsines – Montietum rivularis (Franzi 1984)\" for a vegetation type.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localNameCode.xlink_title"
+          },
+          {
+            "name": "hVeg_localName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_localName",
+            "description": "Name according to a local classification scheme.\n\nName according to local classification scheme. It is strongly recommended take all local names from a registered classification scheme.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.localName"
+          },
+          {
+            "name": "hVeg_qualifierLocalName_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName_href",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc. — Code-list reference (URI) for the value.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_href"
+          },
+          {
+            "name": "hVeg_qualifierLocalName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "hVeg_qualifierLocalName",
+            "description": "The relation between the local name and the corresponding name in the Pan-European schema.\n\nEXAMPLE The local habitat type can be conceptually the same as the related Pan-European habitat type, the relationship then is called “congruent” or the local habitat type may be a subtype of the Pan-European habitat type, therefore the relationship should be \"includedIn\", etc.",
+            "inspireSourcePath": "habitatVegetation{}.HabitatVegetationType.localVegetationName.LocalNameType.qualifierLocalName.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{717F4DAC-AAB1-41B3-9426-01E3698C3C22}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

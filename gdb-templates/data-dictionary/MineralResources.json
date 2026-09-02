@@ -1,0 +1,2979 @@
+{
+  "dateExported": "2026-09-02T14:39:54",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\MineralResources.gdb",
+  "name": "MineralResources.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\MineP",
+      "name": "MineP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "startDate",
+            "description": "Date on which the mine commenced operation.",
+            "inspireSourcePath": "startDate"
+          },
+          {
+            "name": "mineName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mineName",
+            "description": "Preferred Mine Name.",
+            "inspireSourcePath": "mineName{}.MineName.mineName"
+          },
+          {
+            "name": "sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "sourceReference{}.citationDate"
+          },
+          {
+            "name": "sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "sourceReference{}.citationLink"
+          },
+          {
+            "name": "sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "sourceReference{}.citationName"
+          },
+          {
+            "name": "sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "sourceReference{}.citationType"
+          },
+          {
+            "name": "status_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_href",
+            "description": "URI from the INSPIRE code list register - MineStatusValue https://inspire.ec.europa.eu/codelist/MineStatusValue",
+            "inspireSourcePath": "status.xlink_href"
+          },
+          {
+            "name": "status",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status",
+            "description": "Operational status value of the mine.\n\nEXAMPLE: Care & Maintenance; Pending Approval; Operating continually.",
+            "inspireSourcePath": "status.xlink_title"
+          },
+          {
+            "name": "relatedMine",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedMine",
+            "description": "featureId of related Mine. A related mine. A mine currently exploited may result from the resumption and the extension of a – or several – former or older (abandoned) mine(s). Mines need not aggregate to form other mines, they may just be associated in some way or another (eg the Kalgoorlie SuperPit is associated with its preceding mines).",
+            "inspireSourcePath": "relatedMine{}.xlink_href"
+          },
+          {
+            "name": "endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endDate",
+            "description": "Date on which the mine ceased operation.",
+            "inspireSourcePath": "endDate"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{5F20DB42-BBC2-48EA-8441-B8F7CB57ADB6}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\MineS",
+      "name": "MineS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "startDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "startDate",
+            "description": "Date on which the mine commenced operation.",
+            "inspireSourcePath": "startDate"
+          },
+          {
+            "name": "mineName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "mineName",
+            "description": "Preferred Mine Name.",
+            "inspireSourcePath": "mineName{}.MineName.mineName"
+          },
+          {
+            "name": "sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "sourceReference{}.citationDate"
+          },
+          {
+            "name": "sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "sourceReference{}.citationLink"
+          },
+          {
+            "name": "sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "sourceReference{}.citationName"
+          },
+          {
+            "name": "sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "sourceReference{}.citationType"
+          },
+          {
+            "name": "status_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_href",
+            "description": "URI from the INSPIRE code list register - MineStatusValue https://inspire.ec.europa.eu/codelist/MineStatusValue",
+            "inspireSourcePath": "status.xlink_href"
+          },
+          {
+            "name": "status",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status",
+            "description": "Operational status value of the mine.\n\nEXAMPLE: Care & Maintenance; Pending Approval; Operating continually.",
+            "inspireSourcePath": "status.xlink_title"
+          },
+          {
+            "name": "relatedMine",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "relatedMine",
+            "description": "featureId of related Mine. A related mine. A mine currently exploited may result from the resumption and the extension of a – or several – former or older (abandoned) mine(s). Mines need not aggregate to form other mines, they may just be associated in some way or another (eg the Kalgoorlie SuperPit is associated with its preceding mines).",
+            "inspireSourcePath": "relatedMine{}.xlink_href"
+          },
+          {
+            "name": "endDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endDate",
+            "description": "Date on which the mine ceased operation.",
+            "inspireSourcePath": "endDate"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{A78F6FCD-BE8A-4570-BD38-6D5B3605E17C}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\MineralOccurrenceP",
+      "name": "MineralOccurrenceP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "The name of the geologic feature.\n\nEXAMPLE: a lithostratigraphic unit, mineral occurrence, or major fault. Not all GeologicFeatures will have names, for example minor faults.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "themeClassification",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClassification",
+            "description": "The used classification.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClassification.xlink_href"
+          },
+          {
+            "name": "themeClass",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClass",
+            "description": "The value of the thematic class.\n\nThe thematic class value should be constrained by a codelist of defined terms, but these will commonly be specific to a particular thematic map.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClass.xlink_href"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanversion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanversion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanversion"
+          },
+          {
+            "name": "expHis_actDur_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_actDur_beginPosition",
+            "description": "Begin of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.activityDuration.beginPosition"
+          },
+          {
+            "name": "expHis_actDur_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_actDur_endPosition",
+            "description": "End of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.activityDuration.endPosition"
+          },
+          {
+            "name": "expHis_activityType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_activityType_href",
+            "description": "URI from the INSPIRE code list register - ExplorationActivity https://inspire.ec.europa.eu/codelist/ExplorationActivity",
+            "inspireSourcePath": "explorationHistory{}.activityType.xlink_href"
+          },
+          {
+            "name": "expHis_activityType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_activityType",
+            "description": "The type of exploration activity.\n\nEXAMPLE: geological mapping, drilling, geophysical surveys, geochemical mapping, etc.",
+            "inspireSourcePath": "explorationHistory{}.activityType.xlink_title"
+          },
+          {
+            "name": "expHis_explorationResult_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_explorationResult_href",
+            "description": "URI from the INSPIRE code list register - ExplorationResultValue https://inspire.ec.europa.eu/codelist/ExplorationResultValue",
+            "inspireSourcePath": "explorationHistory{}.explorationResult{}.xlink_href"
+          },
+          {
+            "name": "expHis_explorationResult",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_explorationResult",
+            "description": "The result of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.explorationResult{}.xlink_title"
+          },
+          {
+            "name": "sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "sourceReference{}.citationDate"
+          },
+          {
+            "name": "sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "sourceReference{}.citationLink"
+          },
+          {
+            "name": "sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "sourceReference{}.citationName"
+          },
+          {
+            "name": "sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "sourceReference{}.citationType"
+          },
+          {
+            "name": "dimension_area_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_uom",
+            "description": "Unit of measure used to express the value ofthe area",
+            "inspireSourcePath": "dimension.area.uom"
+          },
+          {
+            "name": "dimension_area_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_value_low",
+            "description": "Lower number of area range.",
+            "inspireSourcePath": "dimension.area.value_low"
+          },
+          {
+            "name": "dimension_area_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_value_high",
+            "description": "Higher number of area range.",
+            "inspireSourcePath": "dimension.area.value_high"
+          },
+          {
+            "name": "dimension_length_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_uom",
+            "description": "Unit of measure used to express the value of the length",
+            "inspireSourcePath": "dimension.length.uom"
+          },
+          {
+            "name": "dimension_length_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_value_low",
+            "description": "Lower number of length range.",
+            "inspireSourcePath": "dimension.length.value_low"
+          },
+          {
+            "name": "dimension_length_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_value_high",
+            "description": "Higher number of length range.",
+            "inspireSourcePath": "dimension.length.value_high"
+          },
+          {
+            "name": "dimension_width_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_uom",
+            "description": "Unit of measure used to express the value of the width",
+            "inspireSourcePath": "dimension.width.uom"
+          },
+          {
+            "name": "dimension_width_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_value_low",
+            "description": "Lower number of width range.",
+            "inspireSourcePath": "dimension.width.value_low"
+          },
+          {
+            "name": "dimension_width_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_value_high",
+            "description": "Higher number of width range.",
+            "inspireSourcePath": "dimension.width.value_high"
+          },
+          {
+            "name": "dimension_depth_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_uom",
+            "description": "Unit of measure used to express the value of the depth",
+            "inspireSourcePath": "dimension.depth.uom"
+          },
+          {
+            "name": "dimension_depth_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_value_low",
+            "description": "Lower number of depth range.",
+            "inspireSourcePath": "dimension.depth.value_low"
+          },
+          {
+            "name": "dimension_depth_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_value_high",
+            "description": "Higher number of depth range.",
+            "inspireSourcePath": "dimension.depth.value_high"
+          },
+          {
+            "name": "expression_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expression_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "expression{}.codespace"
+          },
+          {
+            "name": "expression_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expression_value",
+            "description": "An indicator of whether an EarthResource appears on the surface or has been detected under cover rocks.",
+            "inspireSourcePath": "expression{}.value"
+          },
+          {
+            "name": "form_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "form_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "form{}.codespace"
+          },
+          {
+            "name": "form_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "form_value",
+            "description": "EXAMPLE: stratiform, stratabound, cross-cutting, vein, intrusive contact etc.",
+            "inspireSourcePath": "form{}.value"
+          },
+          {
+            "name": "shape_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "shape_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "shape{}.codespace"
+          },
+          {
+            "name": "shape_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "shape_value",
+            "description": "EXAMPLE: lenticular, pipelike, irregular etc.",
+            "inspireSourcePath": "shape{}.value"
+          },
+          {
+            "name": "clas_mineralDepositGroup_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositGroup_href",
+            "description": "URI from the INSPIRE code list register - MineralDepositGroupValue https://inspire.ec.europa.eu/codelist/MineralDepositGroupValue",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositGroup{}.xlink_href"
+          },
+          {
+            "name": "clas_mineralDepositGroup",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositGroup",
+            "description": "A grouping of mineral deposits defined by generic characteristics\n\nEXAMPLE: host rock, host structure, commodity, association with similar mineral processes e.g. porphyry. Regional, national and more universal lists e.g. Cox and Singer 1986.",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositGroup{}.xlink_title"
+          },
+          {
+            "name": "clas_mineralDepositType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositType_href",
+            "description": "URI from the INSPIRE code list register - MineralDepositTypeValue https://inspire.ec.europa.eu/codelist/MineralDepositTypeValue",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositType{}.xlink_href"
+          },
+          {
+            "name": "clas_mineralDepositType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositType",
+            "description": "Style of mineral occurrence or deposit.\n\nGenerally a local or regional term. Should be referenced for definitions and descriptions. Single deposit terms may form member of a Mineral Deposit Group in local and regional schemas.",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositType{}.xlink_title"
+          },
+          {
+            "name": "oA_classMethodUsed_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_classMethodUsed_href",
+            "description": "URI from the INSPIRE code list register - ClassificationMethodUsedValue https://inspire.ec.europa.eu/codelist/ClassificationMethodUsedValue",
+            "inspireSourcePath": "oreAmount.classificationMethodUsed.xlink_href"
+          },
+          {
+            "name": "oA_classMethodUsed",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_classMethodUsed",
+            "description": "Means of calculating the measurement.\n\nEXAMPLE: JORC, PERC, Unspecified, UNESCO/World Bank and the Canadian CIM.",
+            "inspireSourcePath": "oreAmount.classificationMethodUsed.xlink_title"
+          },
+          {
+            "name": "oA_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a range, use oA_date_beginPosition and oA_date_endPosition",
+            "inspireSourcePath": "oreAmount.date"
+          },
+          {
+            "name": "oA_date_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date_beginPosition",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a singleDate, use oA_date",
+            "inspireSourcePath": "oreAmount.date.beginPosition"
+          },
+          {
+            "name": "oA_date_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date_endPosition",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a range, use oA_date_beginPosition and oA_date_endPosition",
+            "inspireSourcePath": "oreAmount.date.endPosition"
+          },
+          {
+            "name": "oA_ore_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_uom",
+            "description": "Unit of measure used to express the value of the amount",
+            "inspireSourcePath": "oreAmount.ore.uom"
+          },
+          {
+            "name": "oA_ore_lower",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_lower",
+            "description": "Lower number of amount range.",
+            "inspireSourcePath": "oreAmount.ore.lower"
+          },
+          {
+            "name": "oA_ore_higher",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_higher",
+            "description": "Higher number of amount range.",
+            "inspireSourcePath": "oreAmount.ore.higher"
+          },
+          {
+            "name": "oA_sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationDate"
+          },
+          {
+            "name": "oA_sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLink"
+          },
+          {
+            "name": "oA_sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationName"
+          },
+          {
+            "name": "oA_sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLevel.xlink_href"
+          },
+          {
+            "name": "oA_sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLevel.xlink_title"
+          },
+          {
+            "name": "oA_sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationType"
+          },
+          {
+            "name": "oA_inclReserves",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_inclReserves",
+            "description": "A flag indicating whether the estimate of resources includes reserve values.",
+            "inspireSourcePath": "oreAmount.includesReserves"
+          },
+          {
+            "name": "oA_inclResources",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_inclResources",
+            "description": "A flag indicating if the estimate includes the resources value.",
+            "inspireSourcePath": "oreAmount.includesResources"
+          },
+          {
+            "name": "oA_category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_category_href",
+            "description": "URI from the INSPIRE code list register - ResourceCategoryValue https://inspire.ec.europa.eu/codelist/ResourceCategoryValue",
+            "inspireSourcePath": "oreAmount.category.xlink_href"
+          },
+          {
+            "name": "oA_category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_category",
+            "description": "If OreMeasureType = Resource: Indication of whether the resource is measured, indicated, or inferred. If OreMeasureType = Reserve: The level of confidence of the estimate (proved, probable).",
+            "inspireSourcePath": "oreAmount.category.xlink_title"
+          },
+          {
+            "name": "oA_OreMeasureType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_OreMeasureType",
+            "description": "Either Reserve,Resource or Endownment",
+            "inspireSourcePath": "oreAmount.OreMeasureType"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "URI from the INSPIRE code list register - MineralOccurrenceTypeValue https://inspire.ec.europa.eu/codelist/MineralOccurrenceTypeValue",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of mineral occurrence.\n\nEXAMPLE: prospect, occurrence, mineral deposit, ore deposit.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "endusePotential1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential1_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential1",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          },
+          {
+            "name": "endusePotential2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential2_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential2",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          },
+          {
+            "name": "endusePotential3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential3_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential3",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_MineralOccurrenceP_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{168CB92C-86ED-4372-A5B8-1E7118355E5A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\MineralOccurrenceS",
+      "name": "MineralOccurrenceS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name",
+            "description": "The name of the geologic feature.\n\nEXAMPLE: a lithostratigraphic unit, mineral occurrence, or major fault. Not all GeologicFeatures will have names, for example minor faults.",
+            "inspireSourcePath": "name"
+          },
+          {
+            "name": "themeClassification",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClassification",
+            "description": "The used classification.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClassification.xlink_href"
+          },
+          {
+            "name": "themeClass",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "themeClass",
+            "description": "The value of the thematic class.\n\nThe thematic class value should be constrained by a codelist of defined terms, but these will commonly be specific to a particular thematic map.",
+            "inspireSourcePath": "themeClass{}.ThematicClass.themeClass.xlink_href"
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "endLifespanversion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanversion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanversion"
+          },
+          {
+            "name": "expHis_actDur_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_actDur_beginPosition",
+            "description": "Begin of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.activityDuration.beginPosition"
+          },
+          {
+            "name": "expHis_actDur_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_actDur_endPosition",
+            "description": "End of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.activityDuration.endPosition"
+          },
+          {
+            "name": "expHis_activityType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_activityType_href",
+            "description": "URI from the INSPIRE code list register - ExplorationActivity https://inspire.ec.europa.eu/codelist/ExplorationActivity",
+            "inspireSourcePath": "explorationHistory{}.activityType.xlink_href"
+          },
+          {
+            "name": "expHis_activityType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_activityType",
+            "description": "The type of exploration activity.\n\nEXAMPLE: geological mapping, drilling, geophysical surveys, geochemical mapping, etc.",
+            "inspireSourcePath": "explorationHistory{}.activityType.xlink_title"
+          },
+          {
+            "name": "expHis_explorationResult_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_explorationResult_href",
+            "description": "URI from the INSPIRE code list register - ExplorationResultValue https://inspire.ec.europa.eu/codelist/ExplorationResultValue",
+            "inspireSourcePath": "explorationHistory{}.explorationResult{}.xlink_href"
+          },
+          {
+            "name": "expHis_explorationResult",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expHis_explorationResult",
+            "description": "The result of the exploration activity.",
+            "inspireSourcePath": "explorationHistory{}.explorationResult{}.xlink_title"
+          },
+          {
+            "name": "sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "sourceReference{}.citationDate"
+          },
+          {
+            "name": "sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "sourceReference{}.citationLink"
+          },
+          {
+            "name": "sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "sourceReference{}.citationName"
+          },
+          {
+            "name": "sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_href"
+          },
+          {
+            "name": "sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "sourceReference{}.citationLevel.xlink_title"
+          },
+          {
+            "name": "sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "sourceReference{}.citationType"
+          },
+          {
+            "name": "dimension_area_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_uom",
+            "description": "Unit of measure used to express the value ofthe area",
+            "inspireSourcePath": "dimension.area.uom"
+          },
+          {
+            "name": "dimension_area_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_value_low",
+            "description": "Lower number of area range.",
+            "inspireSourcePath": "dimension.area.value_low"
+          },
+          {
+            "name": "dimension_area_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_area_value_high",
+            "description": "Higher number of area range.",
+            "inspireSourcePath": "dimension.area.value_high"
+          },
+          {
+            "name": "dimension_length_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_uom",
+            "description": "Unit of measure used to express the value of the length",
+            "inspireSourcePath": "dimension.length.uom"
+          },
+          {
+            "name": "dimension_length_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_value_low",
+            "description": "Lower number of length range.",
+            "inspireSourcePath": "dimension.length.value_low"
+          },
+          {
+            "name": "dimension_length_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_length_value_high",
+            "description": "Higher number of length range.",
+            "inspireSourcePath": "dimension.length.value_high"
+          },
+          {
+            "name": "dimension_width_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_uom",
+            "description": "Unit of measure used to express the value of the width",
+            "inspireSourcePath": "dimension.width.uom"
+          },
+          {
+            "name": "dimension_width_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_value_low",
+            "description": "Lower number of width range.",
+            "inspireSourcePath": "dimension.width.value_low"
+          },
+          {
+            "name": "dimension_width_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_width_value_high",
+            "description": "Higher number of width range.",
+            "inspireSourcePath": "dimension.width.value_high"
+          },
+          {
+            "name": "dimension_depth_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_uom",
+            "description": "Unit of measure used to express the value of the depth",
+            "inspireSourcePath": "dimension.depth.uom"
+          },
+          {
+            "name": "dimension_depth_value_low",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_value_low",
+            "description": "Lower number of depth range.",
+            "inspireSourcePath": "dimension.depth.value_low"
+          },
+          {
+            "name": "dimension_depth_value_high",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dimension_depth_value_high",
+            "description": "Higher number of depth range.",
+            "inspireSourcePath": "dimension.depth.value_high"
+          },
+          {
+            "name": "expression_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expression_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "expression{}.codespace"
+          },
+          {
+            "name": "expression_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "expression_value",
+            "description": "An indicator of whether an EarthResource appears on the surface or has been detected under cover rocks.",
+            "inspireSourcePath": "expression{}.value"
+          },
+          {
+            "name": "form_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "form_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "form{}.codespace"
+          },
+          {
+            "name": "form_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "form_value",
+            "description": "EXAMPLE: stratiform, stratabound, cross-cutting, vein, intrusive contact etc.",
+            "inspireSourcePath": "form{}.value"
+          },
+          {
+            "name": "shape_codespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "shape_codespace",
+            "description": "Name of the dictionary where the possible values for this component are listed and defined",
+            "inspireSourcePath": "shape{}.codespace"
+          },
+          {
+            "name": "shape_value",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "shape_value",
+            "description": "EXAMPLE: lenticular, pipelike, irregular etc.",
+            "inspireSourcePath": "shape{}.value"
+          },
+          {
+            "name": "clas_mineralDepositGroup_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositGroup_href",
+            "description": "URI from the INSPIRE code list register - MineralDepositGroupValue https://inspire.ec.europa.eu/codelist/MineralDepositGroupValue",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositGroup{}.xlink_href"
+          },
+          {
+            "name": "clas_mineralDepositGroup",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositGroup",
+            "description": "A grouping of mineral deposits defined by generic characteristics\n\nEXAMPLE: host rock, host structure, commodity, association with similar mineral processes e.g. porphyry. Regional, national and more universal lists e.g. Cox and Singer 1986.",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositGroup{}.xlink_title"
+          },
+          {
+            "name": "clas_mineralDepositType_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositType_href",
+            "description": "URI from the INSPIRE code list register - MineralDepositTypeValue https://inspire.ec.europa.eu/codelist/MineralDepositTypeValue",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositType{}.xlink_href"
+          },
+          {
+            "name": "clas_mineralDepositType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "clas_mineralDepositType",
+            "description": "Style of mineral occurrence or deposit.\n\nGenerally a local or regional term. Should be referenced for definitions and descriptions. Single deposit terms may form member of a Mineral Deposit Group in local and regional schemas.",
+            "inspireSourcePath": "classification.MineralDepositModel.mineralDepositType{}.xlink_title"
+          },
+          {
+            "name": "oA_classMethodUsed_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_classMethodUsed_href",
+            "description": "URI from the INSPIRE code list register - ClassificationMethodUsedValue https://inspire.ec.europa.eu/codelist/ClassificationMethodUsedValue",
+            "inspireSourcePath": "oreAmount.classificationMethodUsed.xlink_href"
+          },
+          {
+            "name": "oA_classMethodUsed",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_classMethodUsed",
+            "description": "Means of calculating the measurement.\n\nEXAMPLE: JORC, PERC, Unspecified, UNESCO/World Bank and the Canadian CIM.",
+            "inspireSourcePath": "oreAmount.classificationMethodUsed.xlink_title"
+          },
+          {
+            "name": "oA_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a range, use oA_date_beginPosition and oA_date_endPosition",
+            "inspireSourcePath": "oreAmount.date"
+          },
+          {
+            "name": "oA_date_beginPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date_beginPosition",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a singleDate, use oA_date",
+            "inspireSourcePath": "oreAmount.date.beginPosition"
+          },
+          {
+            "name": "oA_date_endPosition",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_date_endPosition",
+            "description": "Date of calculated or estimated value. This may be a single date or a range. If this is a range, use oA_date_beginPosition and oA_date_endPosition",
+            "inspireSourcePath": "oreAmount.date.endPosition"
+          },
+          {
+            "name": "oA_ore_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_uom",
+            "description": "Unit of measure used to express the value of the amount",
+            "inspireSourcePath": "oreAmount.ore.uom"
+          },
+          {
+            "name": "oA_ore_lower",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_lower",
+            "description": "Lower number of amount range.",
+            "inspireSourcePath": "oreAmount.ore.lower"
+          },
+          {
+            "name": "oA_ore_higher",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_ore_higher",
+            "description": "Higher number of amount range.",
+            "inspireSourcePath": "oreAmount.ore.higher"
+          },
+          {
+            "name": "oA_sourceReference_date",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_date",
+            "description": "Date of creation, publication or revision of the document.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationDate"
+          },
+          {
+            "name": "oA_sourceReference_link",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_link",
+            "description": "Link to an online version of the document",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLink"
+          },
+          {
+            "name": "oA_sourceReference_name",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_name",
+            "description": "Name of the document.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationName"
+          },
+          {
+            "name": "oA_sourceReference_level_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_level_href",
+            "description": "URI from the INSPIRE code list register - LegislationLevelValue https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLevel.xlink_href"
+          },
+          {
+            "name": "oA_sourceReference_level",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_level",
+            "description": "The level at which the legislative instrument is adopted.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationLevel.xlink_title"
+          },
+          {
+            "name": "oA_sourceReference_type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_sourceReference_type",
+            "description": "Type of the Document. Either DocumentCitation or LegislationCitation.",
+            "inspireSourcePath": "oreAmount.sourceReference.citationType"
+          },
+          {
+            "name": "oA_inclReserves",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_inclReserves",
+            "description": "A flag indicating whether the estimate of resources includes reserve values.",
+            "inspireSourcePath": "oreAmount.includesReserves"
+          },
+          {
+            "name": "oA_inclResources",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_inclResources",
+            "description": "A flag indicating if the estimate includes the resources value.",
+            "inspireSourcePath": "oreAmount.includesResources"
+          },
+          {
+            "name": "oA_category_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_category_href",
+            "description": "URI from the INSPIRE code list register - ResourceCategoryValue https://inspire.ec.europa.eu/codelist/ResourceCategoryValue",
+            "inspireSourcePath": "oreAmount.category.xlink_href"
+          },
+          {
+            "name": "oA_category",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_category",
+            "description": "If OreMeasureType = Resource: Indication of whether the resource is measured, indicated, or inferred. If OreMeasureType = Reserve: The level of confidence of the estimate (proved, probable).",
+            "inspireSourcePath": "oreAmount.category.xlink_title"
+          },
+          {
+            "name": "oA_OreMeasureType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "oA_OreMeasureType",
+            "description": "Either Reserve,Resource or Endownment",
+            "inspireSourcePath": "oreAmount.OreMeasureType"
+          },
+          {
+            "name": "type_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type_href",
+            "description": "URI from the INSPIRE code list register - MineralOccurrenceTypeValue https://inspire.ec.europa.eu/codelist/MineralOccurrenceTypeValue",
+            "inspireSourcePath": "type.xlink_href"
+          },
+          {
+            "name": "type",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "type",
+            "description": "The type of mineral occurrence.\n\nEXAMPLE: prospect, occurrence, mineral deposit, ore deposit.",
+            "inspireSourcePath": "type.xlink_title"
+          },
+          {
+            "name": "endusePotential1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential1_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential1",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          },
+          {
+            "name": "endusePotential2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential2_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential2",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          },
+          {
+            "name": "endusePotential3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential3_href",
+            "description": "URI from the INSPIRE code list register - EndusePotentialValue https://inspire.ec.europa.eu/codelist/EndusePotentialValue",
+            "inspireSourcePath": "endusePotential{}.xlink_href"
+          },
+          {
+            "name": "endusePotential3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endusePotential3",
+            "description": "The end-use potential of the mineral.\n\nEXAMPLE: for energy, fertilizer, building raw material.",
+            "inspireSourcePath": "endusePotential{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{DC4EB4A9-FE2C-461D-A287-5903AD39084E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\MineralOccurrence_commodity",
+      "name": "MineralOccurrence_commodity",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 7,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "commodityDescription"
+          },
+          {
+            "name": "commodityDescription",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodityDescription",
+            "description": "featureId of commodity",
+            "inspireSourcePath": "commodityDescription{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_MineralOccurrence_commodity_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{3E0CAAF3-B1C2-44EE-B4F3-E0BF2227FE37}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Commodity",
+      "name": "Commodity",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 8,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "source",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "source",
+            "description": "The deposit/resource from which the commodity comes.",
+            "inspireSourcePath": "source.xlink_href"
+          },
+          {
+            "name": "commodity_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodity_href",
+            "description": "URI from the INSPIRE code list register - CommodityCodeValue https://inspire.ec.europa.eu/codelist/CommodityCodeValue",
+            "inspireSourcePath": "commodity.xlink_href"
+          },
+          {
+            "name": "commodity",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodity",
+            "description": "The earth resource commodity.\n\nEXAMPLE: Cu, Au, Dimension Stone etc.",
+            "inspireSourcePath": "commodity.xlink_title"
+          },
+          {
+            "name": "commodityImportance_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodityImportance_href",
+            "description": "URI from the INSPIRE code list register - ImportanceValue https://inspire.ec.europa.eu/codelist/ImportanceValue",
+            "inspireSourcePath": "commodityImportance.xlink_href"
+          },
+          {
+            "name": "commodityImportance",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodityImportance",
+            "description": "The importance of the deposit for the commodity.\n\nSeveral commodities may be of interest inside a deposit. A deposit may be a very large deposit for one commodity (this commodity is the main one) and only a medium-sized deposit for some other commodities. Such a ranking is based on a statistical study of a large set of deposits throughout the world to ensure that it is valid. It is made using histograms allowing for each commodity to define class boundaries and what is a super large, a large, a medium-sized etc deposit for this commodity. This classification is based on the potential or endowment: reserves + resources.",
+            "inspireSourcePath": "commodityImportance.xlink_title"
+          },
+          {
+            "name": "commodityRank",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "commodityRank",
+            "description": "The rank of the commodity.\n\nCommodity rank is based on endowment, i.e. (cumulated) past production + reserves (not including past production) + resources, or if the deposit has never been exploited, reserves + resources. A statistical comparison with a large set of deposits throughout the world enables the determination of the deposit as class A (very large), B (large), or C (medium-sized) for a particular commodity, and also which commodity is the main one, the 2nd one, etc. The rank of a commodity is thus not based on political or economic considerations.",
+            "inspireSourcePath": "commodityRank"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{B3E85CBD-3AEE-461B-9181-75C0146A48F2}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\Rel_MineralOccurrence_commodity",
+      "name": "Rel_MineralOccurrence_commodity",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 9,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{596B5F0D-0007-4119-B282-394CFD4A3518}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "MineralOccurrenceP"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "MineralOccurrence_commodity"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "MineralOccurrence_commodity",
+      "backwardPathLabel": "MineralOccurrenceP",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

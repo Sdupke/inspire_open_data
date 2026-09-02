@@ -1,0 +1,1926 @@
+{
+  "dateExported": "2026-09-02T14:39:36",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\Buildings2D.gdb",
+  "name": "Buildings2D.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\Building",
+      "name": "Building",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "conditionOfConstruction_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "conditionOfConstruction_href",
+            "description": "URI from the INSPIRE code list register - ConditionOfConstructionValue https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue",
+            "inspireSourcePath": "conditionOfConstruction.xlink_href"
+          },
+          {
+            "name": "conditionOfConstruction",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "conditionOfConstruction",
+            "description": "Condition of construction.",
+            "inspireSourcePath": "conditionOfConstruction.xlink_title"
+          },
+          {
+            "name": "dateOfConstruction_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfConstruction_beginning",
+            "description": "Date of construction. Beginning.",
+            "inspireSourcePath": "dateOfConstruction.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfConstruction_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfConstruction_end",
+            "description": "Date of construction. End.",
+            "inspireSourcePath": "dateOfConstruction.DateOfEvent.end"
+          },
+          {
+            "name": "dateOfDemolition_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDemolition_beginning",
+            "description": "Date of demolition. Beginning.",
+            "inspireSourcePath": "dateOfDemolition.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfDemolition_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDemolition_end",
+            "description": "Date of demolition. End.",
+            "inspireSourcePath": "dateOfDemolition.DateOfEvent.end"
+          },
+          {
+            "name": "dateOfRenovation_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfRenovation_beginning",
+            "description": "Date of last major renovation. Beginning.",
+            "inspireSourcePath": "dateOfRenovation.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfRenovation_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfRenovation_end",
+            "description": "Date of last major renovation. End.",
+            "inspireSourcePath": "dateOfRenovation.DateOfEvent.end"
+          },
+          {
+            "name": "elevationReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "elevation{}.Elevation.elevationReference.xlink_href"
+          },
+          {
+            "name": "elevationReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationReference",
+            "description": "Element where the elevation was measured.",
+            "inspireSourcePath": "elevation{}.Elevation.elevationReference.xlink_title"
+          },
+          {
+            "name": "elevationValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationValue",
+            "description": "Value of the elevation in meter",
+            "inspireSourcePath": "elevation{}.Elevation.elevationValue"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "extRef_informationSystem",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_informationSystem",
+            "description": "Uniform Resource Identifier of the external information system.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.informationSystem"
+          },
+          {
+            "name": "extRef_informationSystemName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_informationSystemName",
+            "description": "The name of the external information system.\n\nEXAMPLES: Danish Register of Dwellings, Spanish Cadastre.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.informationSystemName"
+          },
+          {
+            "name": "extRef_reference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_reference",
+            "description": "Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.reference"
+          },
+          {
+            "name": "heightReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "heightReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.heightReference.xlink_href"
+          },
+          {
+            "name": "heightReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "heightReference",
+            "description": "Element used as the high reference.\n\nEXAMPLE: The height of the building has been captured up to the top of building.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.heightReference.xlink_title"
+          },
+          {
+            "name": "lowReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lowReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.lowReference.xlink_href"
+          },
+          {
+            "name": "lowReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lowReference",
+            "description": "Element used as the low reference.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.lowReference.xlink_title"
+          },
+          {
+            "name": "status_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_href",
+            "description": "URI from the INSPIRE code list register - HeightStatusValue https://inspire.ec.europa.eu/codelist/HeightStatusValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.status.xlink_href"
+          },
+          {
+            "name": "status",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status",
+            "description": "The way the height has been captured.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.status.xlink_title"
+          },
+          {
+            "name": "value",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "value",
+            "description": "Value of the height above ground in meters.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.value"
+          },
+          {
+            "name": "value_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "value_uom",
+            "description": "Value of the height above ground. — Unit of measure of the value.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.value.uom"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_1_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "name_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_2_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "name_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_3_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "buildingNature_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_1_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_1",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "buildingNature_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_2_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_2",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "buildingNature_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_3_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_3",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "currentUse_1_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_1_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_1_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "currentUse_2_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_2_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_2_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "currentUse_3_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_3_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_3_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "numberOfDwellings",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfDwellings",
+            "description": "Number of dwellings.\n\nA dwelling is a residential unit which may consist of one or several rooms designed for the occupation of households. NOTE: In the data sets including building units, a dwelling is a residential building unit or, only when that building has no building units, a residential building . EXAMPLES: a single building dwelling could be a detached or semi-detached house. A block of flats will contain multiple dwellings determined by the number of individual flats.",
+            "inspireSourcePath": "numberOfDwellings"
+          },
+          {
+            "name": "numberOfBuildingUnits",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfBuildingUnits",
+            "description": "Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.\n\nBuilding units are spatial objects aimed at subdividing buildings and/or building parts into smaller parts that are treated as seperate entities in daily life. A building unit is homogeneous, regarding management aspects. EXAMPLES: It may be e.g. an apartment in a condominium, a terraced house, or a shop inside a shopping arcade. NOTE 1: According to national regulations, a building unit may be a flat, a cellar, a garage or set of a flat, a cellar and a garage. NOTE 2: According to national regulation, a building that is one entity for daily life (typically, a single family house) may be considered as a Building composed of one BuildingUnit or as a Building composed of zero BuildingUnit.",
+            "inspireSourcePath": "numberOfBuildingUnits"
+          },
+          {
+            "name": "numberOfFloorsAboveGround",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfFloorsAboveGround",
+            "description": "Number of floors above ground.",
+            "inspireSourcePath": "numberOfFloorsAboveGround"
+          },
+          {
+            "name": "referenceGeometry",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referenceGeometry",
+            "description": "1 if the geometry is the reference geometry. 0 if it is not the reference geometry.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.referenceGeometry"
+          },
+          {
+            "name": "horizontalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalReference_href",
+            "description": "URI from the INSPIRE code list register - HorizontalGeometryReferenceValue https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_href"
+          },
+          {
+            "name": "horizontalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalReference",
+            "description": "Horizontal geometry reference.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_title"
+          },
+          {
+            "name": "verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_href"
+          },
+          {
+            "name": "verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalReference",
+            "description": "Element of the building that was captured by vertical coordinates.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_title"
+          },
+          {
+            "name": "horizontalEstimatedAccuracy",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalEstimatedAccuracy",
+            "description": "Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy"
+          },
+          {
+            "name": "horizontalEstimatedAccuracy_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalEstimatedAccuracy_uom",
+            "description": "The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.\n\nNOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy.uom"
+          },
+          {
+            "name": "verticalEstimatedAccuracy",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalEstimatedAccuracy",
+            "description": "Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy"
+          },
+          {
+            "name": "verticalEstimatedAccuracy_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalEstimatedAccuracy_uom",
+            "description": "The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.\n\nNOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy.uom"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_Building_fid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "featureId",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "featureId"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{B7CD3143-9B9A-4E40-89E8-853012178B8A}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\Building_part",
+      "name": "Building_part",
+      "childrenExpanded": false,
+      "datasetType": "esriDTTable",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "RID",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "RID",
+            "description": "Relationship key: the featureId of the parent feature this row belongs to.",
+            "inspireSourcePath": "parts"
+          },
+          {
+            "name": "part",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "part",
+            "description": "featureId of The building parts composing the Building. A building may be a simple building (with no BuildingPart) or a composed building (with several BuildingParts).",
+            "inspireSourcePath": "parts{}.xlink_href"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "idx_Building_part_rid",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "RID",
+                  "type": "esriFieldTypeInteger",
+                  "isNullable": true,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "aliasName": "RID"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{7A566981-C114-11D2-8A28-006097AFF44E}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{A11C3DD0-54EB-4999-90BF-DAD48FAC04E9}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": []
+    },
+    {
+      "catalogPath": "\\BuildingPart",
+      "name": "BuildingPart",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "beginLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "beginLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+            "inspireSourcePath": "beginLifespanVersion"
+          },
+          {
+            "name": "conditionOfConstruction_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "conditionOfConstruction_href",
+            "description": "URI from the INSPIRE code list register - ConditionOfConstructionValue https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue",
+            "inspireSourcePath": "conditionOfConstruction.xlink_href"
+          },
+          {
+            "name": "conditionOfConstruction",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "conditionOfConstruction",
+            "description": "Condition of construction.",
+            "inspireSourcePath": "conditionOfConstruction.xlink_title"
+          },
+          {
+            "name": "dateOfConstruction_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfConstruction_beginning",
+            "description": "Date of construction. Beginning.",
+            "inspireSourcePath": "dateOfConstruction.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfConstruction_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfConstruction_end",
+            "description": "Date of construction. End.",
+            "inspireSourcePath": "dateOfConstruction.DateOfEvent.end"
+          },
+          {
+            "name": "dateOfDemolition_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDemolition_beginning",
+            "description": "Date of demolition. Beginning.",
+            "inspireSourcePath": "dateOfDemolition.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfDemolition_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfDemolition_end",
+            "description": "Date of demolition. End.",
+            "inspireSourcePath": "dateOfDemolition.DateOfEvent.end"
+          },
+          {
+            "name": "dateOfRenovation_beginning",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfRenovation_beginning",
+            "description": "Date of last major renovation. Beginning.",
+            "inspireSourcePath": "dateOfRenovation.DateOfEvent.beginning"
+          },
+          {
+            "name": "dateOfRenovation_end",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "dateOfRenovation_end",
+            "description": "Date of last major renovation. End.",
+            "inspireSourcePath": "dateOfRenovation.DateOfEvent.end"
+          },
+          {
+            "name": "elevationReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "elevation{}.Elevation.elevationReference.xlink_href"
+          },
+          {
+            "name": "elevationReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationReference",
+            "description": "Element where the elevation was measured.",
+            "inspireSourcePath": "elevation{}.Elevation.elevationReference.xlink_title"
+          },
+          {
+            "name": "elevationValue",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "elevationValue",
+            "description": "Value of the elevation in meters.",
+            "inspireSourcePath": "elevation{}.Elevation.elevationValue"
+          },
+          {
+            "name": "endLifespanVersion",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "endLifespanVersion",
+            "description": "Date and time at which this version of the spatial object was superseded or retired in the spatial data set.",
+            "inspireSourcePath": "endLifespanVersion"
+          },
+          {
+            "name": "extRef_informationSystem",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_informationSystem",
+            "description": "Uniform Resource Identifier of the external information system.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.informationSystem"
+          },
+          {
+            "name": "extRef_informationSystemName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_informationSystemName",
+            "description": "The name of the external information system.\n\nEXAMPLES: Danish Register of Dwellings, Spanish Cadastre.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.informationSystemName"
+          },
+          {
+            "name": "extRef_reference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "extRef_reference",
+            "description": "Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.",
+            "inspireSourcePath": "externalReference{}.ExternalReference.reference"
+          },
+          {
+            "name": "heightReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "heightReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.heightReference.xlink_href"
+          },
+          {
+            "name": "heightReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "heightReference",
+            "description": "Element used as the high reference.\n\nEXAMPLE: The height of the building has been captured up to the top of building.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.heightReference.xlink_title"
+          },
+          {
+            "name": "lowReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lowReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.lowReference.xlink_href"
+          },
+          {
+            "name": "lowReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "lowReference",
+            "description": "Element used as the low reference.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.lowReference.xlink_title"
+          },
+          {
+            "name": "status_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status_href",
+            "description": "URI from the INSPIRE code list register - HeightStatusValue https://inspire.ec.europa.eu/codelist/HeightStatusValue",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.status.xlink_href"
+          },
+          {
+            "name": "status",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "status",
+            "description": "The way the height has been captured.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.status.xlink_title"
+          },
+          {
+            "name": "value",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "value",
+            "description": "Value of the height above ground in meters.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.value"
+          },
+          {
+            "name": "value_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "value_uom",
+            "description": "Value of the height above ground. — Unit of measure of the value.",
+            "inspireSourcePath": "heightAboveGround{}.HeightAboveGround.value.uom"
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "name_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_1_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_1_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "name_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_2_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_2_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "name_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3",
+            "description": "Name of the construction.\n\nEXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia",
+            "inspireSourcePath": "name{}"
+          },
+          {
+            "name": "name_3_language",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "name_3_language",
+            "description": "Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.\n\nNOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code \"mul\" for \"multilingual\" should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, \"Vitoria-Gasteiz\" is such a multilingual official name in Spain. NOTE 3 Even if this attribute is \"voidable\" for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.",
+            "inspireSourcePath": "name{}.language"
+          },
+          {
+            "name": "buildingNature_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_1_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_1",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "buildingNature_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_2_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_2",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "buildingNature_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_3_href",
+            "description": "URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue",
+            "inspireSourcePath": "buildingNature{}.xlink_href"
+          },
+          {
+            "name": "buildingNature_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "buildingNature_3",
+            "description": "Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.\n\nThis attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.",
+            "inspireSourcePath": "buildingNature{}.xlink_title"
+          },
+          {
+            "name": "currentUse_1_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_1_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_1_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_1_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "currentUse_2_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_2_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_2_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_2_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "currentUse_3_currentUse_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_currentUse_href",
+            "description": "URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_href"
+          },
+          {
+            "name": "currentUse_3_currentUse",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_currentUse",
+            "description": "Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.",
+            "inspireSourcePath": "currentUse{}.CurrentUse.currentUse.xlink_title"
+          },
+          {
+            "name": "currentUse_3_percentage",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "currentUse_3_percentage",
+            "description": "The proportion of the real world object, given as a percentage, devoted to this current use.\n\nNOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).",
+            "inspireSourcePath": "currentUse{}.CurrentUse.percentage"
+          },
+          {
+            "name": "numberOfDwellings",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfDwellings",
+            "description": "Number of dwellings.\n\nA dwelling is a residential unit which may consist of one or several rooms designed for the occupation of households. NOTE: In the data sets including building units, a dwelling is a residential building unit or, only when that building has no building units, a residential building . EXAMPLES: a single building dwelling could be a detached or semi-detached house. A block of flats will contain multiple dwellings determined by the number of individual flats.",
+            "inspireSourcePath": "numberOfDwellings"
+          },
+          {
+            "name": "numberOfBuildingUnits",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfBuildingUnits",
+            "description": "Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.\n\nBuilding units are spatial objects aimed at subdividing buildings and/or building parts into smaller parts that are treated as seperate entities in daily life. A building unit is homogeneous, regarding management aspects. EXAMPLES: It may be e.g. an apartment in a condominium, a terraced house, or a shop inside a shopping arcade. NOTE 1: According to national regulations, a building unit may be a flat, a cellar, a garage or set of a flat, a cellar and a garage. NOTE 2: According to national regulation, a building that is one entity for daily life (typically, a single family house) may be considered as a Building composed of one BuildingUnit or as a Building composed of zero BuildingUnit.",
+            "inspireSourcePath": "numberOfBuildingUnits"
+          },
+          {
+            "name": "numberOfFloorsAboveGround",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "numberOfFloorsAboveGround",
+            "description": "Number of floors above ground.",
+            "inspireSourcePath": "numberOfFloorsAboveGround"
+          },
+          {
+            "name": "referenceGeometry",
+            "type": "esriFieldTypeSmallInteger",
+            "isNullable": true,
+            "length": 2,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "referenceGeometry",
+            "description": "1 if the geometry is the reference geometry. 0 if it is not the reference geometry.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.referenceGeometry"
+          },
+          {
+            "name": "horizontalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalReference_href",
+            "description": "URI from the INSPIRE code list register - HorizontalGeometryReferenceValue https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_href"
+          },
+          {
+            "name": "horizontalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalReference",
+            "description": "Horizontal geometry reference.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_title"
+          },
+          {
+            "name": "verticalReference_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalReference_href",
+            "description": "URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_href"
+          },
+          {
+            "name": "verticalReference",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalReference",
+            "description": "Element of the building that was captured by vertical coordinates.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_title"
+          },
+          {
+            "name": "horizontalEstimatedAccuracy",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalEstimatedAccuracy",
+            "description": "Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy"
+          },
+          {
+            "name": "horizontalEstimatedAccuracy_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "horizontalEstimatedAccuracy_uom",
+            "description": "The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.\n\nNOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy.uom"
+          },
+          {
+            "name": "verticalEstimatedAccuracy",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalEstimatedAccuracy",
+            "description": "Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy"
+          },
+          {
+            "name": "verticalEstimatedAccuracy_uom",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "verticalEstimatedAccuracy_uom",
+            "description": "The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.\n\nNOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.",
+            "inspireSourcePath": "geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy.uom"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{102ED541-F4C6-4B36-8D0D-A5C5CC280E97}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\Rel_Building_part",
+      "name": "Rel_Building_part",
+      "childrenExpanded": false,
+      "datasetType": "esriDTRelationshipClass",
+      "dsId": 6,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": false,
+      "hasOID64": false,
+      "oidFieldName": "",
+      "fields": {
+        "fieldArray": []
+      },
+      "indexes": {
+        "indexArray": []
+      },
+      "clsId": "",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{C20CF385-1760-4F48-B23F-98FFECC15E0B}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "cardinality": "esriRelCardinalityOneToMany",
+      "notification": "esriRelNotificationNone",
+      "isAttributed": false,
+      "isComposite": false,
+      "originClassNames": [
+        {
+          "name": "Building"
+        }
+      ],
+      "destinationClassNames": [
+        {
+          "name": "Building_part"
+        }
+      ],
+      "keyType": "esriRelKeyTypeSingle",
+      "classKey": "esriRelClassKeyUndefined",
+      "forwardPathLabel": "Building_part",
+      "backwardPathLabel": "Building",
+      "isReflexive": false,
+      "originClassKeys": [
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "featureId",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginPrimary"
+        },
+        {
+          "datasetType": "RelationshipClassKey",
+          "objectKeyName": "RID",
+          "classKeyName": "",
+          "keyRole": "esriRelKeyRoleOriginForeign"
+        }
+      ],
+      "relationshipRules": [],
+      "isAttachmentRelationship": false
+    }
+  ]
+}

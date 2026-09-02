@@ -1,2222 +1,3048 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20251117113420.4324403<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 4
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">0 Relationship
-			Classes</a><br/><a href="#Domains">8 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassFossilFuelResourceP">FossilFuelResourceP - FeatureClass</a><br/><a href="#FeatureClassFossilFuelResourceS">FossilFuelResourceS - FeatureClass</a><br/><a href="#FeatureClassRenewableAndWasteResourceP">RenewableAndWasteResourceP - FeatureClass</a><br/><a href="#FeatureClassRenewableAndWasteResourceS">RenewableAndWasteResourceS - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainClassificationAndQuantificationFrameworkValue">ClassificationAndQuantificationFrameworkValue</a><br/><a href="#DomainClassificationAndQuantificationFrameworkValue_value">ClassificationAndQuantificationFrameworkValue_value</a><br/><a href="#DomainFossilFuelClassValue">FossilFuelClassValue</a><br/><a href="#DomainFossilFuelClassValue_value">FossilFuelClassValue_value</a><br/><a href="#DomainRenewableAndWasteValue">RenewableAndWasteValue</a><br/><a href="#DomainRenewableAndWasteValue_value">RenewableAndWasteValue_value</a><br/><a href="#DomainVerticalReferenceValue">VerticalReferenceValue</a><br/><a href="#DomainVerticalReferenceValue_value">VerticalReferenceValue_value</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassFossilFuelResourceP"/>
-	<p><strong>FossilFuelResourceP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceP</td>
+				<td>Name</td>
+				<td id="Workspace_EnergyResources.gdb">EnergyResources.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceP</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:38</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceP</td>
+				<td><a href="#Table_FossilFuelResourceP">FossilFuelResourceP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_FossilFuelResourceS">FossilFuelResourceS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_RenewableAndWasteResourceP">RenewableAndWasteResourceP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_RenewableAndWasteResourceS">RenewableAndWasteResourceS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>6</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue_value">ClassificationAndQuantificationFrameworkValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ClassificationAndQuantificationFrameworkValue <a href="https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue">https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue">ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDiscovery</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDiscovery</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_calorificScalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_calorificScalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_calorificScalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_calorificScalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_lowerB</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_range_lowerB</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_lowerB_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_range_lowerB_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_upperB</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_range_upperB</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_upperB_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_range_upperB_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_amount</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_quantity_amount</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_amount_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_amount_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_dateOfDeterm</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">res_quantity_dateOfDeterm</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_resClass</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_resClass</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainFossilFuelClassValue_value">FossilFuelClassValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_resClass_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_resClass_href</td>
-	<td width="8%">URI from the INSPIRE code list register - FossilFuelClassValue <a href="https://inspire.ec.europa.eu/codelist/FossilFuelClassValue">https://inspire.ec.europa.eu/codelist/FossilFuelClassValue</a></td>
-	<td width="8%"><a href="#DomainFossilFuelClassValue">FossilFuelClassValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_typeOfResource</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_typeOfResource</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainFossilFuelResourceType_value">FossilFuelResourceType_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_typeOfResource_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_typeOfResource_href</td>
-	<td width="8%">URI from the INSPIRE code list register - FossilFuelResourceType <a href="https://inspire.ec.europa.eu/codelist/FossilFuelResourceType">https://inspire.ec.europa.eu/codelist/FossilFuelResourceType</a></td>
-	<td width="8%"><a href="#DomainFossilFuelResourceType">FossilFuelResourceType</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_language</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_name</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainVerticalReferenceValue_value">VerticalReferenceValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - VerticalReferenceValue <a href="https://inspire.ec.europa.eu/codelist/VerticalReferenceValue">https://inspire.ec.europa.eu/codelist/VerticalReferenceValue</a></td>
-	<td width="8%"><a href="#DomainVerticalReferenceValue">VerticalReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_FossilFuelResourceP">FossilFuelResourceP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_FossilFuelResourceP">FossilFuelResourceP</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_FossilFuelResourceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_FossilFuelResourceP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{E3AA8800-56C4-4E88-B40F-39FEE680D19E}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassFossilFuelResourceS"/>
-	<p><strong>FossilFuelResourceS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceS</td>
+				<td id="Table_FossilFuelResourceP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
+				<td id="Table_FossilFuelResourceP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_FossilFuelResourceP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceS</td>
+				<td id="Table_FossilFuelResourceP-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_FossilFuelResourceP-Field_ClassAndQuantFramework_href">ClassAndQuantFramework_href</td>
+				<td>ClassAndQuantFramework_href</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_FossilFuelResourceP-Field_ClassAndQuantFramework">ClassAndQuantFramework</td>
+				<td>ClassAndQuantFramework</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_FossilFuelResourceP-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_exploitationPeriod_beginTime">exploitationPeriod_beginTime</td>
+				<td>exploitationPeriod_beginTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation started.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.beginTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_exploitationPeriod_endTime">exploitationPeriod_endTime</td>
+				<td>exploitationPeriod_endTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation ended.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.endTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_reportingAuthority_orgName">reportingAuthority_orgName</td>
+				<td>reportingAuthority_orgName</td>
+				<td>String</td>
+				<td>Name of the related organisation.</td>
+				<td>reportingAuthority{}.organisationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_resourceName_name">resourceName_name</td>
+				<td>resourceName_name</td>
+				<td>String</td>
+				<td>The name of the energy resource<br/><br/>NOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.</td>
+				<td>resourceName{}.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_resourceName_language">resourceName_language</td>
+				<td>resourceName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>resourceName{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_range_lowerBound">vertExt_range_lowerBound</td>
+				<td>vertExt_range_lowerBound</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_range_lowerBound_uom">vertExt_range_lowerBound_uom</td>
+				<td>vertExt_range_lowerBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_range_upperBound">vertExt_range_upperBound</td>
+				<td>vertExt_range_upperBound</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_range_upperBound_uom">vertExt_range_upperBound_uom</td>
+				<td>vertExt_range_upperBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_scalar">vertExt_scalar</td>
+				<td>vertExt_scalar</td>
+				<td>Float</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_scalar_uom">vertExt_scalar_uom</td>
+				<td>vertExt_scalar_uom</td>
+				<td>String</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_verticalReference_href">vertExt_verticalReference_href</td>
+				<td>vertExt_verticalReference_href</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_vertExt_verticalReference">vertExt_verticalReference</td>
+				<td>vertExt_verticalReference</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_dateOfDiscovery">dateOfDiscovery</td>
+				<td>dateOfDiscovery</td>
+				<td>Date</td>
+				<td>The date the energy source was discovered.</td>
+				<td>dateOfDiscovery</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_range_lowerB">res_calVal_range_lowerB</td>
+				<td>res_calVal_range_lowerB</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_range_lowerB_uom">res_calVal_range_lowerB_uom</td>
+				<td>res_calVal_range_lowerB_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_range_upperB">res_calVal_range_upperB</td>
+				<td>res_calVal_range_upperB</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_range_upperB_uom">res_calVal_range_upperB_uom</td>
+				<td>res_calVal_range_upperB_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_calorificScalar">res_calVal_calorificScalar</td>
+				<td>res_calVal_calorificScalar</td>
+				<td>Float</td>
+				<td>Measure quantifying the calorific property of an Energy Resource.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_calVal_calorificScalar_uom">res_calVal_calorificScalar_uom</td>
+				<td>res_calVal_calorificScalar_uom</td>
+				<td>String</td>
+				<td>Measure quantifying the calorific property of an Energy Resource.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_quantity_amount">res_quantity_amount</td>
+				<td>res_quantity_amount</td>
+				<td>Float</td>
+				<td>Amount of resource present in the spatial object.<br/><br/>NOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_quantity_amount_uom">res_quantity_amount_uom</td>
+				<td>res_quantity_amount_uom</td>
+				<td>String</td>
+				<td>Amount of resource present in the spatial object.<br/><br/>NOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_quantity_dateOfDeterm">res_quantity_dateOfDeterm</td>
+				<td>res_quantity_dateOfDeterm</td>
+				<td>Date</td>
+				<td>Date on which the resource was quantified.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.dateOfDetermination</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_quantity_resClass_href">res_quantity_resClass_href</td>
+				<td>res_quantity_resClass_href</td>
+				<td>String</td>
+				<td>Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.<br/><br/>A particular class within the classification framework. — Code-list reference (URI) for the value.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_quantity_resClass">res_quantity_resClass</td>
+				<td>res_quantity_resClass</td>
+				<td>String</td>
+				<td>Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.<br/><br/>A particular class within the classification framework.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_typeOfResource_href">res_typeOfResource_href</td>
+				<td>res_typeOfResource_href</td>
+				<td>String</td>
+				<td>Type of fossil fuel. — Code-list reference (URI) for the value.</td>
+				<td>resource{}.FossilFuelResourceType.typeOfResource.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Field_res_typeOfResource">res_typeOfResource</td>
+				<td>res_typeOfResource</td>
+				<td>String</td>
+				<td>Type of fossil fuel.</td>
+				<td>resource{}.FossilFuelResourceType.typeOfResource.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">FossilFuelResourceS</td>
+				<td id="Table_FossilFuelResourceP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_FossilFuelResourceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_FossilFuelResourceP-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_FossilFuelResourceS">FossilFuelResourceS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_FossilFuelResourceS">FossilFuelResourceS</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue_value">ClassificationAndQuantificationFrameworkValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ClassificationAndQuantificationFrameworkValue <a href="https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue">https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue">ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDiscovery</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDiscovery</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_calorificScalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_calorificScalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_calorificScalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_calorificScalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_lowerB</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_range_lowerB</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_lowerB_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_range_lowerB_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_upperB</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_calVal_range_upperB</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_calVal_range_upperB_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_calVal_range_upperB_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_amount</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">res_quantity_amount</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_amount_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_amount_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_dateOfDeterm</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">res_quantity_dateOfDeterm</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_resClass</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_resClass</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainFossilFuelClassValue_value">FossilFuelClassValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_quantity_resClass_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_quantity_resClass_href</td>
-	<td width="8%">URI from the INSPIRE code list register - FossilFuelClassValue <a href="https://inspire.ec.europa.eu/codelist/FossilFuelClassValue">https://inspire.ec.europa.eu/codelist/FossilFuelClassValue</a></td>
-	<td width="8%"><a href="#DomainFossilFuelClassValue">FossilFuelClassValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_typeOfResource</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_typeOfResource</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainFossilFuelResourceType_value">FossilFuelResourceType_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">res_typeOfResource_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">res_typeOfResource_href</td>
-	<td width="8%">URI from the INSPIRE code list register - FossilFuelResourceType <a href="https://inspire.ec.europa.eu/codelist/FossilFuelResourceType">https://inspire.ec.europa.eu/codelist/FossilFuelResourceType</a></td>
-	<td width="8%"><a href="#DomainFossilFuelResourceType">FossilFuelResourceType</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_language</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_name</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainVerticalReferenceValue_value">VerticalReferenceValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - VerticalReferenceValue <a href="https://inspire.ec.europa.eu/codelist/VerticalReferenceValue">https://inspire.ec.europa.eu/codelist/VerticalReferenceValue</a></td>
-	<td width="8%"><a href="#DomainVerticalReferenceValue">VerticalReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_FossilFuelResourceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_FossilFuelResourceS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{316169AA-04CC-4D0C-834C-A92F6E1815E7}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_ClassAndQuantFramework_href">ClassAndQuantFramework_href</td>
+				<td>ClassAndQuantFramework_href</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_ClassAndQuantFramework">ClassAndQuantFramework</td>
+				<td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_exploitationPeriod_beginTime">exploitationPeriod_beginTime</td>
+				<td>exploitationPeriod_beginTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation started.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.beginTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_exploitationPeriod_endTime">exploitationPeriod_endTime</td>
+				<td>exploitationPeriod_endTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation ended.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.endTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_reportingAuthority_orgName">reportingAuthority_orgName</td>
+				<td>reportingAuthority_orgName</td>
+				<td>String</td>
+				<td>Name of the related organisation.</td>
+				<td>reportingAuthority{}.organisationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_resourceName_name">resourceName_name</td>
+				<td>resourceName_name</td>
+				<td>String</td>
+				<td>The name of the energy resource<br/><br/>NOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.</td>
+				<td>resourceName{}.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_resourceName_language">resourceName_language</td>
+				<td>resourceName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>resourceName{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_range_lowerBound">vertExt_range_lowerBound</td>
+				<td>vertExt_range_lowerBound</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_range_lowerBound_uom">vertExt_range_lowerBound_uom</td>
+				<td>vertExt_range_lowerBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_range_upperBound">vertExt_range_upperBound</td>
+				<td>vertExt_range_upperBound</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_range_upperBound_uom">vertExt_range_upperBound_uom</td>
+				<td>vertExt_range_upperBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_scalar">vertExt_scalar</td>
+				<td>vertExt_scalar</td>
+				<td>Float</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_scalar_uom">vertExt_scalar_uom</td>
+				<td>vertExt_scalar_uom</td>
+				<td>String</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_verticalReference_href">vertExt_verticalReference_href</td>
+				<td>vertExt_verticalReference_href</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_vertExt_verticalReference">vertExt_verticalReference</td>
+				<td>vertExt_verticalReference</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_dateOfDiscovery">dateOfDiscovery</td>
+				<td>dateOfDiscovery</td>
+				<td>Date</td>
+				<td>The date the energy source was discovered.</td>
+				<td>dateOfDiscovery</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_range_lowerB">res_calVal_range_lowerB</td>
+				<td>res_calVal_range_lowerB</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_range_lowerB_uom">res_calVal_range_lowerB_uom</td>
+				<td>res_calVal_range_lowerB_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_range_upperB">res_calVal_range_upperB</td>
+				<td>res_calVal_range_upperB</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_range_upperB_uom">res_calVal_range_upperB_uom</td>
+				<td>res_calVal_range_upperB_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the calorific range.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificRange.CalorificRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_calorificScalar">res_calVal_calorificScalar</td>
+				<td>res_calVal_calorificScalar</td>
+				<td>Float</td>
+				<td>Measure quantifying the calorific property of an Energy Resource.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_calVal_calorificScalar_uom">res_calVal_calorificScalar_uom</td>
+				<td>res_calVal_calorificScalar_uom</td>
+				<td>String</td>
+				<td>Measure quantifying the calorific property of an Energy Resource.<br/><br/>NOTE the unit of measure to be used is the SI unit kJ/kg. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.calorificValue.CalorificValueType.calorificScalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_quantity_amount">res_quantity_amount</td>
+				<td>res_quantity_amount</td>
+				<td>Float</td>
+				<td>Amount of resource present in the spatial object.<br/><br/>NOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_quantity_amount_uom">res_quantity_amount_uom</td>
+				<td>res_quantity_amount_uom</td>
+				<td>String</td>
+				<td>Amount of resource present in the spatial object.<br/><br/>NOTE the unit of measure to be used is standard m³ for natural gas assuming reference gas conditions (15° C; 101,325 kPa) and 10³ tonnes for solid fossil fuels and oil. — Unit of measure of the value.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.amount.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_quantity_dateOfDeterm">res_quantity_dateOfDeterm</td>
+				<td>res_quantity_dateOfDeterm</td>
+				<td>Date</td>
+				<td>Date on which the resource was quantified.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.dateOfDetermination</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_quantity_resClass_href">res_quantity_resClass_href</td>
+				<td>res_quantity_resClass_href</td>
+				<td>String</td>
+				<td>Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.<br/><br/>A particular class within the classification framework. — Code-list reference (URI) for the value.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_quantity_resClass">res_quantity_resClass</td>
+				<td>res_quantity_resClass</td>
+				<td>String</td>
+				<td>Category indicating the different confidence levels of fossil fuel resources for distinguishing real from potential or expected amount of fossil fuels.<br/><br/>A particular class within the classification framework.</td>
+				<td>resource{}.FossilFuelResourceType.quantity{}.FossilFuelMeasure.resourceClass.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_typeOfResource_href">res_typeOfResource_href</td>
+				<td>res_typeOfResource_href</td>
+				<td>String</td>
+				<td>Type of fossil fuel. — Code-list reference (URI) for the value.</td>
+				<td>resource{}.FossilFuelResourceType.typeOfResource.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Field_res_typeOfResource">res_typeOfResource</td>
+				<td>res_typeOfResource</td>
+				<td>String</td>
+				<td>Type of fossil fuel.</td>
+				<td>resource{}.FossilFuelResourceType.typeOfResource.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_FossilFuelResourceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_FossilFuelResourceS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_FossilFuelResourceS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_RenewableAndWasteResourceP">RenewableAndWasteResourceP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_RenewableAndWasteResourceP">RenewableAndWasteResourceP</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_RenewableAndWasteResourceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_RenewableAndWasteResourceP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{535700C7-EA95-4B78-93FC-4F71EFCE1524}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_ClassAndQuantFramework_href">ClassAndQuantFramework_href</td>
+				<td>ClassAndQuantFramework_href</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_ClassAndQuantFramework">ClassAndQuantFramework</td>
+				<td>ClassAndQuantFramework</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_exploitationPeriod_beginTime">exploitationPeriod_beginTime</td>
+				<td>exploitationPeriod_beginTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation started.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.beginTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_exploitationPeriod_endTime">exploitationPeriod_endTime</td>
+				<td>exploitationPeriod_endTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation ended.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.endTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_reportingAuthority_orgName">reportingAuthority_orgName</td>
+				<td>reportingAuthority_orgName</td>
+				<td>String</td>
+				<td>Name of the related organisation.</td>
+				<td>reportingAuthority{}.organisationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_resourceName_name">resourceName_name</td>
+				<td>resourceName_name</td>
+				<td>String</td>
+				<td>The name of the energy resource<br/><br/>NOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.</td>
+				<td>resourceName{}.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_resourceName_language">resourceName_language</td>
+				<td>resourceName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>resourceName{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_range_lowerBound">vertExt_range_lowerBound</td>
+				<td>vertExt_range_lowerBound</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_range_lowerBound_uom">vertExt_range_lowerBound_uom</td>
+				<td>vertExt_range_lowerBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_range_upperBound">vertExt_range_upperBound</td>
+				<td>vertExt_range_upperBound</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_range_upperBound_uom">vertExt_range_upperBound_uom</td>
+				<td>vertExt_range_upperBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_scalar">vertExt_scalar</td>
+				<td>vertExt_scalar</td>
+				<td>Float</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_scalar_uom">vertExt_scalar_uom</td>
+				<td>vertExt_scalar_uom</td>
+				<td>String</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_verticalReference_href">vertExt_verticalReference_href</td>
+				<td>vertExt_verticalReference_href</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_vertExt_verticalReference">vertExt_verticalReference</td>
+				<td>vertExt_verticalReference</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_Capacity">Capacity</td>
+				<td>Capacity</td>
+				<td>Float</td>
+				<td>A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.<br/><br/>NOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”.</td>
+				<td>Capacity</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_Capacity_uom">Capacity_uom</td>
+				<td>Capacity_uom</td>
+				<td>String</td>
+				<td>A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.<br/><br/>NOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”. — Unit of measure of the value.</td>
+				<td>Capacity.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_dateOfDetermination">dateOfDetermination</td>
+				<td>dateOfDetermination</td>
+				<td>Date</td>
+				<td>Date on which the capacity of the resource has been determined.</td>
+				<td>dateOfDetermination</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_typeOfResource_href">typeOfResource_href</td>
+				<td>typeOfResource_href</td>
+				<td>String</td>
+				<td>The type of renewable energy or waste resource. — Code-list reference (URI) for the value.</td>
+				<td>typeOfResource.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Field_typeOfResource">typeOfResource</td>
+				<td>typeOfResource</td>
+				<td>String</td>
+				<td>The type of renewable energy or waste resource.</td>
+				<td>typeOfResource.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_RenewableAndWasteResourceP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_RenewableAndWasteResourceP-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_RenewableAndWasteResourceS">RenewableAndWasteResourceS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_RenewableAndWasteResourceS">RenewableAndWasteResourceS</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_RenewableAndWasteResourceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_RenewableAndWasteResourceS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{82FA1F8E-BC59-4619-81AB-662AC373B7FC}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_ClassAndQuantFramework_href">ClassAndQuantFramework_href</td>
+				<td>ClassAndQuantFramework_href</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels. — Code-list reference (URI) for the value.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_ClassAndQuantFramework">ClassAndQuantFramework</td>
+				<td>ClassAndQuantFramework</td>
+				<td>String</td>
+				<td>Values for the most widely used classification schemes to classify and quantify energy resources.<br/><br/>NOTE Most of the listed classification frameworks only focus on fossil fuels.</td>
+				<td>ClassificationAndQuantificationFramework.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_exploitationPeriod_beginTime">exploitationPeriod_beginTime</td>
+				<td>exploitationPeriod_beginTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation started.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation starts with certain mining activities. In the case of renewable energy resources, it starts with the extraction of energy using specific equipment.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.beginTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_exploitationPeriod_endTime">exploitationPeriod_endTime</td>
+				<td>exploitationPeriod_endTime</td>
+				<td>Date</td>
+				<td>The time when the exploitation ended.<br/><br/>This is both for renewable and non-renewable energy sources. For non-renewable energy resources exploitation ends with stopping the mining activities. In the case of renewable energy resources, it ends when specific equipment is no longer used for extraction of renewable and waste energy.</td>
+				<td>exploitationPeriod{}.ExploitationPeriodType.endTime</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_reportingAuthority_orgName">reportingAuthority_orgName</td>
+				<td>reportingAuthority_orgName</td>
+				<td>String</td>
+				<td>Name of the related organisation.</td>
+				<td>reportingAuthority{}.organisationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_resourceName_name">resourceName_name</td>
+				<td>resourceName_name</td>
+				<td>String</td>
+				<td>The name of the energy resource<br/><br/>NOTE For fossil fuels this name is the official name, as it’s registered in the national register governed by geological survey or other national authority in charge.</td>
+				<td>resourceName{}.name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_resourceName_language">resourceName_language</td>
+				<td>resourceName_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>resourceName{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_range_lowerBound">vertExt_range_lowerBound</td>
+				<td>vertExt_range_lowerBound</td>
+				<td>Float</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_range_lowerBound_uom">vertExt_range_lowerBound_uom</td>
+				<td>vertExt_range_lowerBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the lower bound of the height/depth range.<br/><br/>In the case of subsurface resources, true vertical depth below a chosen vertical reference level to the deepest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.lowerBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_range_upperBound">vertExt_range_upperBound</td>
+				<td>vertExt_range_upperBound</td>
+				<td>Float</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_range_upperBound_uom">vertExt_range_upperBound_uom</td>
+				<td>vertExt_range_upperBound_uom</td>
+				<td>String</td>
+				<td>Value indicating the upper bound of the height/depth range.<br/><br/>In the case of subsurface resources, depth is the true vertical depth below a chosen vertical reference level to the shallowest vertex of the deposit body. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.range.VerticalExtentRangeType.upperBound.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_scalar">vertExt_scalar</td>
+				<td>vertExt_scalar</td>
+				<td>Float</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_scalar_uom">vertExt_scalar_uom</td>
+				<td>vertExt_scalar_uom</td>
+				<td>String</td>
+				<td>Number representing the height or depth of an Energy Resource.<br/><br/>NOTE depth values are represented by negative numbers. — Unit of measure of the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalExtent.VerticalExtentValue.scalar.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_verticalReference_href">vertExt_verticalReference_href</td>
+				<td>vertExt_verticalReference_href</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth. — Code-list reference (URI) for the value.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_vertExt_verticalReference">vertExt_verticalReference</td>
+				<td>vertExt_verticalReference</td>
+				<td>String</td>
+				<td>Reference level that was chosen to determine the vertical height/depth.</td>
+				<td>verticalExtent.VerticalExtentType.verticalReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_Capacity">Capacity</td>
+				<td>Capacity</td>
+				<td>Float</td>
+				<td>A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.<br/><br/>NOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”.</td>
+				<td>Capacity</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_Capacity_uom">Capacity_uom</td>
+				<td>Capacity_uom</td>
+				<td>String</td>
+				<td>A quantification of an actual or potential ability to perform an activity, that typically does not change, does not change often, or does not change to a significant degree.<br/><br/>NOTE Capacity could refer depending of the thematic scope to different concepts included on the legislation as “emission limits”, “capacity incineration”, “livestock units”, “nominal capacity”, “objective estimation data”, “rate of desulphurization” or “recycling rate”. — Unit of measure of the value.</td>
+				<td>Capacity.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_dateOfDetermination">dateOfDetermination</td>
+				<td>dateOfDetermination</td>
+				<td>Date</td>
+				<td>Date on which the capacity of the resource has been determined.</td>
+				<td>dateOfDetermination</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_typeOfResource_href">typeOfResource_href</td>
+				<td>typeOfResource_href</td>
+				<td>String</td>
+				<td>The type of renewable energy or waste resource. — Code-list reference (URI) for the value.</td>
+				<td>typeOfResource.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Field_typeOfResource">typeOfResource</td>
+				<td>typeOfResource</td>
+				<td>String</td>
+				<td>The type of renewable energy or waste resource.</td>
+				<td>typeOfResource.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_RenewableAndWasteResourceS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_RenewableAndWasteResourceS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_RenewableAndWasteResourceS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassRenewableAndWasteResourceP"/>
-	<p><strong>RenewableAndWasteResourceP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceP</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Point</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceP</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceP</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">Capacity</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">Capacity</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">Capacity_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">Capacity_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue_value">ClassificationAndQuantificationFrameworkValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ClassificationAndQuantificationFrameworkValue <a href="https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue">https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue">ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDetermination</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDetermination</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_language</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_name</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">typeOfResource</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">typeOfResource</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainRenewableAndWasteValue_value">RenewableAndWasteValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">typeOfResource_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">typeOfResource_href</td>
-	<td width="8%">URI from the INSPIRE code list register - RenewableAndWasteValue <a href="https://inspire.ec.europa.eu/codelist/RenewableAndWasteValue">https://inspire.ec.europa.eu/codelist/RenewableAndWasteValue</a></td>
-	<td width="8%"><a href="#DomainRenewableAndWasteValue">RenewableAndWasteValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainVerticalReferenceValue_value">VerticalReferenceValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - VerticalReferenceValue <a href="https://inspire.ec.europa.eu/codelist/VerticalReferenceValue">https://inspire.ec.europa.eu/codelist/VerticalReferenceValue</a></td>
-	<td width="8%"><a href="#DomainVerticalReferenceValue">VerticalReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassRenewableAndWasteResourceS"/>
-	<p><strong>RenewableAndWasteResourceS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polygon</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteResourceS</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">Capacity</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">Capacity</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">Capacity_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">Capacity_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue_value">ClassificationAndQuantificationFrameworkValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">ClassAndQuantFramework_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ClassificationAndQuantificationFrameworkValue <a href="https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue">https://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"><a href="#DomainClassificationAndQuantificationFrameworkValue">ClassificationAndQuantificationFrameworkValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDetermination</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDetermination</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_beginTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">exploitationPeriod_endTime</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">reportingAuthority_orgName</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_language</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">resourceName_name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">resourceName_name</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">typeOfResource</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">typeOfResource</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainRenewableAndWasteValue_value">RenewableAndWasteValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">typeOfResource_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">typeOfResource_href</td>
-	<td width="8%">URI from the INSPIRE code list register - RenewableAndWasteValue <a href="https://inspire.ec.europa.eu/codelist/RenewableAndWasteValue">https://inspire.ec.europa.eu/codelist/RenewableAndWasteValue</a></td>
-	<td width="8%"><a href="#DomainRenewableAndWasteValue">RenewableAndWasteValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_lowerBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_lowerBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_range_upperBound</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_range_upperBound_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">vertExt_scalar</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_scalar_uom</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#DomainVerticalReferenceValue_value">VerticalReferenceValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">vertExt_verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - VerticalReferenceValue <a href="https://inspire.ec.europa.eu/codelist/VerticalReferenceValue">https://inspire.ec.europa.eu/codelist/VerticalReferenceValue</a></td>
-	<td width="8%"><a href="#DomainVerticalReferenceValue">VerticalReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    
-	
-    <p>
-    <hr/><a name="DomainClassificationAndQuantificationFrameworkValue"/>
-	<p><strong>ClassificationAndQuantificationFrameworkValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ClassificationAndQuantificationFrameworkValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/NPD</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/NPD</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/PERC</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/PERC</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/RF</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/RF</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/SPE-WPC-AAPG-PRMS</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/SPE-WPC-AAPG-PRMS</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC1997</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC1997</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC2004</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC2004</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC2009</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/UNFC2009</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/USGS</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ClassificationAndQuantificationFrameworkValue/USGS</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainClassificationAndQuantificationFrameworkValue_value"/>
-	<p><strong>ClassificationAndQuantificationFrameworkValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ClassificationAndQuantificationFrameworkValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">NPD</td>
-				<td width="20%">NPD</td>
-			</tr><tr>
-				<td width="20%">PERC</td>
-				<td width="20%">PERC</td>
-			</tr><tr>
-				<td width="20%">RF</td>
-				<td width="20%">RF</td>
-			</tr><tr>
-				<td width="20%">SPE-WPC-AAPG-PRMS</td>
-				<td width="20%">SPE-WPC-AAPG-PRMS</td>
-			</tr><tr>
-				<td width="20%">UNFC1997</td>
-				<td width="20%">UNFC1997</td>
-			</tr><tr>
-				<td width="20%">UNFC2004</td>
-				<td width="20%">UNFC2004</td>
-			</tr><tr>
-				<td width="20%">UNFC2009</td>
-				<td width="20%">UNFC2009</td>
-			</tr><tr>
-				<td width="20%">USGS</td>
-				<td width="20%">USGS</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainFossilFuelClassValue"/>
-	<p><strong>FossilFuelClassValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">FossilFuelClassValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/contingentResources</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/contingentResources</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/resourcesInitiallyInPlace</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/resourcesInitiallyInPlace</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/provenReserves</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/FossilFuelClassValue/provenReserves</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainFossilFuelClassValue_value"/>
-	<p><strong>FossilFuelClassValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">FossilFuelClassValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">contingentResources</td>
-				<td width="20%">contingentResources</td>
-			</tr><tr>
-				<td width="20%">resourcesInitiallyInPlace</td>
-				<td width="20%">resourcesInitiallyInPlace</td>
-			</tr><tr>
-				<td width="20%">provenReserves</td>
-				<td width="20%">provenReserves</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainRenewableAndWasteValue"/>
-	<p><strong>RenewableAndWasteValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/biogas</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/biogas</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/geothermal</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/geothermal</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/hydro</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/hydro</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/industrialWaste</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/industrialWaste</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/liquidBiofuels</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/liquidBiofuels</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/municipalSolidWaste</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/municipalSolidWaste</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solarPhotovoltaic</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solarPhotovoltaic</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solarThermal</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solarThermal</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solidBiomass</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/solidBiomass</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/tideWaveOcean</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/tideWaveOcean</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/wind</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RenewableAndWasteValue/wind</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainRenewableAndWasteValue_value"/>
-	<p><strong>RenewableAndWasteValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">RenewableAndWasteValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">biogas</td>
-				<td width="20%">biogas</td>
-			</tr><tr>
-				<td width="20%">geothermal</td>
-				<td width="20%">geothermal</td>
-			</tr><tr>
-				<td width="20%">hydro</td>
-				<td width="20%">hydro</td>
-			</tr><tr>
-				<td width="20%">industrialWaste</td>
-				<td width="20%">industrialWaste</td>
-			</tr><tr>
-				<td width="20%">liquidBiofuels</td>
-				<td width="20%">liquidBiofuels</td>
-			</tr><tr>
-				<td width="20%">municipalSolidWaste</td>
-				<td width="20%">municipalSolidWaste</td>
-			</tr><tr>
-				<td width="20%">solarPhotovoltaic</td>
-				<td width="20%">solarPhotovoltaic</td>
-			</tr><tr>
-				<td width="20%">solarThermal</td>
-				<td width="20%">solarThermal</td>
-			</tr><tr>
-				<td width="20%">solidBiomass</td>
-				<td width="20%">solidBiomass</td>
-			</tr><tr>
-				<td width="20%">tideWaveOcean</td>
-				<td width="20%">tideWaveOcean</td>
-			</tr><tr>
-				<td width="20%">wind</td>
-				<td width="20%">wind</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainVerticalReferenceValue"/>
-	<p><strong>VerticalReferenceValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">VerticalReferenceValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/groundLevel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/groundLevel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/lowestAstronomicalTide</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/lowestAstronomicalTide</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/meanSeaLevel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/meanSeaLevel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/seafloor</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/VerticalReferenceValue/seafloor</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainVerticalReferenceValue_value"/>
-	<p><strong>VerticalReferenceValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">VerticalReferenceValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">groundLevel</td>
-				<td width="20%">groundLevel</td>
-			</tr><tr>
-				<td width="20%">lowestAstronomicalTide</td>
-				<td width="20%">lowestAstronomicalTide</td>
-			</tr><tr>
-				<td width="20%">meanSeaLevel</td>
-				<td width="20%">meanSeaLevel</td>
-			</tr><tr>
-				<td width="20%">seafloor</td>
-				<td width="20%">seafloor</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

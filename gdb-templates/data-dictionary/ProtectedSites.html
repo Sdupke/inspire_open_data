@@ -1,2183 +1,3147 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20250110115202.0912118<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 3
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">0 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">0 Relationship
-			Classes</a><br/><a href="#Domains">6 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassProtectedSiteL">ProtectedSiteL - FeatureClass</a><br/><a href="#FeatureClassProtectedSiteP">ProtectedSiteP - FeatureClass</a><br/><a href="#FeatureClassProtectedSiteS">ProtectedSiteS - FeatureClass</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a><br/><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a><br/><a href="#DomainDesignationValue">DesignationValue</a><br/><a href="#DomainDesignationValue_value">DesignationValue_value</a><br/><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a><br/><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassProtectedSiteL"/>
-	<p><strong>ProtectedSiteL - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteL</td>
+				<td>Name</td>
+				<td id="Workspace_ProtectedSites.gdb">ProtectedSites.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteL</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:40:02</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteL</td>
+				<td><a href="#Table_ProtectedSiteP">ProtectedSiteP</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ProtectedSiteL">ProtectedSiteL</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ProtectedSiteS">ProtectedSiteS</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date of the citation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">External object identifier of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">Identifier defining the scheme used to assign the identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_ProtectedSiteP">ProtectedSiteP</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ProtectedSiteP">ProtectedSiteP</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Point</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ProtectedSiteP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_ProtectedSiteP-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{211F26A5-94CE-43BC-A4DD-C52CEFB71EF3}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassProtectedSiteP"/>
-	<p><strong>ProtectedSiteP - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteP</td>
+				<td id="Table_ProtectedSiteP-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_ProtectedSiteP-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_ProtectedSiteP-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteP</td>
+				<td id="Table_ProtectedSiteP-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ProtectedSiteP-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ProtectedSiteP-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ProtectedSiteP-Field_thematicId_identifier">thematicId_identifier</td>
+				<td>thematicId_identifier</td>
+				<td>String</td>
+				<td>External object identifier of the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifier</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_thematicId_identifierScheme">thematicId_identifierScheme</td>
+				<td>thematicId_identifierScheme</td>
+				<td>String</td>
+				<td>Identifier defining the scheme used to assign the identifier.<br/><br/>NOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifierScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_designationScheme_href">d_1_designationScheme_href</td>
+				<td>d_1_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_designationScheme">d_1_designationScheme</td>
+				<td>d_1_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_designation_href">d_1_designation_href</td>
+				<td>d_1_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_designation">d_1_designation</td>
+				<td>d_1_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_percentageUnderDesignation">d_1_percentageUnderDesignation</td>
+				<td>d_1_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalFoundationDate">d_1_legalFoundationDate</td>
+				<td>d_1_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalDoc_citationDate">d_1_legalDoc_citationDate</td>
+				<td>d_1_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalDoc_citationLink">d_1_legalDoc_citationLink</td>
+				<td>d_1_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalDoc_citationName">d_1_legalDoc_citationName</td>
+				<td>d_1_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalDoc_citationLevel">d_1_legalDoc_citationLevel</td>
+				<td>d_1_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_1_legalDoc_citationType">d_1_legalDoc_citationType</td>
+				<td>d_1_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_designationScheme_href">d_2_designationScheme_href</td>
+				<td>d_2_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_designationScheme">d_2_designationScheme</td>
+				<td>d_2_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_designation_href">d_2_designation_href</td>
+				<td>d_2_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_designation">d_2_designation</td>
+				<td>d_2_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_percentageUnderDesignation">d_2_percentageUnderDesignation</td>
+				<td>d_2_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalFoundationDate">d_2_legalFoundationDate</td>
+				<td>d_2_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalDoc_citationDate">d_2_legalDoc_citationDate</td>
+				<td>d_2_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalDoc_citationLink">d_2_legalDoc_citationLink</td>
+				<td>d_2_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalDoc_citationName">d_2_legalDoc_citationName</td>
+				<td>d_2_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalDoc_citationLevel">d_2_legalDoc_citationLevel</td>
+				<td>d_2_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_2_legalDoc_citationType">d_2_legalDoc_citationType</td>
+				<td>d_2_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_designationScheme_href">d_3_designationScheme_href</td>
+				<td>d_3_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_designationScheme">d_3_designationScheme</td>
+				<td>d_3_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_designation_href">d_3_designation_href</td>
+				<td>d_3_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_designation">d_3_designation</td>
+				<td>d_3_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_percentageUnderDesignation">d_3_percentageUnderDesignation</td>
+				<td>d_3_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalFoundationDate">d_3_legalFoundationDate</td>
+				<td>d_3_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalDoc_citationDate">d_3_legalDoc_citationDate</td>
+				<td>d_3_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalDoc_citationLink">d_3_legalDoc_citationLink</td>
+				<td>d_3_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalDoc_citationName">d_3_legalDoc_citationName</td>
+				<td>d_3_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalDoc_citationLevel">d_3_legalDoc_citationLevel</td>
+				<td>d_3_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_d_3_legalDoc_citationType">d_3_legalDoc_citationType</td>
+				<td>d_3_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_siteName_1">siteName_1</td>
+				<td>siteName_1</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_siteName_2">siteName_2</td>
+				<td>siteName_2</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_siteName_3">siteName_3</td>
+				<td>siteName_3</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_1_href">protectionClass_1_href</td>
+				<td>protectionClass_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_1">protectionClass_1</td>
+				<td>protectionClass_1</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_2_href">protectionClass_2_href</td>
+				<td>protectionClass_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_2">protectionClass_2</td>
+				<td>protectionClass_2</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_3_href">protectionClass_3_href</td>
+				<td>protectionClass_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Field_protectionClass_3">protectionClass_3</td>
+				<td>protectionClass_3</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteP</td>
+				<td id="Table_ProtectedSiteP-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteP-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteP-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteP-Field_Shape">Shape</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_ProtectedSiteL">ProtectedSiteL</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ProtectedSiteL">ProtectedSiteL</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date of the citation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">External object identifier of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">Identifier defining the scheme used to assign the identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polyline</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ProtectedSiteL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_ProtectedSiteL-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{CADFB702-CD80-48C3-953B-94EF8F80C45E}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_thematicId_identifier">thematicId_identifier</td>
+				<td>thematicId_identifier</td>
+				<td>String</td>
+				<td>External object identifier of the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifier</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_thematicId_identifierScheme">thematicId_identifierScheme</td>
+				<td>thematicId_identifierScheme</td>
+				<td>String</td>
+				<td>Identifier defining the scheme used to assign the identifier.<br/><br/>NOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifierScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_designationScheme_href">d_1_designationScheme_href</td>
+				<td>d_1_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_designationScheme">d_1_designationScheme</td>
+				<td>d_1_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_designation_href">d_1_designation_href</td>
+				<td>d_1_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_designation">d_1_designation</td>
+				<td>d_1_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_percentageUnderDesignation">d_1_percentageUnderDesignation</td>
+				<td>d_1_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalFoundationDate">d_1_legalFoundationDate</td>
+				<td>d_1_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalDoc_citationDate">d_1_legalDoc_citationDate</td>
+				<td>d_1_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalDoc_citationLink">d_1_legalDoc_citationLink</td>
+				<td>d_1_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalDoc_citationName">d_1_legalDoc_citationName</td>
+				<td>d_1_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalDoc_citationLevel">d_1_legalDoc_citationLevel</td>
+				<td>d_1_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_1_legalDoc_citationType">d_1_legalDoc_citationType</td>
+				<td>d_1_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_designationScheme_href">d_2_designationScheme_href</td>
+				<td>d_2_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_designationScheme">d_2_designationScheme</td>
+				<td>d_2_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_designation_href">d_2_designation_href</td>
+				<td>d_2_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_designation">d_2_designation</td>
+				<td>d_2_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_percentageUnderDesignation">d_2_percentageUnderDesignation</td>
+				<td>d_2_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalFoundationDate">d_2_legalFoundationDate</td>
+				<td>d_2_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalDoc_citationDate">d_2_legalDoc_citationDate</td>
+				<td>d_2_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalDoc_citationLink">d_2_legalDoc_citationLink</td>
+				<td>d_2_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalDoc_citationName">d_2_legalDoc_citationName</td>
+				<td>d_2_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalDoc_citationLevel">d_2_legalDoc_citationLevel</td>
+				<td>d_2_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_2_legalDoc_citationType">d_2_legalDoc_citationType</td>
+				<td>d_2_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_designationScheme_href">d_3_designationScheme_href</td>
+				<td>d_3_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_designationScheme">d_3_designationScheme</td>
+				<td>d_3_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_designation_href">d_3_designation_href</td>
+				<td>d_3_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_designation">d_3_designation</td>
+				<td>d_3_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_percentageUnderDesignation">d_3_percentageUnderDesignation</td>
+				<td>d_3_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalFoundationDate">d_3_legalFoundationDate</td>
+				<td>d_3_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalDoc_citationDate">d_3_legalDoc_citationDate</td>
+				<td>d_3_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalDoc_citationLink">d_3_legalDoc_citationLink</td>
+				<td>d_3_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalDoc_citationName">d_3_legalDoc_citationName</td>
+				<td>d_3_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalDoc_citationLevel">d_3_legalDoc_citationLevel</td>
+				<td>d_3_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_d_3_legalDoc_citationType">d_3_legalDoc_citationType</td>
+				<td>d_3_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_siteName_1">siteName_1</td>
+				<td>siteName_1</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_siteName_2">siteName_2</td>
+				<td>siteName_2</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_siteName_3">siteName_3</td>
+				<td>siteName_3</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_1_href">protectionClass_1_href</td>
+				<td>protectionClass_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_1">protectionClass_1</td>
+				<td>protectionClass_1</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_2_href">protectionClass_2_href</td>
+				<td>protectionClass_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_2">protectionClass_2</td>
+				<td>protectionClass_2</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_3_href">protectionClass_3_href</td>
+				<td>protectionClass_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Field_protectionClass_3">protectionClass_3</td>
+				<td>protectionClass_3</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ProtectedSiteL-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteL-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteL-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteL-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ProtectedSiteS">ProtectedSiteS</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ProtectedSiteS">ProtectedSiteS</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ProtectedSiteS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_ProtectedSiteS-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{B8E3FFE8-9CF6-45BC-B57D-C7003D794C3C}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_thematicId_identifier">thematicId_identifier</td>
+				<td>thematicId_identifier</td>
+				<td>String</td>
+				<td>External object identifier of the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifier</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_thematicId_identifierScheme">thematicId_identifierScheme</td>
+				<td>thematicId_identifierScheme</td>
+				<td>String</td>
+				<td>Identifier defining the scheme used to assign the identifier.<br/><br/>NOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.</td>
+				<td>thematicId{}.ThematicIdentifier.identifierScheme</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_designationScheme_href">d_1_designationScheme_href</td>
+				<td>d_1_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_designationScheme">d_1_designationScheme</td>
+				<td>d_1_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_designation_href">d_1_designation_href</td>
+				<td>d_1_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_designation">d_1_designation</td>
+				<td>d_1_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_percentageUnderDesignation">d_1_percentageUnderDesignation</td>
+				<td>d_1_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalFoundationDate">d_1_legalFoundationDate</td>
+				<td>d_1_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalDoc_citationDate">d_1_legalDoc_citationDate</td>
+				<td>d_1_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalDoc_citationLink">d_1_legalDoc_citationLink</td>
+				<td>d_1_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalDoc_citationName">d_1_legalDoc_citationName</td>
+				<td>d_1_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalDoc_citationLevel">d_1_legalDoc_citationLevel</td>
+				<td>d_1_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_1_legalDoc_citationType">d_1_legalDoc_citationType</td>
+				<td>d_1_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_designationScheme_href">d_2_designationScheme_href</td>
+				<td>d_2_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_designationScheme">d_2_designationScheme</td>
+				<td>d_2_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_designation_href">d_2_designation_href</td>
+				<td>d_2_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_designation">d_2_designation</td>
+				<td>d_2_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_percentageUnderDesignation">d_2_percentageUnderDesignation</td>
+				<td>d_2_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalFoundationDate">d_2_legalFoundationDate</td>
+				<td>d_2_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalDoc_citationDate">d_2_legalDoc_citationDate</td>
+				<td>d_2_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalDoc_citationLink">d_2_legalDoc_citationLink</td>
+				<td>d_2_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalDoc_citationName">d_2_legalDoc_citationName</td>
+				<td>d_2_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalDoc_citationLevel">d_2_legalDoc_citationLevel</td>
+				<td>d_2_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_2_legalDoc_citationType">d_2_legalDoc_citationType</td>
+				<td>d_2_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_designationScheme_href">d_3_designationScheme_href</td>
+				<td>d_3_designationScheme_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_designationScheme">d_3_designationScheme</td>
+				<td>d_3_designationScheme</td>
+				<td>String</td>
+				<td>The scheme from which the designation code comes.</td>
+				<td>siteDesignation{}.DesignationType.designationScheme.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_designation_href">d_3_designation_href</td>
+				<td>d_3_designation_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_designation">d_3_designation</td>
+				<td>d_3_designation</td>
+				<td>String</td>
+				<td>The actual Site designation.</td>
+				<td>siteDesignation{}.DesignationType.designation.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_percentageUnderDesignation">d_3_percentageUnderDesignation</td>
+				<td>d_3_percentageUnderDesignation</td>
+				<td>Float</td>
+				<td>The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
+				<td>siteDesignation{}.DesignationType.percentageUnderDesignation</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalFoundationDate">d_3_legalFoundationDate</td>
+				<td>d_3_legalFoundationDate</td>
+				<td>Date</td>
+				<td>The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalDoc_citationDate">d_3_legalDoc_citationDate</td>
+				<td>d_3_legalDoc_citationDate</td>
+				<td>Date</td>
+				<td>Date of the citation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalDoc_citationLink">d_3_legalDoc_citationLink</td>
+				<td>d_3_legalDoc_citationLink</td>
+				<td>String</td>
+				<td>A URL or text citation referencing the legal act that created the Protected Site.</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLink</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalDoc_citationName">d_3_legalDoc_citationName</td>
+				<td>d_3_legalDoc_citationName</td>
+				<td>String</td>
+				<td>Name of the cited Legal Document</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalDoc_citationLevel">d_3_legalDoc_citationLevel</td>
+				<td>d_3_legalDoc_citationLevel</td>
+				<td>String</td>
+				<td>Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_d_3_legalDoc_citationType">d_3_legalDoc_citationType</td>
+				<td>d_3_legalDoc_citationType</td>
+				<td>String</td>
+				<td>Either DocumentCitation, CI_Citation, or LegislationCitation</td>
+				<td>siteDesignation{}.DesignationType.legalFoundationDocument.citationType</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_siteName_1">siteName_1</td>
+				<td>siteName_1</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_siteName_2">siteName_2</td>
+				<td>siteName_2</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_siteName_3">siteName_3</td>
+				<td>siteName_3</td>
+				<td>String</td>
+				<td>The name of the Protected Site.<br/><br/>NOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.</td>
+				<td>siteName{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_1_href">protectionClass_1_href</td>
+				<td>protectionClass_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_1">protectionClass_1</td>
+				<td>protectionClass_1</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_2_href">protectionClass_2_href</td>
+				<td>protectionClass_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_2">protectionClass_2</td>
+				<td>protectionClass_2</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_3_href">protectionClass_3_href</td>
+				<td>protectionClass_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</td>
+				<td>siteProtectionClassification{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Field_protectionClass_3">protectionClass_3</td>
+				<td>protectionClass_3</td>
+				<td>String</td>
+				<td>The classification of the protected site based on the purpose for protection.<br/><br/>The site may have more than one classification.</td>
+				<td>siteProtectionClassification{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ProtectedSiteS-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteS-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ProtectedSiteS-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ProtectedSiteS-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassProtectedSiteS"/>
-	<p><strong>ProtectedSiteS - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteS</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ProtectedSiteS</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalDoc_citationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_1_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_1_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation</td>
-	<td width="8%">The actual Site designation.</td>
-	<td width="8%"><a href="#DomainDesignationValue_value">DesignationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designation_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationValue <a href="https://inspire.ec.europa.eu/codelist/DesignationValue">https://inspire.ec.europa.eu/codelist/DesignationValue</a></td>
-	<td width="8%"><a href="#DomainDesignationValue">DesignationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme</td>
-	<td width="8%">The scheme from which the designation code comes.</td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue_value">DesignationSchemeValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_designationScheme_href</td>
-	<td width="8%">URI from the INSPIRE code list register - DesignationSchemeValue <a href="https://inspire.ec.europa.eu/codelist/DesignationSchemeValue">https://inspire.ec.europa.eu/codelist/DesignationSchemeValue</a></td>
-	<td width="8%"><a href="#DomainDesignationSchemeValue">DesignationSchemeValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalDoc_citationDate</td>
-	<td width="8%">Date of the citation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLevel</td>
-	<td width="8%">Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationLink</td>
-	<td width="8%">A URL or text citation referencing the legal act that created the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationName</td>
-	<td width="8%">Name of the cited Legal Document</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_legalDoc_citationType</td>
-	<td width="8%">Either DocumentCitation, CI_Citation, or LegislationCitation</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">d_2_legalFoundationDate</td>
-	<td width="8%">The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">d_2_percentageUnderDesignation</td>
-	<td width="8%">The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">25</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3</td>
-	<td width="8%">The classification of the protected site based on the purpose for protection.</td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue_value">ProtectionClassificationValue_value</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">protectionClass_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ProtectionClassificationValue <a href="https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue">https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue</a></td>
-	<td width="8%"><a href="#DomainProtectionClassificationValue">ProtectionClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_1_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_2_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3</td>
-	<td width="8%">The name of the Protected Site.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">siteName_name_3_lang</td>
-	<td width="8%">Language of the Name.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifier</td>
-	<td width="8%">External object identifier of the spatial object.	</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">thematicId_identifierScheme</td>
-	<td width="8%">Identifier defining the scheme used to assign the identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-
-
-		</tbody>
-	</table>
-	</p></p>
-	
-	
-
-    
-	
-    <p>
-    <hr/><a name="DomainDesignationSchemeValue"/>
-	<p><strong>DesignationSchemeValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">DesignationSchemeValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/emeraldNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/emeraldNetwork</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/IUCN</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/IUCN</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/nationalMonumentsRecord</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/nationalMonumentsRecord</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/natura2000</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/natura2000</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/ramsar</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/ramsar</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/UNESCOManAndBiosphereProgramme</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/UNESCOManAndBiosphereProgramme</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/UNESCOWorldHeritage</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/DesignationSchemeValue/UNESCOWorldHeritage</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainDesignationSchemeValue_value"/>
-	<p><strong>DesignationSchemeValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">DesignationSchemeValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">emeraldNetwork</td>
-				<td width="20%">emeraldNetwork</td>
-			</tr><tr>
-				<td width="20%">IUCN</td>
-				<td width="20%">IUCN</td>
-			</tr><tr>
-				<td width="20%">nationalMonumentsRecord</td>
-				<td width="20%">nationalMonumentsRecord</td>
-			</tr><tr>
-				<td width="20%">natura2000</td>
-				<td width="20%">natura2000</td>
-			</tr><tr>
-				<td width="20%">ramsar</td>
-				<td width="20%">ramsar</td>
-			</tr><tr>
-				<td width="20%">UNESCOManAndBiosphereProgramme</td>
-				<td width="20%">UNESCOManAndBiosphereProgramme</td>
-			</tr><tr>
-				<td width="20%">UNESCOWorldHeritage</td>
-				<td width="20%">UNESCOWorldHeritage</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainDesignationValue"/>
-	<p><strong>DesignationValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">DesignationValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/habitatSpeciesManagementArea</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/habitatSpeciesManagementArea</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/managedResourceProtectedArea</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/managedResourceProtectedArea</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/nationalPark</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/nationalPark</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/naturalMonument</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/naturalMonument</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/ProtectedLandscapeOrSeascape</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/ProtectedLandscapeOrSeascape</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/strictNatureReserve</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/strictNatureReserve</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/wildernessArea</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/wildernessArea</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/protectedLandscapeOrSeascape</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/IUCNDesignationValue/protectedLandscapeOrSeascape</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/agricultureAndSubsistence</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/agricultureAndSubsistence</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/civil</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/civil</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/commemorative</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/commemorative</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/commercial</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/commercial</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/communications</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/communications</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/defence</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/defence</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/domestic</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/domestic</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/education</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/education</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/gardensParksAndUrbanSpaces</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/gardensParksAndUrbanSpaces</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/healthAndWelfare</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/healthAndWelfare</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/industrial</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/industrial</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/maritime</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/maritime</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/monument</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/monument</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/recreational</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/recreational</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/religiousRitualAndFunerary</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/religiousRitualAndFunerary</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/settlement</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/settlement</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/transport</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/transport</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/waterSupplyAndDrainage</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/NationalMonumentsRecordDesignationValue/waterSupplyAndDrainage</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/proposedSiteOfCommunityImportance</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/proposedSiteOfCommunityImportance</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/proposedSpecialProtectionArea</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/proposedSpecialProtectionArea</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/siteOfCommunityImportance</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/siteOfCommunityImportance</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/specialAreaOfConservation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/specialAreaOfConservation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/specialProtectionArea</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/Natura2000DesignationValue/specialProtectionArea</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RamsarDesignationValue/ramsar</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/RamsarDesignationValue/ramsar</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOManAndBiosphereProgrammeDesignationValue/biosphereReserve</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOManAndBiosphereProgrammeDesignationValue/biosphereReserve</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/cultural</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/cultural</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/mixed</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/mixed</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/natural</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/UNESCOWorldHeritageDesignationValue/natural</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainDesignationValue_value"/>
-	<p><strong>DesignationValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">DesignationValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">habitatSpeciesManagementArea</td>
-				<td width="20%">habitatSpeciesManagementArea</td>
-			</tr><tr>
-				<td width="20%">managedResourceProtectedArea</td>
-				<td width="20%">managedResourceProtectedArea</td>
-			</tr><tr>
-				<td width="20%">nationalPark</td>
-				<td width="20%">nationalPark</td>
-			</tr><tr>
-				<td width="20%">naturalMonument</td>
-				<td width="20%">naturalMonument</td>
-			</tr><tr>
-				<td width="20%">ProtectedLandscapeOrSeascape</td>
-				<td width="20%">ProtectedLandscapeOrSeascape</td>
-			</tr><tr>
-				<td width="20%">strictNatureReserve</td>
-				<td width="20%">strictNatureReserve</td>
-			</tr><tr>
-				<td width="20%">wildernessArea</td>
-				<td width="20%">wildernessArea</td>
-			</tr><tr>
-				<td width="20%">protectedLandscapeOrSeascape</td>
-				<td width="20%">protectedLandscapeOrSeascape</td>
-			</tr><tr>
-				<td width="20%">agricultureAndSubsistence</td>
-				<td width="20%">agricultureAndSubsistence</td>
-			</tr><tr>
-				<td width="20%">civil</td>
-				<td width="20%">civil</td>
-			</tr><tr>
-				<td width="20%">commemorative</td>
-				<td width="20%">commemorative</td>
-			</tr><tr>
-				<td width="20%">commercial</td>
-				<td width="20%">commercial</td>
-			</tr><tr>
-				<td width="20%">communications</td>
-				<td width="20%">communications</td>
-			</tr><tr>
-				<td width="20%">defence</td>
-				<td width="20%">defence</td>
-			</tr><tr>
-				<td width="20%">domestic</td>
-				<td width="20%">domestic</td>
-			</tr><tr>
-				<td width="20%">education</td>
-				<td width="20%">education</td>
-			</tr><tr>
-				<td width="20%">gardensParksAndUrbanSpaces</td>
-				<td width="20%">gardensParksAndUrbanSpaces</td>
-			</tr><tr>
-				<td width="20%">healthAndWelfare</td>
-				<td width="20%">healthAndWelfare</td>
-			</tr><tr>
-				<td width="20%">industrial</td>
-				<td width="20%">industrial</td>
-			</tr><tr>
-				<td width="20%">maritime</td>
-				<td width="20%">maritime</td>
-			</tr><tr>
-				<td width="20%">monument</td>
-				<td width="20%">monument</td>
-			</tr><tr>
-				<td width="20%">recreational</td>
-				<td width="20%">recreational</td>
-			</tr><tr>
-				<td width="20%">religiousRitualAndFunerary</td>
-				<td width="20%">religiousRitualAndFunerary</td>
-			</tr><tr>
-				<td width="20%">settlement</td>
-				<td width="20%">settlement</td>
-			</tr><tr>
-				<td width="20%">transport</td>
-				<td width="20%">transport</td>
-			</tr><tr>
-				<td width="20%">waterSupplyAndDrainage</td>
-				<td width="20%">waterSupplyAndDrainage</td>
-			</tr><tr>
-				<td width="20%">proposedSiteOfCommunityImportance</td>
-				<td width="20%">proposedSiteOfCommunityImportance</td>
-			</tr><tr>
-				<td width="20%">proposedSpecialProtectionArea</td>
-				<td width="20%">proposedSpecialProtectionArea</td>
-			</tr><tr>
-				<td width="20%">siteOfCommunityImportance</td>
-				<td width="20%">siteOfCommunityImportance</td>
-			</tr><tr>
-				<td width="20%">specialAreaOfConservation</td>
-				<td width="20%">specialAreaOfConservation</td>
-			</tr><tr>
-				<td width="20%">specialProtectionArea</td>
-				<td width="20%">specialProtectionArea</td>
-			</tr><tr>
-				<td width="20%">ramsar</td>
-				<td width="20%">ramsar</td>
-			</tr><tr>
-				<td width="20%">biosphereReserve</td>
-				<td width="20%">biosphereReserve</td>
-			</tr><tr>
-				<td width="20%">cultural</td>
-				<td width="20%">cultural</td>
-			</tr><tr>
-				<td width="20%">mixed</td>
-				<td width="20%">mixed</td>
-			</tr><tr>
-				<td width="20%">natural</td>
-				<td width="20%">natural</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainProtectionClassificationValue"/>
-	<p><strong>ProtectionClassificationValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ProtectionClassificationValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/archaeological</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/archaeological</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/ecological</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/ecological</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/natureConservation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/natureConservation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/landscape</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/landscape</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/environment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/environment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/geological</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/geological</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/cultural</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ProtectionClassificationValue/cultural</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainProtectionClassificationValue_value"/>
-	<p><strong>ProtectionClassificationValue_value - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ProtectionClassificationValue_value</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">archaeological</td>
-				<td width="20%">archaeological</td>
-			</tr><tr>
-				<td width="20%">ecological</td>
-				<td width="20%">ecological</td>
-			</tr><tr>
-				<td width="20%">natureConservation</td>
-				<td width="20%">natureConservation</td>
-			</tr><tr>
-				<td width="20%">landscape</td>
-				<td width="20%">landscape</td>
-			</tr><tr>
-				<td width="20%">environment</td>
-				<td width="20%">environment</td>
-			</tr><tr>
-				<td width="20%">geological</td>
-				<td width="20%">geological</td>
-			</tr><tr>
-				<td width="20%">cultural</td>
-				<td width="20%">cultural</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

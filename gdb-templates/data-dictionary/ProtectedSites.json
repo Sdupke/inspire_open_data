@@ -1,0 +1,2091 @@
+{
+  "dateExported": "2026-09-02T14:40:02",
+  "datasetType": "DEWorkspace",
+  "catalogPath": "<workspace>\\ProtectedSites.gdb",
+  "name": "ProtectedSites.gdb",
+  "childrenExpanded": false,
+  "workspaceType": "esriLocalDatabaseWorkspace",
+  "workspaceFactoryProgID": "esriDataSourcesGDB.FileGDBWorkspaceFactory",
+  "connectionString": "",
+  "majorVersion": 3,
+  "minorVersion": 0,
+  "bugfixVersion": 0,
+  "realm": "",
+  "maxAttributeRuleID": 0,
+  "domains": [],
+  "datasets": [
+    {
+      "catalogPath": "\\ProtectedSiteP",
+      "name": "ProtectedSiteP",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 3,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPoint",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "External object identifier of the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "d_1_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_1_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_1_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_1_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_1_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_1_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_1_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_1_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_1_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_2_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_2_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_2_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_2_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_2_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_2_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_2_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_2_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_2_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_3_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_3_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_3_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_3_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_3_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_3_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_3_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_3_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_3_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "siteName_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_1",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_2",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_3",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "protectionClass_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPoint",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{211F26A5-94CE-43BC-A4DD-C52CEFB71EF3}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPoint",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ProtectedSiteL",
+      "name": "ProtectedSiteL",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 4,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolyline",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "External object identifier of the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "d_1_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_1_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_1_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_1_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_1_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_1_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_1_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_1_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_1_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_2_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_2_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_2_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_2_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_2_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_2_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_2_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_2_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_2_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_3_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_3_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_3_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_3_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_3_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_3_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_3_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_3_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_3_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "siteName_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_1",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_2",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_3",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "protectionClass_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolyline",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{CADFB702-CD80-48C3-953B-94EF8F80C45E}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolyline",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    },
+    {
+      "catalogPath": "\\ProtectedSiteS",
+      "name": "ProtectedSiteS",
+      "childrenExpanded": false,
+      "datasetType": "esriDTFeatureClass",
+      "dsId": 5,
+      "versioned": false,
+      "canVersion": false,
+      "configurationKeyword": "",
+      "requiredGeodatabaseClientVersion": "10.0",
+      "changeTracked": false,
+      "replicaTracked": false,
+      "hasOID": true,
+      "hasOID64": false,
+      "oidFieldName": "OBJECTID",
+      "fields": {
+        "fieldArray": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "isNullable": false,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model)."
+          },
+          {
+            "name": "Shape",
+            "type": "esriFieldTypeGeometry",
+            "isNullable": true,
+            "length": 0,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "geometryDef": {
+              "avgNumPoints": 0,
+              "geometryType": "esriGeometryPolygon",
+              "hasM": false,
+              "hasZ": false,
+              "spatialReference": {
+                "wkid": 25832,
+                "latestWkid": 25832
+              },
+              "gridSize0": 0
+            },
+            "description": "Geometry of the feature."
+          },
+          {
+            "name": "Shape_Length",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Length of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "Shape_Area",
+            "type": "esriFieldTypeDouble",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "required": true,
+            "editable": false,
+            "description": "Area of the geometry, maintained by the geodatabase."
+          },
+          {
+            "name": "featureId",
+            "type": "esriFieldTypeInteger",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "featureId",
+            "description": "Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key)."
+          },
+          {
+            "name": "inspireId_localId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_localId",
+            "description": "A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.\n\nNOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.",
+            "inspireSourcePath": "inspireId.Identifier.localId"
+          },
+          {
+            "name": "inspireId_namespace",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_namespace",
+            "description": "Namespace uniquely identifying the data source of the spatial object.\n\nNOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.",
+            "inspireSourcePath": "inspireId.Identifier.namespace"
+          },
+          {
+            "name": "inspireId_versionId",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "inspireId_versionId",
+            "description": "The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.\n\nNOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, \"2007-02-12T12:12:12+05:30\" as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.",
+            "inspireSourcePath": "inspireId.Identifier.versionId"
+          },
+          {
+            "name": "thematicId_identifier",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifier",
+            "description": "External object identifier of the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifier"
+          },
+          {
+            "name": "thematicId_identifierScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "thematicId_identifierScheme",
+            "description": "Identifier defining the scheme used to assign the identifier.\n\nNOTE 1: Reporting requirements for different environmental legislation mandate that each spatial object is assigned an identifier conforming to specific lexical rules. NOTE 2: These rules are often inconsistent so a spatial object may be assigned multiple identifiers which are used for object referencing to link information to the spatial object.",
+            "inspireSourcePath": "thematicId{}.ThematicIdentifier.identifierScheme"
+          },
+          {
+            "name": "d_1_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_1_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_1_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_1_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_1_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_1_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_1_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_1_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_1_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_1_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_1_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_2_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_2_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_2_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_2_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_2_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_2_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_2_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_2_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_2_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_2_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_2_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "d_3_designationScheme_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme_href",
+            "description": "URI from the INSPIRE code list register - DesignationSchemeValue https://inspire.ec.europa.eu/codelist/DesignationSchemeValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_href"
+          },
+          {
+            "name": "d_3_designationScheme",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designationScheme",
+            "description": "The scheme from which the designation code comes.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designationScheme.xlink_title"
+          },
+          {
+            "name": "d_3_designation_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation_href",
+            "description": "URI from the INSPIRE code list register - DesignationValue https://inspire.ec.europa.eu/codelist/DesignationValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_href"
+          },
+          {
+            "name": "d_3_designation",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_designation",
+            "description": "The actual Site designation.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.designation.xlink_title"
+          },
+          {
+            "name": "d_3_percentageUnderDesignation",
+            "type": "esriFieldTypeSingle",
+            "isNullable": true,
+            "length": 4,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_percentageUnderDesignation",
+            "description": "The percentage of the site that falls under the designation. This is used in particular for the IUCN categorisation. If a value is not provided for this attribute, it is assumed to be 100%",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.percentageUnderDesignation"
+          },
+          {
+            "name": "d_3_legalFoundationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalFoundationDate",
+            "description": "The date that the protected site was legally created. This is the date that the real world object was created, not the date that its representation in an information system was created.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationDate",
+            "type": "esriFieldTypeDate",
+            "isNullable": true,
+            "length": 8,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationDate",
+            "description": "Date of the citation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationDate"
+          },
+          {
+            "name": "d_3_legalDoc_citationLink",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLink",
+            "description": "A URL or text citation referencing the legal act that created the Protected Site.",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLink"
+          },
+          {
+            "name": "d_3_legalDoc_citationName",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationName",
+            "description": "Name of the cited Legal Document",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationName"
+          },
+          {
+            "name": "d_3_legalDoc_citationLevel",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationLevel",
+            "description": "Level of the the cited document. Can be a value from https://inspire.ec.europa.eu/codelist/LegislationLevelValue",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationLevel"
+          },
+          {
+            "name": "d_3_legalDoc_citationType",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "d_3_legalDoc_citationType",
+            "description": "Either DocumentCitation, CI_Citation, or LegislationCitation",
+            "inspireSourcePath": "siteDesignation{}.DesignationType.legalFoundationDocument.citationType"
+          },
+          {
+            "name": "siteName_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_1",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_2",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "siteName_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "siteName_3",
+            "description": "The name of the Protected Site.\n\nNOTE 1 Several names in different languages may be expressed. NOTE 2 It is recommended that the language of the name (part of the GeographicalName data type) be filled where ever possible. This is an important identifying attribute of a Protected Site.",
+            "inspireSourcePath": "siteName{}"
+          },
+          {
+            "name": "protectionClass_1_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_1",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_1",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_2_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_2",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_2",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          },
+          {
+            "name": "protectionClass_3_href",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3_href",
+            "description": "URI from the INSPIRE code list register - ProtectionClassificationValue https://inspire.ec.europa.eu/codelist/ProtectionClassificationValue",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_href"
+          },
+          {
+            "name": "protectionClass_3",
+            "type": "esriFieldTypeString",
+            "isNullable": true,
+            "length": 255,
+            "precision": 0,
+            "scale": 0,
+            "aliasName": "protectionClass_3",
+            "description": "The classification of the protected site based on the purpose for protection.\n\nThe site may have more than one classification.",
+            "inspireSourcePath": "siteProtectionClassification{}.xlink_title"
+          }
+        ]
+      },
+      "indexes": {
+        "indexArray": [
+          {
+            "name": "FDO_OBJECTID",
+            "isUnique": true,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "OBJECTID",
+                  "type": "esriFieldTypeOID",
+                  "isNullable": false,
+                  "length": 4,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "editable": false,
+                  "aliasName": "OBJECTID"
+                }
+              ]
+            }
+          },
+          {
+            "name": "FDO_Shape",
+            "isUnique": false,
+            "isAscending": true,
+            "fields": {
+              "fieldArray": [
+                {
+                  "name": "Shape",
+                  "type": "esriFieldTypeGeometry",
+                  "isNullable": true,
+                  "length": 0,
+                  "precision": 0,
+                  "scale": 0,
+                  "required": true,
+                  "geometryDef": {
+                    "avgNumPoints": 0,
+                    "geometryType": "esriGeometryPolygon",
+                    "hasM": false,
+                    "hasZ": false,
+                    "spatialReference": {
+                      "wkid": 25832,
+                      "latestWkid": 25832
+                    },
+                    "gridSize0": 0
+                  },
+                  "aliasName": "Shape"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "clsId": "{52353152-891A-11D0-BEC6-00805F7C4268}",
+      "extClsId": "",
+      "relationshipClassNames": {
+        "names": []
+      },
+      "aliasName": "",
+      "modelName": "",
+      "hasGlobalID": false,
+      "globalIdFieldName": "",
+      "rasterFieldName": "",
+      "extensionProperties": {
+        "type": "PropertySet",
+        "propertySetItems": []
+      },
+      "controllerMemberships": [],
+      "editorTrackingEnabled": false,
+      "creatorFieldName": "",
+      "createdAtFieldName": "",
+      "lastEditorFieldName": "",
+      "editedAtFieldName": "",
+      "isTimeInUTC": true,
+      "catalogID": "{B8E3FFE8-9CF6-45BC-B57D-C7003D794C3C}",
+      "fieldFilteringEnabled": false,
+      "attributeRules": [],
+      "featureType": "esriFTSimple",
+      "shapeType": "esriGeometryPolygon",
+      "shapeFieldName": "Shape",
+      "hasM": false,
+      "hasZ": false,
+      "hasSpatialIndex": true,
+      "areaFieldName": "Shape_Area",
+      "lengthFieldName": "Shape_Length",
+      "extent": {
+        "xmin": "NaN",
+        "ymin": "NaN",
+        "xmax": "NaN",
+        "ymax": "NaN",
+        "spatialReference": {
+          "wkid": 25832,
+          "latestWkid": 25832
+        }
+      },
+      "spatialReference": {
+        "wkid": 25832,
+        "latestWkid": 25832
+      },
+      "splitModel": "esriSMUpdateInsert"
+    }
+  ]
+}

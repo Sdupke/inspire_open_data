@@ -1,1643 +1,2818 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20210702115736.8743988<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 2
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">5 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">5 Relationship
-			Classes</a><br/><a href="#Domains">1 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassExistingLandUseDataSet">ExistingLandUseDataSet - FeatureClass</a><br/><a href="#TableExistingLandUseDataSet_member">ExistingLandUseDataSet_member - Table</a><br/><a href="#FeatureClassExistingLandUseObject">ExistingLandUseObject - FeatureClass</a><br/><a href="#TableExistingLandUseObject_hilucsLandUse">ExistingLandUseObject_hilucsLandUse - Table</a><br/><a href="#TableExistingLandUseObject_hilucsPresence">ExistingLandUseObject_hilucsPresence - Table</a><br/><a href="#TableExistingLandUseObject_specificLandUse">ExistingLandUseObject_specificLandUse - Table</a><br/><a href="#TableExistingLandUseObject_specificPresence">ExistingLandUseObject_specificPresence - Table</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    <a href="#RelationshipClassRelELUDS_ELUDS_member">RelELUDS_ELUDS_member</a><br/><a href="#RelationshipClassRelELUO_ELUO_hilucsLandUse">RelELUO_ELUO_hilucsLandUse</a><br/><a href="#RelationshipClassRelELUO_ELUO_hilucsPresence">RelELUO_ELUO_hilucsPresence</a><br/><a href="#RelationshipClassRelELUO_ELUO_specificLandUse">RelELUO_ELUO_specificLandUse</a><br/><a href="#RelationshipClassRelELUO_ELUO_specificPresence">RelELUO_ELUO_specificPresence</a><br/>
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainHILUCSValue">HILUCSValue</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassExistingLandUseDataSet"/>
-	<p><strong>ExistingLandUseDataSet - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet</td>
+				<td>Name</td>
+				<td id="Workspace_ExistingLandUse.gdb">ExistingLandUse.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:43</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet</td>
+				<td><a href="#Table_ExistingLandUseDataSet">ExistingLandUseDataSet</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseDataSet_member">ExistingLandUseDataSet_member</a></td>
+				<td>Table</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseObject">ExistingLandUseObject</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse">ExistingLandUseObject_hilucsLandUse</a></td>
+				<td>Table</td>
+				<td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence">ExistingLandUseObject_hilucsPresence</a></td>
+				<td>Table</td>
+				<td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse">ExistingLandUseObject_specificLandUse</a></td>
+				<td>Table</td>
+				<td>
+				<td>8</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence">ExistingLandUseObject_specificPresence</a></td>
+				<td>Table</td>
+				<td>
+				<td>10</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_ExistingLandUseDataSet_member">Rel_ExistingLandUseDataSet_member</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>11</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_ExistingLandUseObject_hilucsLandUse">Rel_ExistingLandUseObject_hilucsLandUse</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>12</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_ExistingLandUseObject_hilucsPresence">Rel_ExistingLandUseObject_hilucsPresence</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>13</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_ExistingLandUseObject_specificLandUse">Rel_ExistingLandUseObject_specificLandUse</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>14</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_ExistingLandUseObject_specificPresence">Rel_ExistingLandUseObject_specificPresence</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>15</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name</td>
-	<td width="8%">Human readable name of the data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date and time of which this version of the address component was or will be valid in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">Date and time at which the address component ceased or will cease to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_ExistingLandUseDataSet">ExistingLandUseDataSet</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseDataSet">ExistingLandUseDataSet</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{85FBABD8-07F6-406C-9C49-FA02299234BB}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassExistingLandUseObject"/>
-	<p><strong>ExistingLandUseObject - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
+				<td id="Table_ExistingLandUseDataSet-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_ExistingLandUseDataSet-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_ExistingLandUseDataSet-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
+				<td id="Table_ExistingLandUseDataSet-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ExistingLandUseDataSet-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ExistingLandUseDataSet-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_ExistingLandUseDataSet-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_name">name</td>
+				<td>name</td>
+				<td>String</td>
+				<td>Human readable name of the data set.</td>
+				<td>name</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>the time when the existing land use data set started to exist in the real world</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which this existing land use data set no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
+				<td id="Table_ExistingLandUseDataSet-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet-Index_idx_ExistingLandUseDataSet_fid">idx_ExistingLandUseDataSet_fid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_featureId">featureId</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_ExistingLandUseDataSet_member">ExistingLandUseDataSet_member</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseDataSet_member">ExistingLandUseDataSet_member</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dataset</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">dataset</td>
-	<td width="8%">featureId of the Existing land use data set to which this land use object belongs.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">observationDate</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">observationDate</td>
-	<td width="8%">Defines the observation date of the description. It could be the date of an aerial/satellital acquisition or a field survey. The observation date allows the user to have accurate date of when the description was made in the real word. In a database, not all object informations are necessarily captured at the same time.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validFrom</td>
-	<td width="8%">Date and time of which this version of the address component was or will be valid in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">validTo</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">validTo</td>
-	<td width="8%">Date and time at which the address component ceased or will cease to exist in the real world.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseDataSet_member-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{B0263CD1-8ABE-48D5-8BBF-E84E7F0F01F6}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet_member-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet_member-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>member</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet_member-Field_member">member</td>
+				<td>member</td>
+				<td>Long Integer</td>
+				<td>featureId of Existing land use objects that belong to this existing land use data set.</td>
+				<td>member{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet_member-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseDataSet_member-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseDataSet_member-Index_idx_ExistingLandUseDataSet_member_rid">idx_ExistingLandUseDataSet_member_rid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseDataSet_member-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ExistingLandUseObject">ExistingLandUseObject</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseObject">ExistingLandUseObject</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{7CD56D02-F5C6-469F-ABAE-596B87EB1902}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_observationDate">observationDate</td>
+				<td>observationDate</td>
+				<td>Date</td>
+				<td>Defines the observation date of the description. It could be the date of an aerial/satellital acquisition or a field survey. The observation date allows the user to have accurate date of when the description was made in the real word. In a database, not all object informations are necessarily captured at the same time.</td>
+				<td>observationDate</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_validFrom">validFrom</td>
+				<td>validFrom</td>
+				<td>Date</td>
+				<td>The time when the phenomenon started to exist in the real world.</td>
+				<td>validFrom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_validTo">validTo</td>
+				<td>validTo</td>
+				<td>Date</td>
+				<td>The time from which the phenomenon no longer exists in the real world.</td>
+				<td>validTo</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Field_dataset">dataset</td>
+				<td>dataset</td>
+				<td>Long Integer</td>
+				<td>featureId of the Existing land use data set to which this land use object belongs.</td>
+				<td>dataset.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject-Index_idx_ExistingLandUseObject_fid">idx_ExistingLandUseObject_fid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_featureId">featureId</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ExistingLandUseObject_hilucsLandUse">ExistingLandUseObject_hilucsLandUse</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse">ExistingLandUseObject_hilucsLandUse</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{2BC060E5-2885-4558-9F63-23468F7EB81A}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>hilucsLandUse</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Field_hilucsLandUse_href">hilucsLandUse_href</td>
+				<td>hilucsLandUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue</td>
+				<td>hilucsLandUse{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Field_hilucsLandUse">hilucsLandUse</td>
+				<td>hilucsLandUse</td>
+				<td>String</td>
+				<td>Land use HILUCS classes that are present in this existing land use sample.</td>
+				<td>hilucsLandUse{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsLandUse-Index_idx_ExistingLandUseObject_hilucsLandUse_rid">idx_ExistingLandUseObject_hilucsLandUse_rid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ExistingLandUseObject_hilucsPresence">ExistingLandUseObject_hilucsPresence</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseObject_hilucsPresence">ExistingLandUseObject_hilucsPresence</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>7</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{211B6E9A-A40E-40A2-B180-181875D77B15}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>hilucsPresence</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_orderedList_href">orderedList_href</td>
+				<td>orderedList_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue</td>
+				<td>hilucsPresence.HILUCSPresence.orderedList{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_orderedList">orderedList</td>
+				<td>orderedList</td>
+				<td>String</td>
+				<td>Land use HILUCS classes that are present in this existing land use object.</td>
+				<td>hilucsPresence.HILUCSPresence.orderedList{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_percentage_hilucsValue_href">percentage_hilucsValue_href</td>
+				<td>percentage_hilucsValue_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HILUCSValue https://inspire.ec.europa.eu/codelist/HILUCSValue</td>
+				<td>hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.hilucsValue.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_percentage_hilucsValue">percentage_hilucsValue</td>
+				<td>percentage_hilucsValue</td>
+				<td>String</td>
+				<td>Land use HILUCS classes that are present in this existing land use object.</td>
+				<td>hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.hilucsValue.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Field_percentage_percentage">percentage_percentage</td>
+				<td>percentage_percentage</td>
+				<td>Long Integer</td>
+				<td>Percentage of land use object that is covered by this specific presence.<br/><br/>NOTE The percentage is according to the socio-economic importance of the use. In section 5.2.1.1.2. examples of the use of percentages are given.</td>
+				<td>hilucsPresence.HILUCSPresence.percentageList{}.HILUCSPercentage.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_hilucsPresence-Index_GDB_7_RID">GDB_7_RID</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ExistingLandUseObject_specificLandUse">ExistingLandUseObject_specificLandUse</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseObject_specificLandUse">ExistingLandUseObject_specificLandUse</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>8</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{6CE7B465-75B4-411E-8DF8-31F4CEF69AAF}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>specificLandUse</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Field_specificLandUse_href">specificLandUse_href</td>
+				<td>specificLandUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</td>
+				<td>specificLandUse{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Field_specificLandUse">specificLandUse</td>
+				<td>specificLandUse</td>
+				<td>String</td>
+				<td>Specific value category for this specific percentage. Value from the LandUseClassificationValue Codelist.</td>
+				<td>specificLandUse{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificLandUse-Index_GDB_8_RID">GDB_8_RID</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_ExistingLandUseObject_specificPresence">ExistingLandUseObject_specificPresence</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_ExistingLandUseObject_specificPresence">ExistingLandUseObject_specificPresence</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>10</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{375AFC4A-FCF3-4699-BF12-0093FA331BA9}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>specificPresence</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_orderedList_href">orderedList_href</td>
+				<td>orderedList_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</td>
+				<td>specificPresence.SpecificPresence.orderedList{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_orderedList">orderedList</td>
+				<td>orderedList</td>
+				<td>String</td>
+				<td>Presence of one or several land use classification values in an area according to the code list</td>
+				<td>specificPresence.SpecificPresence.orderedList{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_percentage_specificValue_href">percentage_specificValue_href</td>
+				<td>percentage_specificValue_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - LandUseClassificationValue https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</td>
+				<td>specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.specificValue.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_percentage_specificValue">percentage_specificValue</td>
+				<td>percentage_specificValue</td>
+				<td>String</td>
+				<td>Presence of one or several land use classification values in an area according to the code list</td>
+				<td>specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.specificValue.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Field_percentage_percentage">percentage_percentage</td>
+				<td>percentage_percentage</td>
+				<td>Long Integer</td>
+				<td>Percentage of land use object that is covered by a specific presence.<br/><br/>NOTE The percentage is according to the socio-economic importance of the use. In section 5.2.1.1.2. examples of the use of percentages are given.</td>
+				<td>specificPresence.SpecificPresence.percentageList{}.SpecificPercentage.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_ExistingLandUseObject_specificPresence-Index_GDB_10_RID">GDB_10_RID</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_ExistingLandUseDataSet_member">Rel_ExistingLandUseDataSet_member</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_ExistingLandUseDataSet_member">Rel_ExistingLandUseDataSet_member</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>11</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_ExistingLandUseDataSet">ExistingLandUseDataSet</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_ExistingLandUseDataSet-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_ExistingLandUseDataSet_member-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_ExistingLandUseDataSet_member">ExistingLandUseDataSet_member</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>ExistingLandUseDataSet_member</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>ExistingLandUseDataSet</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{7CC6F796-C92F-4382-BE8A-F71EDE560E75}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_ExistingLandUseObject_hilucsLandUse">Rel_ExistingLandUseObject_hilucsLandUse</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_ExistingLandUseObject_hilucsLandUse">Rel_ExistingLandUseObject_hilucsLandUse</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>12</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_ExistingLandUseObject">ExistingLandUseObject</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsLandUse">ExistingLandUseObject_hilucsLandUse</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>ExistingLandUseObject_hilucsLandUse</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>ExistingLandUseObject</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{46C28A98-E8AD-49E7-AA6A-D63632509D10}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_ExistingLandUseObject_hilucsPresence">Rel_ExistingLandUseObject_hilucsPresence</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_ExistingLandUseObject_hilucsPresence">Rel_ExistingLandUseObject_hilucsPresence</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>13</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_ExistingLandUseObject">ExistingLandUseObject</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_ExistingLandUseObject_hilucsPresence">ExistingLandUseObject_hilucsPresence</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>ExistingLandUseObject_hilucsPresence</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>ExistingLandUseObject</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{F0BE3BE5-1231-46AE-819B-99B16883E7D1}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_ExistingLandUseObject_specificLandUse">Rel_ExistingLandUseObject_specificLandUse</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_ExistingLandUseObject_specificLandUse">Rel_ExistingLandUseObject_specificLandUse</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>14</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_ExistingLandUseObject">ExistingLandUseObject</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_ExistingLandUseObject_specificLandUse">ExistingLandUseObject_specificLandUse</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>ExistingLandUseObject_specificLandUse</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>ExistingLandUseObject</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{E852A94D-7FB3-4E09-8727-FFCCC61AFEAD}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_ExistingLandUseObject_specificPresence">Rel_ExistingLandUseObject_specificPresence</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_ExistingLandUseObject_specificPresence">Rel_ExistingLandUseObject_specificPresence</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>15</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_ExistingLandUseObject">ExistingLandUseObject</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_ExistingLandUseObject-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_ExistingLandUseObject_specificPresence">ExistingLandUseObject_specificPresence</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>ExistingLandUseObject_specificPresence</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>ExistingLandUseObject</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{2EDF7424-5E63-4AFC-A03D-A81FAE004993}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p>
-	
-	<p><hr/><a name="TableExistingLandUseDataSet_member"/>
-	<p><strong>ExistingLandUseDataSet_member - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet_member</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet_member</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet_member</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">member</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">member</td>
-	<td width="8%">featureId of Existing land use objects that belong to this existing land use data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'ExistingLandUseDataSet'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p><p><hr/><a name="TableExistingLandUseObject_hilucsLandUse"/>
-	<p><strong>ExistingLandUseObject_hilucsLandUse - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsLandUse</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">hilucsLandUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">hilucsLandUse</td>
-	<td width="8%">Land use HILUCS classes that are present in this existing land use sample.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">hilucsLandUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">hilucsLandUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HILUCSValue <a href="https://inspire.ec.europa.eu/codelist/HILUCSValue">https://inspire.ec.europa.eu/codelist/HILUCSValue</a></td>
-	<td width="8%"><a href="#DomainHILUCSValue">HILUCSValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'ExistingLandUseObject'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p><p><hr/><a name="TableExistingLandUseObject_hilucsPresence"/>
-	<p><strong>ExistingLandUseObject_hilucsPresence - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsPresence</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">orderedList</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">orderedList</td>
-	<td width="8%">Land use HILUCS classes that are present in this existing land use object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">orderedList_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">orderedList_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HILUCSValue <a href="https://inspire.ec.europa.eu/codelist/HILUCSValue">https://inspire.ec.europa.eu/codelist/HILUCSValue</a></td>
-	<td width="8%"><a href="#DomainHILUCSValue">HILUCSValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_hilucsValue</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_hilucsValue</td>
-	<td width="8%">Land use HILUCS classes that are present in this existing land use object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_hilucsValue_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_hilucsValue_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HILUCSValue <a href="https://inspire.ec.europa.eu/codelist/HILUCSValue">https://inspire.ec.europa.eu/codelist/HILUCSValue</a></td>
-	<td width="8%"><a href="#DomainHILUCSValue">HILUCSValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_percentage</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_percentage</td>
-	<td width="8%">Percentage of land use object that is covered by this specific presence.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'ExistingLandUseObject'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p><p><hr/><a name="TableExistingLandUseObject_specificLandUse"/>
-	<p><strong>ExistingLandUseObject_specificLandUse - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificLandUse</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'ExistingLandUseObject'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">specificLandUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">specificLandUse</td>
-	<td width="8%">Specific value category for this specific percentage. Value from the LandUseClassificationValue Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">specificLandUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">specificLandUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LandUseClassificationValue <a href="https://inspire.ec.europa.eu/codelist/LandUseClassificationValue">https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</a></td>
-	<td width="8%"><a href="#DomainLandUseClassificationValue">LandUseClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p><p><hr/><a name="TableExistingLandUseObject_specificPresence"/>
-	<p><strong>ExistingLandUseObject_specificPresence - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificPresence</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">orderedList</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">orderedList</td>
-	<td width="8%">Presence of one or several land use classification values in an area according to the code list</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">orderedList_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">orderedList_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LandUseClassificationValue <a href="https://inspire.ec.europa.eu/codelist/LandUseClassificationValue">https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</a></td>
-	<td width="8%"><a href="#DomainLandUseClassificationValue">LandUseClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_specificPercentage</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_specificPercentage</td>
-	<td width="8%">Percentage of land use object that is covered by a specific presence.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_specificValue</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_specificValue</td>
-	<td width="8%">Presence of one or several land use classification values in an area according to the code list</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">percentage_specificValue_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">percentage_specificValue_href</td>
-	<td width="8%">URI from the INSPIRE code list register - LandUseClassificationValue <a href="https://inspire.ec.europa.eu/codelist/LandUseClassificationValue">https://inspire.ec.europa.eu/codelist/LandUseClassificationValue</a></td>
-	<td width="8%"><a href="#DomainLandUseClassificationValue">LandUseClassificationValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'ExistingLandUseObject'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p>
-
-    <p><hr/><a name="RelationshipClassRelELUDS_ELUDS_member"/>
-	<p><strong>RelELUDS_ELUDS_member - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelELUDS_ELUDS_member</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet_member</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseDataSet</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelELUDS_ELUDS_member</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">ExistingLandUseDataSet</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">ExistingLandUseDataSet_member</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelELUO_ELUO_hilucsLandUse"/>
-	<p><strong>RelELUO_ELUO_hilucsLandUse - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_hilucsLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_hilucsLandUse</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">ExistingLandUseObject</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">ExistingLandUseObject_hilucsLandUse</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelELUO_ELUO_hilucsPresence"/>
-	<p><strong>RelELUO_ELUO_hilucsPresence - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_hilucsPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_hilucsPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_hilucsPresence</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">ExistingLandUseObject</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">ExistingLandUseObject_hilucsPresence</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelELUO_ELUO_specificLandUse"/>
-	<p><strong>RelELUO_ELUO_specificLandUse - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_specificLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificLandUse</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_specificLandUse</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">ExistingLandUseObject</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">ExistingLandUseObject_specificLandUse</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p><p><hr/><a name="RelationshipClassRelELUO_ELUO_specificPresence"/>
-	<p><strong>RelELUO_ELUO_specificPresence - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_specificPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject_specificPresence</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">ExistingLandUseObject</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelELUO_ELUO_specificPresence</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">ExistingLandUseObject</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">ExistingLandUseObject_specificPresence</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p>
-	
-    <p>
-    <hr/><a name="DomainHILUCSValue"/>
-	<p><strong>HILUCSValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">HILUCSValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_PrimaryProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_PrimaryProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_Agriculture</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_Agriculture</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_1_CommercialAgriculturalProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_1_CommercialAgriculturalProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_2_FarmingInfrastructure</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_2_FarmingInfrastructure</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_3_AgriculturalProductionForOwnConsumption</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_1_3_AgriculturalProductionForOwnConsumption</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_Forestry</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_Forestry</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_1_ForestryBasedOnShortRotation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_1_ForestryBasedOnShortRotation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_2_ForestryBasedOnIntermediateOrLongRotation</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_2_ForestryBasedOnIntermediateOrLongRotation</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_3_ForestryBasedOnContinuousCover</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_2_3_ForestryBasedOnContinuousCover</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_MiningAndQuarrying</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_MiningAndQuarrying</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_1_MiningOfEnergyProducingMaterials</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_1_MiningOfEnergyProducingMaterials</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_2_MiningOfMetalOres</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_2_MiningOfMetalOres</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_3_OtherMiningAndQuarrying</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_3_3_OtherMiningAndQuarrying</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_AquacultureAndFishing</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_AquacultureAndFishing</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_1_Aquaculture</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_1_Aquaculture</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_2_ProfessionalFishing</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_4_2_ProfessionalFishing</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_OtherPrimaryProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_OtherPrimaryProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_1_Hunting</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_1_Hunting</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_2_ManagementOfMigratoryAnimals</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_2_ManagementOfMigratoryAnimals</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_3_PickingOfNaturalProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/1_5_3_PickingOfNaturalProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_SecondaryProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_SecondaryProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_RawIndustry</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_RawIndustry</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_1_ManufacturingOfTextileProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_1_ManufacturingOfTextileProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_2_ManufacturingOfWoodAndWoodBasedProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_2_ManufacturingOfWoodAndWoodBasedProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_3_ManufacturingOfPulpPaperAndPaperProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_3_ManufacturingOfPulpPaperAndPaperProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_4_ManufacturingOfCokeRefinedPetroleumProductsAndNuclearFuel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_4_ManufacturingOfCokeRefinedPetroleumProductsAndNuclearFuel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_5_ManufacturingOfChemicalsChemicalProductsManMadeFibers</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_5_ManufacturingOfChemicalsChemicalProductsManMadeFibers</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_6_ManufacturingOfBasicMetalsAndFabricatedMetals</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_6_ManufacturingOfBasicMetalsAndFabricatedMetals</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_7_ManufacturingOfNonMetallicMineralProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_7_ManufacturingOfNonMetallicMineralProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_8_ManufacturingOfRubberPlasticProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_8_ManufacturingOfRubberPlasticProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_9_ManufacturingOfOtherRawMaterials</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_1_9_ManufacturingOfOtherRawMaterials</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_HeavyEndProductIndustry</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_HeavyEndProductIndustry</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_1_ManufacturingOfMachinery</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_1_ManufacturingOfMachinery</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_2_ManufacturingOfVehiclesAndTransportEquipment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_2_ManufacturingOfVehiclesAndTransportEquipment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_3_ManufacturingOfOtherHeavyEndProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_2_3_ManufacturingOfOtherHeavyEndProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_LightEndProductIndustry</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_LightEndProductIndustry</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_1_ManufacturingOfFoodBeveragesAndTobaccoProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_1_ManufacturingOfFoodBeveragesAndTobaccoProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_2_ManufacturingOfClothesAndLeather</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_2_ManufacturingOfClothesAndLeather</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_3_PublishingAndPrinting</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_3_PublishingAndPrinting</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_4_ManufacturingOfElectricalAndOpticalEquipment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_4_ManufacturingOfElectricalAndOpticalEquipment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_5_ManufacturingOfOtherLightEndProducts</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_3_5_ManufacturingOfOtherLightEndProducts</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_EnergyProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_EnergyProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_1_NuclearBasedEnergyProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_1_NuclearBasedEnergyProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_2_FossilFuelBasedEnergyProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_2_FossilFuelBasedEnergyProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_3_BiomassBasedEnergyProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_3_BiomassBasedEnergyProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_4_RenewableEnergyProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_4_4_RenewableEnergyProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_5_OtherIndustry</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/2_5_OtherIndustry</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_TertiaryProduction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_TertiaryProduction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_CommercialServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_CommercialServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_1_WholesaleAndRetailTradeAndRepairOfVehiclesAndPersonalAndHouseholdGoods</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_1_WholesaleAndRetailTradeAndRepairOfVehiclesAndPersonalAndHouseholdGoods</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_2_RealEstateServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_2_RealEstateServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_3_AccommodationAndFoodServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_3_AccommodationAndFoodServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_4_OtherCommercialServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_1_4_OtherCommercialServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_FinancialProfessionalAndInformationServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_FinancialProfessionalAndInformationServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_1_FinancialAndInsuranceServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_1_FinancialAndInsuranceServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_2_ProfessionalTechnicalAndScientificServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_2_ProfessionalTechnicalAndScientificServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_3_InformationAndCommunicationServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_3_InformationAndCommunicationServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_4_AdministrativeAndSupportServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_4_AdministrativeAndSupportServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_5_OtherFinancialProfessionalAndInformationServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_2_5_OtherFinancialProfessionalAndInformationServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_CommunityServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_CommunityServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_1_PublicAdministrationDefenceAndSocialSecurityServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_1_PublicAdministrationDefenceAndSocialSecurityServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_2_EducationalServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_2_EducationalServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_3_HealthAndSocialServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_3_HealthAndSocialServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_4_ReligiousServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_4_ReligiousServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_5_OtherCommunityServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_3_5_OtherCommunityServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_CulturalEntertainmentAndRecreationalServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_CulturalEntertainmentAndRecreationalServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_1_CulturalServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_1_CulturalServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_2_EntertainmentServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_2_EntertainmentServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_3_SportsInfrastructure</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_3_SportsInfrastructure</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_4_OpenAirRecreationalAreas</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_4_OpenAirRecreationalAreas</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_5_OtherRecreationalServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_4_5_OtherRecreationalServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_5_OtherServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/3_5_OtherServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_TransportNetworksLogisticsAndUtilities</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_TransportNetworksLogisticsAndUtilities</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_TransportNetworks</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_TransportNetworks</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_1_RoadTransport</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_1_RoadTransport</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_2_RailwayTransport</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_2_RailwayTransport</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_3_AirTransport</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_3_AirTransport</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_4_WaterTransport</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_4_WaterTransport</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_5_OtherTransportNetwork</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_1_5_OtherTransportNetwork</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_2_LogisticalAndStorageServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_2_LogisticalAndStorageServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_Utilities</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_Utilities</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_1_ElectricityGasAndThermalPowerDistributionServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_1_ElectricityGasAndThermalPowerDistributionServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_2_WaterAndSewageInfrastructure</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_2_WaterAndSewageInfrastructure</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_3_WasteTreatment</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_3_WasteTreatment</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_4_OtherUtilities</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/4_3_4_OtherUtilities</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_ResidentialUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_ResidentialUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_1_PermanentResidentialUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_1_PermanentResidentialUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_2_ResidentialUseWithOtherCompatibleUses</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_2_ResidentialUseWithOtherCompatibleUses</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_3_OtherResidentialUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/5_3_OtherResidentialUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_OtherUses</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_OtherUses</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_1_TransitionalAreas</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_1_TransitionalAreas</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_2_AbandonedAreas</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_2_AbandonedAreas</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_NaturalAreasNotInOtherEconomicUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_NaturalAreasNotInOtherEconomicUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_1_LandAreasNotInOtherEconomicUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_1_LandAreasNotInOtherEconomicUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_2_WaterAreasNotInOtherEconomicUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_3_2_WaterAreasNotInOtherEconomicUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_4_AreasWhereAnyUseAllowed</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_4_AreasWhereAnyUseAllowed</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_5_AreasWithoutAnySpecifiedPlannedUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_5_AreasWithoutAnySpecifiedPlannedUse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_6_NotKnownUse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HILUCSValue/6_6_NotKnownUse</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>

@@ -1,2267 +1,2924 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html>
-<style type="text/css">
-	body {
-		font-family: Tahoma
-	}
-
-	table {
-		font-size: 90%;
-		vertical-align: top;
-		border-style: solid;
-		border-width: 0px;
-		border-color: gray;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	th {
-		text-align: left;
-		font-family: Verdana;
-		vertical-align: bottom
-	}
-
-	tr {
-		vertical-align: top
-	}
-
-	a {}
-
-	td {
-		border-width: 1px;
-		border-color: black;
-		padding: 2px;
-		border-style: solid;
-		border-collapse: collapse;
-		border-spacing: 1pt;
-		background-color: white
-	}
-
-	hr {
-		color=#3333FF;
-	}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Schema Report</title>
+</head>
+<style>
+#properties {
+	border-collapse: collapse;
+}
+#properties td, th {
+	border: 1px solid #D9D9D9;
+	padding: 2px;
+}
+#properties tr:nth-child(odd) {
+	background-color: #D9D9D9;
+}
+#properties tr:hover {
+	background-color: #A9A9A9;
+}
+#properties th {
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: left;
+	background-color: white;
+}
 </style>
-
 <body>
-	<br/>
-	<strong>Geodatabase Documentation</strong>
-	<hr/>
-	<strong>Date: </strong>20210702115739.554292<br/>
-	<hr/>
-	<p><strong>Summary Information and Links</strong><br/><br/><a href="#FeatureDatasets">0 Feature Datasets and 2
-			Feature Classes</a><br/>No Topology Datasets<br/>No Geometric Networks<br/>No Rasters<br/><a href="#ObjectClasses">1 Tables (Object Classes)</a><br/><a href="#RelationshipClasses">1 Relationship
-			Classes</a><br/><a href="#Domains">6 Domains</a><br/></p>
-	<hr/>
-	<p><a name="FeatureDatasets"/><strong>Feature Datasets and Child Classes</strong></p><a name="Raster"/>
-	<p><strong>Rasters</strong></p><br/>
-	<hr/><a name="ObjectClasses"/>
-	<p><strong>Workspace-Level Tables and Feature Classes</strong></p>
-    <a href="#FeatureClassBuilding">Building - FeatureClass</a><br/><a href="#FeatureClassBuildingPart">BuildingPart - FeatureClass</a><br/><a href="#TableBuilding_part">Building_part - Table</a><br/>
-	<p/><br/>
-	<hr/><a name="RelationshipClasses"/>
-	<p><strong>Relationship Classes</strong></p>
-    <a href="#RelationshipClassRelB_B_part">RelB_B_part</a><br/>
-	<p/>
-	<hr/><br/><a name="Domains"/>
-	<p><strong>Domains</strong></p>
-   <a href="#DomainConditionOfConstructionValue">ConditionOfConstructionValue</a><br/><a href="#DomainHorizontalGeometryReferenceValue">HorizontalGeometryReferenceValue</a><br/><a href="#DomainCurrentUseValue">CurrentUseValue</a><br/><a href="#DomainBuildingNatureValue">BuildingNatureValue</a><br/><a href="#DomainHeightStatusValue">HeightStatusValue</a><br/><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a><br/>
-	
-    <p>	<hr/><br/><a name="FeatureClassBuilding"/>
-	<p><strong>Building - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+	<h2>Workspace Properties</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">Building</td>
+				<td>Name</td>
+				<td id="Workspace_Buildings2D.gdb">Buildings2D.gdb</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td>Workspace Type</td>
+				<td>Local Database</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td>Workspace Factory</td>
+				<td>File GDB</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">Building</td>
+				<td>Geodatabase Release</td>
+				<td>3.0.0</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Date Exported</td>
+				<td>2026-09-02 14:39:36</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td>Path</td>
+				<td>C:\gits\StreamlinedINSPIRE\generated\encodings\gdb\fgdb</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+	<h2>Datasets</h2>
+		<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Dataset Type</th>
+			<th>Feature Dataset</th>
+			<th>Dataset ID</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">Building</td>
+				<td><a href="#Table_Building">Building</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_Building_part">Building_part</a></td>
+				<td>Table</td>
+				<td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td><a href="#Table_BuildingPart">BuildingPart</a></td>
+				<td>FeatureClass</td>
+				<td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td><a href="#RelationshipClass_Rel_Building_part">Rel_Building_part</a></td>
+				<td>RelationshipClass</td>
+				<td>
+				<td>6</td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_1</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_2</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_3</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">conditionOfConstruction</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">conditionOfConstruction</td>
-	<td width="8%">Condition of construction. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">conditionOfConstruction_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">conditionOfConstruction_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ConditionOfConstructionValue <a href="https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue">https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue</a></td>
-	<td width="8%"><a href="#DomainConditionOfConstructionValue">ConditionOfConstructionValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_1_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_1_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_1_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_2_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_2_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_2_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_3_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_3_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_3_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfConstruction_beginning</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfConstruction_beginning</td>
-	<td width="8%">Date of construction. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfConstruction_end</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfConstruction_end</td>
-	<td width="8%">Date of construction. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDemolition_beginning</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDemolition_beginning</td>
-	<td width="8%">Date of demolition. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDemolition_end</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfDemolition_end</td>
-	<td width="8%">Date of demolition. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfRenovation_beginning</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfRenovation_beginning</td>
-	<td width="8%">Date of last major renovation. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfRenovation_end</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">dateOfRenovation_end</td>
-	<td width="8%">Date of last major renovation. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationReference</td>
-	<td width="8%">Element where the elevation was measured.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationValue</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationValue</td>
-	<td width="8%">Value of the elevation in meter</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_informationSystem</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_informationSystem</td>
-	<td width="8%">Uniform Resource Identifier of the external information system.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_informationSystemName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_informationSystemName</td>
-	<td width="8%">The name of the external information system.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_reference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_reference</td>
-	<td width="8%">Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">heightAboveGround_value</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">heightAboveGround_value</td>
-	<td width="8%">Value of the height above ground in meters.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">heightReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">heightReference</td>
-	<td width="8%">Element used as the high reference. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">heightReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">heightReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalEstimatedAccuracy</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">horizontalEstimatedAccuracy</td>
-	<td width="8%">Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">horizontalReference</td>
-	<td width="8%">Element of the real world object that was captured by the (X,Y) coordinates of the LoD1 Multisurface or Solid geometry</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">horizontalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HorizontalGeometryReferenceValue <a href="https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue">https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue</a></td>
-	<td width="8%"><a href="#DomainHorizontalGeometryReferenceValue">HorizontalGeometryReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">lowReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">lowReference</td>
-	<td width="8%">Element used as the low reference.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">lowReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">lowReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_language</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_language</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_language</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfBuildingUnits</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfBuildingUnits</td>
-	<td width="8%">Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfDwellings</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfDwellings</td>
-	<td width="8%">Number of dwellings</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfFloorsAboveGround</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfFloorsAboveGround</td>
-	<td width="8%">Number of floors above ground</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">referenceGeometry</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">referenceGeometry</td>
-	<td width="8%">Boolean Reference geometry</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">status</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">status</td>
-	<td width="8%">The way the height has been captured. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">status_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">status_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HeightStatusValue <a href="https://inspire.ec.europa.eu/codelist/HeightStatusValue">https://inspire.ec.europa.eu/codelist/HeightStatusValue</a></td>
-	<td width="8%"><a href="#DomainHeightStatusValue">HeightStatusValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalEstimatedAccuracy</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">verticalEstimatedAccuracy</td>
-	<td width="8%">Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the  building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">verticalReference</td>
-	<td width="8%">Element of the building that was captured by vertical coordinates. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+	</table>
 
 
+		<h3 id="Table_Building">Building</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_Building">Building</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>3</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_Building-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_Building-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{B7CD3143-9B9A-4E40-89E8-853012178B8A}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
 		</tbody>
 	</table>
-	</p></p><p>	<hr/><br/><a name="FeatureClassBuildingPart"/>
-	<p><strong>BuildingPart - FeatureClass</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">BuildingPart</td>
+				<td id="Table_Building-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>ShapeType</strong></td>
-				<td width="*" style="border-color: white">Polyline</td>
+				<td id="Table_Building-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>FeatureType</strong></td>
-				<td width="*" style="border-color: white">Simple</td>
+				<td id="Table_Building-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">BuildingPart</td>
+				<td id="Table_Building-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasM</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_Building-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasZ</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_Building-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
+				<td id="Table_Building-Field_conditionOfConstruction_href">conditionOfConstruction_href</td>
+				<td>conditionOfConstruction_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ConditionOfConstructionValue https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue</td>
+				<td>conditionOfConstruction.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_conditionOfConstruction">conditionOfConstruction</td>
+				<td>conditionOfConstruction</td>
+				<td>String</td>
+				<td>Condition of construction.</td>
+				<td>conditionOfConstruction.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfConstruction_beginning">dateOfConstruction_beginning</td>
+				<td>dateOfConstruction_beginning</td>
+				<td>Date</td>
+				<td>Date of construction. Beginning.</td>
+				<td>dateOfConstruction.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfConstruction_end">dateOfConstruction_end</td>
+				<td>dateOfConstruction_end</td>
+				<td>Date</td>
+				<td>Date of construction. End.</td>
+				<td>dateOfConstruction.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfDemolition_beginning">dateOfDemolition_beginning</td>
+				<td>dateOfDemolition_beginning</td>
+				<td>Date</td>
+				<td>Date of demolition. Beginning.</td>
+				<td>dateOfDemolition.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfDemolition_end">dateOfDemolition_end</td>
+				<td>dateOfDemolition_end</td>
+				<td>Date</td>
+				<td>Date of demolition. End.</td>
+				<td>dateOfDemolition.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfRenovation_beginning">dateOfRenovation_beginning</td>
+				<td>dateOfRenovation_beginning</td>
+				<td>Date</td>
+				<td>Date of last major renovation. Beginning.</td>
+				<td>dateOfRenovation.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_dateOfRenovation_end">dateOfRenovation_end</td>
+				<td>dateOfRenovation_end</td>
+				<td>Date</td>
+				<td>Date of last major renovation. End.</td>
+				<td>dateOfRenovation.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_elevationReference_href">elevationReference_href</td>
+				<td>elevationReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>elevation{}.Elevation.elevationReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_elevationReference">elevationReference</td>
+				<td>elevationReference</td>
+				<td>String</td>
+				<td>Element where the elevation was measured.</td>
+				<td>elevation{}.Elevation.elevationReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_elevationValue">elevationValue</td>
+				<td>elevationValue</td>
+				<td>String</td>
+				<td>Value of the elevation in meter</td>
+				<td>elevation{}.Elevation.elevationValue</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_extRef_informationSystem">extRef_informationSystem</td>
+				<td>extRef_informationSystem</td>
+				<td>String</td>
+				<td>Uniform Resource Identifier of the external information system.</td>
+				<td>externalReference{}.ExternalReference.informationSystem</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_extRef_informationSystemName">extRef_informationSystemName</td>
+				<td>extRef_informationSystemName</td>
+				<td>String</td>
+				<td>The name of the external information system.<br/><br/>EXAMPLES: Danish Register of Dwellings, Spanish Cadastre.</td>
+				<td>externalReference{}.ExternalReference.informationSystemName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_extRef_reference">extRef_reference</td>
+				<td>extRef_reference</td>
+				<td>String</td>
+				<td>Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.</td>
+				<td>externalReference{}.ExternalReference.reference</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_heightReference_href">heightReference_href</td>
+				<td>heightReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.heightReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_heightReference">heightReference</td>
+				<td>heightReference</td>
+				<td>String</td>
+				<td>Element used as the high reference.<br/><br/>EXAMPLE: The height of the building has been captured up to the top of building.</td>
+				<td>heightAboveGround{}.HeightAboveGround.heightReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_lowReference_href">lowReference_href</td>
+				<td>lowReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.lowReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_lowReference">lowReference</td>
+				<td>lowReference</td>
+				<td>String</td>
+				<td>Element used as the low reference.</td>
+				<td>heightAboveGround{}.HeightAboveGround.lowReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_status_href">status_href</td>
+				<td>status_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HeightStatusValue https://inspire.ec.europa.eu/codelist/HeightStatusValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.status.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_status">status</td>
+				<td>status</td>
+				<td>String</td>
+				<td>The way the height has been captured.</td>
+				<td>heightAboveGround{}.HeightAboveGround.status.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_value">value</td>
+				<td>value</td>
+				<td>Float</td>
+				<td>Value of the height above ground in meters.</td>
+				<td>heightAboveGround{}.HeightAboveGround.value</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_value_uom">value_uom</td>
+				<td>value_uom</td>
+				<td>String</td>
+				<td>Value of the height above ground. — Unit of measure of the value.</td>
+				<td>heightAboveGround{}.HeightAboveGround.value.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_1">name_1</td>
+				<td>name_1</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_1_language">name_1_language</td>
+				<td>name_1_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_2">name_2</td>
+				<td>name_2</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_2_language">name_2_language</td>
+				<td>name_2_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_3">name_3</td>
+				<td>name_3</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_name_3_language">name_3_language</td>
+				<td>name_3_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_1_href">buildingNature_1_href</td>
+				<td>buildingNature_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_1">buildingNature_1</td>
+				<td>buildingNature_1</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_2_href">buildingNature_2_href</td>
+				<td>buildingNature_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_2">buildingNature_2</td>
+				<td>buildingNature_2</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_3_href">buildingNature_3_href</td>
+				<td>buildingNature_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_buildingNature_3">buildingNature_3</td>
+				<td>buildingNature_3</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_1_currentUse_href">currentUse_1_currentUse_href</td>
+				<td>currentUse_1_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_1_currentUse">currentUse_1_currentUse</td>
+				<td>currentUse_1_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_1_percentage">currentUse_1_percentage</td>
+				<td>currentUse_1_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_2_currentUse_href">currentUse_2_currentUse_href</td>
+				<td>currentUse_2_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_2_currentUse">currentUse_2_currentUse</td>
+				<td>currentUse_2_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_2_percentage">currentUse_2_percentage</td>
+				<td>currentUse_2_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_3_currentUse_href">currentUse_3_currentUse_href</td>
+				<td>currentUse_3_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_3_currentUse">currentUse_3_currentUse</td>
+				<td>currentUse_3_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_currentUse_3_percentage">currentUse_3_percentage</td>
+				<td>currentUse_3_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_numberOfDwellings">numberOfDwellings</td>
+				<td>numberOfDwellings</td>
+				<td>Long Integer</td>
+				<td>Number of dwellings.<br/><br/>A dwelling is a residential unit which may consist of one or several rooms designed for the occupation of households. NOTE: In the data sets including building units, a dwelling is a residential building unit or, only when that building has no building units, a residential building . EXAMPLES: a single building dwelling could be a detached or semi-detached house. A block of flats will contain multiple dwellings determined by the number of individual flats.</td>
+				<td>numberOfDwellings</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_numberOfBuildingUnits">numberOfBuildingUnits</td>
+				<td>numberOfBuildingUnits</td>
+				<td>Long Integer</td>
+				<td>Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.<br/><br/>Building units are spatial objects aimed at subdividing buildings and/or building parts into smaller parts that are treated as seperate entities in daily life. A building unit is homogeneous, regarding management aspects. EXAMPLES: It may be e.g. an apartment in a condominium, a terraced house, or a shop inside a shopping arcade. NOTE 1: According to national regulations, a building unit may be a flat, a cellar, a garage or set of a flat, a cellar and a garage. NOTE 2: According to national regulation, a building that is one entity for daily life (typically, a single family house) may be considered as a Building composed of one BuildingUnit or as a Building composed of zero BuildingUnit.</td>
+				<td>numberOfBuildingUnits</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_numberOfFloorsAboveGround">numberOfFloorsAboveGround</td>
+				<td>numberOfFloorsAboveGround</td>
+				<td>Long Integer</td>
+				<td>Number of floors above ground.</td>
+				<td>numberOfFloorsAboveGround</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_referenceGeometry">referenceGeometry</td>
+				<td>referenceGeometry</td>
+				<td>Short Integer</td>
+				<td>1 if the geometry is the reference geometry. 0 if it is not the reference geometry.</td>
+				<td>geometry2D{}.BuildingGeometry2D.referenceGeometry</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_horizontalReference_href">horizontalReference_href</td>
+				<td>horizontalReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HorizontalGeometryReferenceValue https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_horizontalReference">horizontalReference</td>
+				<td>horizontalReference</td>
+				<td>String</td>
+				<td>Horizontal geometry reference.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_verticalReference_href">verticalReference_href</td>
+				<td>verticalReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_verticalReference">verticalReference</td>
+				<td>verticalReference</td>
+				<td>String</td>
+				<td>Element of the building that was captured by vertical coordinates.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_horizontalEstimatedAccuracy">horizontalEstimatedAccuracy</td>
+				<td>horizontalEstimatedAccuracy</td>
+				<td>Float</td>
+				<td>Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_horizontalEstimatedAccuracy_uom">horizontalEstimatedAccuracy_uom</td>
+				<td>horizontalEstimatedAccuracy_uom</td>
+				<td>String</td>
+				<td>The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.<br/><br/>NOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_verticalEstimatedAccuracy">verticalEstimatedAccuracy</td>
+				<td>verticalEstimatedAccuracy</td>
+				<td>Float</td>
+				<td>Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Field_verticalEstimatedAccuracy_uom">verticalEstimatedAccuracy_uom</td>
+				<td>verticalEstimatedAccuracy_uom</td>
+				<td>String</td>
+				<td>The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.<br/><br/>NOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
 			</tr>
 		</tbody>
 	</table>
-	<table width="100%" style="border-color: white">
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
 		<tbody>
 			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">BuildingPart</td>
+				<td id="Table_Building-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_Building-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_Building-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td id="Table_Building-Index_idx_Building_fid">idx_Building_fid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_Building-Field_featureId">featureId</a></td>
 			</tr>
 		</tbody>
-	</table><br/>
-	<table width="100%">
+	</table>
+
+		<h3 id="Table_Building_part">Building_part</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
 		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
+			<tr>
+				<td>Name</td>
+				<td id="Table_Building_part">Building_part</td>
 			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE</td>
-	<td width="8%">Geometry</td>
-	<td width="3%">0</td>
-	<td width="8%">SHAPE</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date</td>
-	<td width="3%">8</td>
-	<td width="8%">beginLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_1</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. Value from the BuildingNatureValue Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_1_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_1_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_2</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. Value from the BuildingNatureValue Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_2_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_2_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_3</td>
-	<td width="8%">Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building. Value from the BuildingNatureValue Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">buildingNature_3_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">buildingNature_3_href</td>
-	<td width="8%">URI from the INSPIRE code list register - BuildingNatureValue <a href="https://inspire.ec.europa.eu/codelist/BuildingNatureValue">https://inspire.ec.europa.eu/codelist/BuildingNatureValue</a></td>
-	<td width="8%"><a href="#DomainBuildingNatureValue">BuildingNatureValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">conditionOfConstruction</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">conditionOfConstruction</td>
-	<td width="8%">Condition of construction. Value from the ConditionOfConstructionValue Codelist</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">conditionOfConstruction_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">conditionOfConstruction_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ConditionOfConstructionValue <a href="https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue">https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue</a></td>
-	<td width="8%"><a href="#DomainConditionOfConstructionValue">ConditionOfConstructionValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_1_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_1_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_1_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_1_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_2_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_2_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_2_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_2_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_currentUse</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_3_currentUse</td>
-	<td width="8%">Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_currentUse_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">currentUse_3_currentUse_href</td>
-	<td width="8%">URI from the INSPIRE code list register - CurrentUseValue <a href="https://inspire.ec.europa.eu/codelist/CurrentUseValue">https://inspire.ec.europa.eu/codelist/CurrentUseValue</a></td>
-	<td width="8%"><a href="#DomainCurrentUseValue">CurrentUseValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">currentUse_3_percentage</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">currentUse_3_percentage</td>
-	<td width="8%">The proportion of the real world object, given as a percentage, devoted to this current use.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfConstruction_beginning</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfConstruction_beginning</td>
-	<td width="8%">Date of construction. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfConstruction_end</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfConstruction_end</td>
-	<td width="8%">Date of construction. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDemolition_beginning</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfDemolition_beginning</td>
-	<td width="8%">Date of demolition. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfDemolition_end</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfDemolition_end</td>
-	<td width="8%">Date of demolition. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfRenovation_beginning</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfRenovation_beginning</td>
-	<td width="8%">Date of last major renovation. Beginning.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">dateOfRenovation_end</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">dateOfRenovation_end</td>
-	<td width="8%">Date of last major renovation. End.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationReference</td>
-	<td width="8%">Element where the elevation was measured.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">elevationValue</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">elevationValue</td>
-	<td width="8%">Value of the elevation in meters.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">endLifespanVersion</td>
-	<td width="8%">Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_informationSystem</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_informationSystem</td>
-	<td width="8%">Uniform Resource Identifier of the external information system.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_informationSystemName</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_informationSystemName</td>
-	<td width="8%">The name of the external information system.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">extRef_reference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">extRef_reference</td>
-	<td width="8%">Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">featureId</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">featureId</td>
-	<td width="8%">Identifier, used in references to this object</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">heightReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">heightReference</td>
-	<td width="8%">Element used as the high reference. Value from the ElevationReferenceValue Codelist</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">heightReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">heightReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalEstimatedAccuracy</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">horizontalEstimatedAccuracy</td>
-	<td width="8%">Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">horizontalReference</td>
-	<td width="8%">Element of the real world object that was captured by the (X,Y) coordinates of the LoD1 Multisurface or Solid geometry</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">horizontalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">horizontalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HorizontalGeometryReferenceValue <a href="https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue">https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue</a></td>
-	<td width="8%"><a href="#DomainHorizontalGeometryReferenceValue">HorizontalGeometryReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_localId</td>
-	<td width="8%">A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_namespace</td>
-	<td width="8%">Namespace uniquely identifying the data source of the spatial object.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">inspireId_versionId</td>
-	<td width="8%">The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">lowReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">lowReference</td>
-	<td width="8%">Element used as the low reference. Value from the ElevationReferenceValue Codelist</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">lowReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">lowReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_1_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_1_language</td>
-	<td width="8%">Language used in the name_1 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_2_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_2_language</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3</td>
-	<td width="8%">Name of the Construction</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">name_3_language</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">name_3_language</td>
-	<td width="8%">Language used in the name_2 field</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfBuildingUnits</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfBuildingUnits</td>
-	<td width="8%">Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfDwellings</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfDwellings</td>
-	<td width="8%">Number of dwellings</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">numberOfFloorsAboveGround</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">numberOfFloorsAboveGround</td>
-	<td width="8%">Number of floors above ground</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">referenceGeometry</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">referenceGeometry</td>
-	<td width="8%">Boolean Reference geometry</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">status</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">status</td>
-	<td width="8%">The way the height has been captured. Value from the HeightStatusValue Codelist.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">status_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">status_href</td>
-	<td width="8%">URI from the INSPIRE code list register - HeightStatusValue <a href="https://inspire.ec.europa.eu/codelist/HeightStatusValue">https://inspire.ec.europa.eu/codelist/HeightStatusValue</a></td>
-	<td width="8%"><a href="#DomainHeightStatusValue">HeightStatusValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">value</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">value</td>
-	<td width="8%">Value of the height above ground in meters.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalEstimatedAccuracy</td>
-	<td width="8%">Single</td>
-	<td width="3%">4</td>
-	<td width="8%">verticalEstimatedAccuracy</td>
-	<td width="8%">Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the  building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalReference</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">verticalReference</td>
-	<td width="8%">Element of the building that was captured by vertical coordinates. </td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">verticalReference_href</td>
-	<td width="8%">String</td>
-	<td width="3%">254</td>
-	<td width="8%">verticalReference_href</td>
-	<td width="8%">URI from the INSPIRE code list register - ElevationReferenceValue <a href="https://inspire.ec.europa.eu/codelist/ElevationReferenceValue">https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</a></td>
-	<td width="8%"><a href="#DomainElevationReferenceValue">ElevationReferenceValue</a></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Length</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%">Double</td>
-	<td width="3%">8</td>
-	<td width="8%">SHAPE_Area</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>Table</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>4</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_Building_part-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{A11C3DD0-54EB-4999-90BF-DAD48FAC04E9}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{7A566981-C114-11D2-8A28-006097AFF44E}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_Building_part-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_Building_part-Field_RID">RID</td>
+				<td>RID</td>
+				<td>Long Integer</td>
+				<td>Relationship key: the featureId of the parent feature this row belongs to.</td>
+				<td>parts</td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_Building_part-Field_part">part</td>
+				<td>part</td>
+				<td>Long Integer</td>
+				<td>featureId of The building parts composing the Building. A building may be a simple building (with no BuildingPart) or a composed building (with several BuildingParts).</td>
+				<td>parts{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_Building_part-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_Building_part-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_Building_part-Index_idx_Building_part_rid">idx_Building_part_rid</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_Building_part-Field_RID">RID</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="Table_BuildingPart">BuildingPart</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="Table_BuildingPart">BuildingPart</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>FeatureClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>Geometry Type</td>
+				<td>Polygon</td>
+			</tr>
+			<tr>
+				<td>Feature Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Z-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>M-Aware</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Split Model</td>
+				<td>Update Insert</td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td><a href="#Table_BuildingPart-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Shape Field</td>
+				<td><a href="#Table_BuildingPart-Field_Shape">Shape</a></td>
+			</tr>
+			<tr>
+				<td>Spatial Reference</td>
+				<td>ETRS_1989_UTM_Zone_32N</td>
+			</tr>
+			<tr>
+				<td>X-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>X-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Y-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Z-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Min</td>
+				<td>
+			</tr>
+			<tr>
+				<td>M-Max</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{102ED541-F4C6-4B36-8D0D-A5C5CC280E97}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td>{52353152-891A-11D0-BEC6-00805F7C4268}</td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Field</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Alias</th>
+			<th>Type</th>
+			<th>Description</th>
+			<th>INSPIRE Source Path</th>
+			<th>Usage</th>
+			<th>Nullable</th>
+			<th>Domain</th>
+			<th>Default Value</th>
+			<th>Precision</th>
+			<th>Scale</th>
+			<th>Length</th>
+			<th>Editable</th>
+			<th>Required</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_BuildingPart-Field_OBJECTID">OBJECTID</td>
+				<td>
+				<td>OID</td>
+				<td>Object identifier managed by the geodatabase (ArcGIS-internal primary key, not part of the INSPIRE model).</td>
+				<td></td>
+				<td>Index</td>
+				<td>False</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_Shape">Shape</td>
+				<td>
+				<td>Geometry</td>
+				<td>Geometry of the feature.</td>
+				<td></td>
+				<td>Index</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>0</td>
+				<td>True</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_Shape_Length">Shape_Length</td>
+				<td>
+				<td>Double</td>
+				<td>Length of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Length</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_Shape_Area">Shape_Area</td>
+				<td>
+				<td>Double</td>
+				<td>Area of the geometry, maintained by the geodatabase.</td>
+				<td></td>
+				<td>Area</td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>False</td>
+				<td>True</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_featureId">featureId</td>
+				<td>featureId</td>
+				<td>Long Integer</td>
+				<td>Technical feature identifier of this feature class (replaces the GML gml:id; used as the primary key).</td>
+				<td></td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_beginLifespanVersion">beginLifespanVersion</td>
+				<td>beginLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was inserted or changed in the spatial data set.</td>
+				<td>beginLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_conditionOfConstruction_href">conditionOfConstruction_href</td>
+				<td>conditionOfConstruction_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ConditionOfConstructionValue https://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue</td>
+				<td>conditionOfConstruction.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_conditionOfConstruction">conditionOfConstruction</td>
+				<td>conditionOfConstruction</td>
+				<td>String</td>
+				<td>Condition of construction.</td>
+				<td>conditionOfConstruction.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfConstruction_beginning">dateOfConstruction_beginning</td>
+				<td>dateOfConstruction_beginning</td>
+				<td>Date</td>
+				<td>Date of construction. Beginning.</td>
+				<td>dateOfConstruction.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfConstruction_end">dateOfConstruction_end</td>
+				<td>dateOfConstruction_end</td>
+				<td>Date</td>
+				<td>Date of construction. End.</td>
+				<td>dateOfConstruction.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfDemolition_beginning">dateOfDemolition_beginning</td>
+				<td>dateOfDemolition_beginning</td>
+				<td>Date</td>
+				<td>Date of demolition. Beginning.</td>
+				<td>dateOfDemolition.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfDemolition_end">dateOfDemolition_end</td>
+				<td>dateOfDemolition_end</td>
+				<td>Date</td>
+				<td>Date of demolition. End.</td>
+				<td>dateOfDemolition.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfRenovation_beginning">dateOfRenovation_beginning</td>
+				<td>dateOfRenovation_beginning</td>
+				<td>Date</td>
+				<td>Date of last major renovation. Beginning.</td>
+				<td>dateOfRenovation.DateOfEvent.beginning</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_dateOfRenovation_end">dateOfRenovation_end</td>
+				<td>dateOfRenovation_end</td>
+				<td>Date</td>
+				<td>Date of last major renovation. End.</td>
+				<td>dateOfRenovation.DateOfEvent.end</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_elevationReference_href">elevationReference_href</td>
+				<td>elevationReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>elevation{}.Elevation.elevationReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_elevationReference">elevationReference</td>
+				<td>elevationReference</td>
+				<td>String</td>
+				<td>Element where the elevation was measured.</td>
+				<td>elevation{}.Elevation.elevationReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_elevationValue">elevationValue</td>
+				<td>elevationValue</td>
+				<td>String</td>
+				<td>Value of the elevation in meters.</td>
+				<td>elevation{}.Elevation.elevationValue</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_endLifespanVersion">endLifespanVersion</td>
+				<td>endLifespanVersion</td>
+				<td>Date</td>
+				<td>Date and time at which this version of the spatial object was superseded or retired in the spatial data set.</td>
+				<td>endLifespanVersion</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>8</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_extRef_informationSystem">extRef_informationSystem</td>
+				<td>extRef_informationSystem</td>
+				<td>String</td>
+				<td>Uniform Resource Identifier of the external information system.</td>
+				<td>externalReference{}.ExternalReference.informationSystem</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_extRef_informationSystemName">extRef_informationSystemName</td>
+				<td>extRef_informationSystemName</td>
+				<td>String</td>
+				<td>The name of the external information system.<br/><br/>EXAMPLES: Danish Register of Dwellings, Spanish Cadastre.</td>
+				<td>externalReference{}.ExternalReference.informationSystemName</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_extRef_reference">extRef_reference</td>
+				<td>extRef_reference</td>
+				<td>String</td>
+				<td>Reference. Thematic identifier of the spatial object or of any piece of information related to the spatial object.</td>
+				<td>externalReference{}.ExternalReference.reference</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_heightReference_href">heightReference_href</td>
+				<td>heightReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.heightReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_heightReference">heightReference</td>
+				<td>heightReference</td>
+				<td>String</td>
+				<td>Element used as the high reference.<br/><br/>EXAMPLE: The height of the building has been captured up to the top of building.</td>
+				<td>heightAboveGround{}.HeightAboveGround.heightReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_lowReference_href">lowReference_href</td>
+				<td>lowReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.lowReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_lowReference">lowReference</td>
+				<td>lowReference</td>
+				<td>String</td>
+				<td>Element used as the low reference.</td>
+				<td>heightAboveGround{}.HeightAboveGround.lowReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_status_href">status_href</td>
+				<td>status_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HeightStatusValue https://inspire.ec.europa.eu/codelist/HeightStatusValue</td>
+				<td>heightAboveGround{}.HeightAboveGround.status.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_status">status</td>
+				<td>status</td>
+				<td>String</td>
+				<td>The way the height has been captured.</td>
+				<td>heightAboveGround{}.HeightAboveGround.status.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_value">value</td>
+				<td>value</td>
+				<td>Float</td>
+				<td>Value of the height above ground in meters.</td>
+				<td>heightAboveGround{}.HeightAboveGround.value</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_value_uom">value_uom</td>
+				<td>value_uom</td>
+				<td>String</td>
+				<td>Value of the height above ground. — Unit of measure of the value.</td>
+				<td>heightAboveGround{}.HeightAboveGround.value.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_inspireId_localId">inspireId_localId</td>
+				<td>inspireId_localId</td>
+				<td>String</td>
+				<td>A local identifier, assigned by the data provider. The local identifier is unique within the namespace, that is no other spatial object carries the same unique identifier.<br/><br/>NOTE It is the responsibility of the data provider to guarantee uniqueness of the local identifier within the namespace.</td>
+				<td>inspireId.Identifier.localId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_inspireId_namespace">inspireId_namespace</td>
+				<td>inspireId_namespace</td>
+				<td>String</td>
+				<td>Namespace uniquely identifying the data source of the spatial object.<br/><br/>NOTE The namespace value will be owned by the data provider of the spatial object and will be registered in the INSPIRE External Object Identifier Namespaces Register.</td>
+				<td>inspireId.Identifier.namespace</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_inspireId_versionId">inspireId_versionId</td>
+				<td>inspireId_versionId</td>
+				<td>String</td>
+				<td>The identifier of the particular version of the spatial object, with a maximum length of 25 characters. If the specification of a spatial object type with an external object identifier includes life-cycle information, the version identifier is used to distinguish between the different versions of a spatial object. Within the set of all versions of a spatial object, the version identifier is unique.<br/><br/>NOTE The maximum length has been selected to allow for time stamps based on ISO 8601, for example, &quot;2007-02-12T12:12:12+05:30&quot; as the version identifier. NOTE 2 The property is void, if the spatial data set does not distinguish between different versions of the spatial object. It is missing, if the spatial object type does not support any life-cycle information.</td>
+				<td>inspireId.Identifier.versionId</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_1">name_1</td>
+				<td>name_1</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_1_language">name_1_language</td>
+				<td>name_1_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_2">name_2</td>
+				<td>name_2</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_2_language">name_2_language</td>
+				<td>name_2_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_3">name_3</td>
+				<td>name_3</td>
+				<td>String</td>
+				<td>Name of the construction.<br/><br/>EXAMPLES: Big Ben, Eiffel Tower, Sacrada Familia</td>
+				<td>name{}</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_name_3_language">name_3_language</td>
+				<td>name_3_language</td>
+				<td>String</td>
+				<td>Language of the name, given as a three letters code, in accordance with either ISO 639-3 or ISO 639-5.<br/><br/>NOTE 1More precisely, this definition refers to the language used by the community that uses the name. NOTE 2 The code &quot;mul&quot; for &quot;multilingual&quot; should not be used in general. However it can be used in rare cases like official names composed of two names in different languages. For example, &quot;Vitoria-Gasteiz&quot; is such a multilingual official name in Spain. NOTE 3 Even if this attribute is &quot;voidable&quot; for pragmatic reasons, it is of first importance in several use cases in the multi-language context of Europe. — Language (ISO code) of the name.</td>
+				<td>name{}.language</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_1_href">buildingNature_1_href</td>
+				<td>buildingNature_1_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_1">buildingNature_1</td>
+				<td>buildingNature_1</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_2_href">buildingNature_2_href</td>
+				<td>buildingNature_2_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_2">buildingNature_2</td>
+				<td>buildingNature_2</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_3_href">buildingNature_3_href</td>
+				<td>buildingNature_3_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - BuildingNatureValue https://inspire.ec.europa.eu/codelist/BuildingNatureValue</td>
+				<td>buildingNature{}.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_buildingNature_3">buildingNature_3</td>
+				<td>buildingNature_3</td>
+				<td>String</td>
+				<td>Characteristic of the building that makes it generally of interest for mappings applications. The characteristic may be related to the physical aspect and/or to the function of the building.<br/><br/>This attribute focuses on the physical aspect of the building; however, this physical aspect is often expressed as a function (e.g. stadium, silo, windmill); this attribute aims to fulfil mainly mapping purposes and addresses only specific, noticeable buildings.</td>
+				<td>buildingNature{}.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_1_currentUse_href">currentUse_1_currentUse_href</td>
+				<td>currentUse_1_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_1_currentUse">currentUse_1_currentUse</td>
+				<td>currentUse_1_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_1_percentage">currentUse_1_percentage</td>
+				<td>currentUse_1_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_2_currentUse_href">currentUse_2_currentUse_href</td>
+				<td>currentUse_2_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_2_currentUse">currentUse_2_currentUse</td>
+				<td>currentUse_2_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_2_percentage">currentUse_2_percentage</td>
+				<td>currentUse_2_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_3_currentUse_href">currentUse_3_currentUse_href</td>
+				<td>currentUse_3_currentUse_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - CurrentUseValue https://inspire.ec.europa.eu/codelist/CurrentUseValue</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_3_currentUse">currentUse_3_currentUse</td>
+				<td>currentUse_3_currentUse</td>
+				<td>String</td>
+				<td>Activity hosted within the building. This attribute addresses mainly the buildings hosting human activities.</td>
+				<td>currentUse{}.CurrentUse.currentUse.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_currentUse_3_percentage">currentUse_3_percentage</td>
+				<td>currentUse_3_percentage</td>
+				<td>Long Integer</td>
+				<td>The proportion of the real world object, given as a percentage, devoted to this current use.<br/><br/>NOTE: The percentage of use is generally the percentage of floor area dedicated to this given use. If it is not the case, it is recommended to explain what the percentage refers to in metadata (template for additional information) EXAMPLE: 30 (if 30% of the building is occupied by trade activity).</td>
+				<td>currentUse{}.CurrentUse.percentage</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_numberOfDwellings">numberOfDwellings</td>
+				<td>numberOfDwellings</td>
+				<td>Long Integer</td>
+				<td>Number of dwellings.<br/><br/>A dwelling is a residential unit which may consist of one or several rooms designed for the occupation of households. NOTE: In the data sets including building units, a dwelling is a residential building unit or, only when that building has no building units, a residential building . EXAMPLES: a single building dwelling could be a detached or semi-detached house. A block of flats will contain multiple dwellings determined by the number of individual flats.</td>
+				<td>numberOfDwellings</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_numberOfBuildingUnits">numberOfBuildingUnits</td>
+				<td>numberOfBuildingUnits</td>
+				<td>Long Integer</td>
+				<td>Number of building units in the building. A BuildingUnit is a subdivision of Building with its own lockable access from the outside or from a common area (i.e. not from another BuildingUnit), which is atomic, functionally independent, and may be separately sold, rented out, inherited, etc.<br/><br/>Building units are spatial objects aimed at subdividing buildings and/or building parts into smaller parts that are treated as seperate entities in daily life. A building unit is homogeneous, regarding management aspects. EXAMPLES: It may be e.g. an apartment in a condominium, a terraced house, or a shop inside a shopping arcade. NOTE 1: According to national regulations, a building unit may be a flat, a cellar, a garage or set of a flat, a cellar and a garage. NOTE 2: According to national regulation, a building that is one entity for daily life (typically, a single family house) may be considered as a Building composed of one BuildingUnit or as a Building composed of zero BuildingUnit.</td>
+				<td>numberOfBuildingUnits</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_numberOfFloorsAboveGround">numberOfFloorsAboveGround</td>
+				<td>numberOfFloorsAboveGround</td>
+				<td>Long Integer</td>
+				<td>Number of floors above ground.</td>
+				<td>numberOfFloorsAboveGround</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_referenceGeometry">referenceGeometry</td>
+				<td>referenceGeometry</td>
+				<td>Short Integer</td>
+				<td>1 if the geometry is the reference geometry. 0 if it is not the reference geometry.</td>
+				<td>geometry2D{}.BuildingGeometry2D.referenceGeometry</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>2</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_horizontalReference_href">horizontalReference_href</td>
+				<td>horizontalReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - HorizontalGeometryReferenceValue https://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_horizontalReference">horizontalReference</td>
+				<td>horizontalReference</td>
+				<td>String</td>
+				<td>Horizontal geometry reference.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_verticalReference_href">verticalReference_href</td>
+				<td>verticalReference_href</td>
+				<td>String</td>
+				<td>URI from the INSPIRE code list register - ElevationReferenceValue https://inspire.ec.europa.eu/codelist/ElevationReferenceValue</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_href</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_verticalReference">verticalReference</td>
+				<td>verticalReference</td>
+				<td>String</td>
+				<td>Element of the building that was captured by vertical coordinates.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryReference.xlink_title</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_horizontalEstimatedAccuracy">horizontalEstimatedAccuracy</td>
+				<td>horizontalEstimatedAccuracy</td>
+				<td>Float</td>
+				<td>Horizontal geometry estimated accuracy in meters. The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_horizontalEstimatedAccuracy_uom">horizontalEstimatedAccuracy_uom</td>
+				<td>horizontalEstimatedAccuracy_uom</td>
+				<td>String</td>
+				<td>The estimated absolute positional accuracy of the (X,Y) coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.<br/><br/>NOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.</td>
+				<td>geometry2D{}.BuildingGeometry2D.horizontalGeometryEstimatedAccuracy.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_verticalEstimatedAccuracy">verticalEstimatedAccuracy</td>
+				<td>verticalEstimatedAccuracy</td>
+				<td>Float</td>
+				<td>Vertical geometry estimated accuracy in meters. The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>4</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Field_verticalEstimatedAccuracy_uom">verticalEstimatedAccuracy_uom</td>
+				<td>verticalEstimatedAccuracy_uom</td>
+				<td>String</td>
+				<td>The estimated absolute positional accuracy of the Z coordinates of the building geometry, in the INSPIRE official Coordinate Reference System. Absolute positional accuracy is defined as the mean value of the positional uncertainties for a set of positions where the positional uncertainties are defined as the distance between a measured position and what is considered as the corresponding true position.<br/><br/>NOTE: This mean value may come from quality measures on a homogeneous population of buildings or from an estimation based on the knowledge of the production processes and of their accuracy. — Unit of measure of the value.</td>
+				<td>geometry2D{}.BuildingGeometry2D.verticalGeometryEstimatedAccuracy.uom</td>
+				<td></td>
+				<td>True</td>
+				<td>
+				<td>
+				<td>0</td>
+				<td>0</td>
+				<td>255</td>
+				<td>True</td>
+				<td>False</td>
+			</tr>
+		</tbody>
+	</table>
+
+			<h4>Index</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Is Unique</th>
+			<th>Is Ascending</th>
+			<th>Field Name</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td id="Table_BuildingPart-Index_FDO_OBJECTID">FDO_OBJECTID</td>
+				<td>True</td>
+				<td>True</td>
+				<td><a href="#Table_BuildingPart-Field_OBJECTID">OBJECTID</a></td>
+			</tr>
+			<tr>
+				<td id="Table_BuildingPart-Index_FDO_Shape">FDO_Shape</td>
+				<td>False</td>
+				<td>True</td>
+				<td><a href="#Table_BuildingPart-Field_Shape">Shape</a></td>
+			</tr>
+		</tbody>
+	</table>
+
+		<h3 id="RelationshipClass_Rel_Building_part">Rel_Building_part</h3>
+			<h4>Properties</h4>
+				<table id="properties">
+		<thead>
+		<tr>
+			<th>Key</th>
+			<th>Value</th>
+		</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Name</td>
+				<td id="RelationshipClass_Rel_Building_part">Rel_Building_part</td>
+			</tr>
+			<tr>
+				<td>Dataset Type</td>
+				<td>RelationshipClass</td>
+			</tr>
+			<tr>
+				<td>Feature Dataset</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Dataset ID</td>
+				<td>6</td>
+			</tr>
+			<tr>
+				<td>Type</td>
+				<td>Simple</td>
+			</tr>
+			<tr>
+				<td>Cardinality</td>
+				<td>One To Many</td>
+			</tr>
+			<tr>
+				<td>Notification</td>
+				<td>None</td>
+			</tr>
+			<tr>
+				<td>Is Attachment</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Is Attributed</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Origin Name</td>
+				<td><a href="#Table_Building">Building</a></td>
+			</tr>
+			<tr>
+				<td>Origin Primary Key</td>
+				<td><a href="#Table_Building-Field_featureId">featureId</a></td>
+			</tr>
+			<tr>
+				<td>Origin Foreign Key</td>
+				<td><a href="#Table_Building_part-Field_RID">RID</a></td>
+			</tr>
+			<tr>
+				<td>Destination Name</td>
+				<td><a href="#Table_Building_part">Building_part</a></td>
+			</tr>
+			<tr>
+				<td>Destination Primary Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Destination Foreign Key</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Forward Path Label</td>
+				<td>Building_part</td>
+			</tr>
+			<tr>
+				<td>Backward Path Label</td>
+				<td>Building</td>
+			</tr>
+			<tr>
+				<td>Split Policy</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Minimum Client Version</td>
+				<td>10.0</td>
+			</tr>
+			<tr>
+				<td>Alias</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>OID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>GlobalID Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Subtype Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Default Subtype</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Tracking Enabled</td>
+				<td>False</td>
+			</tr>
+			<tr>
+				<td>Editor Tracking UTC</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Creator Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Create Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Editor Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Edit Date Field</td>
+				<td>
+			</tr>
+			<tr>
+				<td>Catalog ID</td>
+				<td>{C20CF385-1760-4F48-B23F-98FFECC15E0B}</td>
+			</tr>
+			<tr>
+				<td>Class ID</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>Extension Class ID</td>
+				<td></td>
+			</tr>
+		</tbody>
+	</table>
 
 
-		</tbody>
-	</table>
-	</p></p>
-	
-	<p><hr/><a name="TableBuilding_part"/>
-	<p><strong>Building_part - Table</strong></p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">Building_part</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>AliasName</strong></td>
-				<td width="*" style="border-color: white">Building_part</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>HasAttachments</strong></td>
-				<td width="*" style="border-color: white">false</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">Building_part</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="8%" style="border:0px"><strong>Field</strong></td>
-				<td width="8%" style="border:0px"><strong>DataType</strong></td>
-				<td width="5%" style="border:0px"><strong>Length</strong></td>
-				<td width="8%" style="border:0px"><strong>AliasName</strong></td>
-				<td width="8%" style="border:0px"><strong>Description</strong></td>
-				<td width="8%" style="border:0px"><strong>Domain</strong></td>
-				<td width="8%" style="border:0px"><strong>DefaultValue</strong></td>
-				<td width="8%" style="border:0px"><strong>IsNullable</strong></td>
-				<td width="5%" style="border:0px"><strong>Precision</strong></td>
-				<td width="5%" style="border:0px"><strong>Scale</strong></td>
-			</tr>
-<tr>
-	<td width="8%">OBJECTID</td>
-	<td width="8%">OID</td>
-	<td width="3%">4</td>
-	<td width="8%">OBJECTID</td>
-	<td width="8%"/>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">part</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">part</td>
-	<td width="8%">featureId of The building parts composing the Building. A building may be a simple building (with no BuildingPart) or a composed building (with several BuildingParts).</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr><tr>
-	<td width="8%">RID</td>
-	<td width="8%">Integer</td>
-	<td width="3%">4</td>
-	<td width="8%">RID</td>
-	<td width="8%">Reference to featureId field in parent 'Building'.</td>
-	<td width="8%"><a href="#Domain"/></td>
-	<td width="8%"/>
-	<td width="8%">true</td>
-	<td/>
-	<td/>
-</tr>
-		</tbody>
-	</table>
-</p>
-
-    <p><hr/><a name="RelationshipClassRelB_B_part"/>
-	<p><strong>RelB_B_part - RelationshipClass</strong></p>
-	<table width="100%">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Name</strong></td>
-				<td width="*" style="border-color: white">RelB_B_part</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Cardinality</strong></td>
-				<td width="*" style="border-color: white">OneToMany</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsAttributed</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>IsComposite</strong></td>
-				<td width="*" style="border-color: white">False</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>ForwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">Building_part</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>BackwardPathLabel</strong></td>
-				<td width="*" style="border-color: white">Building</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>Description</strong></td>
-				<td width="*" style="border-color: white">RelB_B_part</td>
-			</tr>
-		</tbody>
-	</table>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Origin Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Origin Foreign Key</strong></td>
-			</tr><br/>
-			<tr>
-				<td width="30%">Building</td>
-				<td width="30%">featureId</td>
-				<td width="30%">RID</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="50%">
-		<tbody>
-			<tr style="border:0px">
-				<td width="30%" style="border:0px"><strong>Destination Class Name</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Primary Key</strong></td>
-				<td width="30%" style="border:0px"><strong>Destination Foreign Key</strong></td>
-			</tr>
-			<tr>
-				<td width="30%">Building_part</td>
-				<td width="30%"/>
-				<td width="30%"/>
-			</tr>
-		</tbody>
-	</table></p>
-	
-    <p>
-    <hr/><a name="DomainConditionOfConstructionValue"/>
-	<p><strong>ConditionOfConstructionValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ConditionOfConstructionValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/declined</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/declined</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/demolished</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/demolished</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/functional</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/functional</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/projected</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/projected</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/ruin</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/ruin</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/underConstruction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/underConstruction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainHorizontalGeometryReferenceValue"/>
-	<p><strong>HorizontalGeometryReferenceValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">HorizontalGeometryReferenceValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/aboveGroundEnvelope</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/aboveGroundEnvelope</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/combined</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/combined</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/entrancePoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/entrancePoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/envelope</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/envelope</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/footPrint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/footPrint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/lowestFloorAboveGround</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/lowestFloorAboveGround</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainCurrentUseValue"/>
-	<p><strong>CurrentUseValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">CurrentUseValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/residential</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/residential</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/individualResidence</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/individualResidence</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/collectiveResidence</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/collectiveResidence</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/twoDwellings</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/twoDwellings</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/moreThanTwoDwelling</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/moreThanTwoDwelling</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/residenceForCommunities</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/residenceForCommunities</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/agriculture</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/agriculture</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/industrial</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/industrial</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/commerceAndServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/commerceAndServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainBuildingNatureValue"/>
-	<p><strong>BuildingNatureValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">BuildingNatureValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/arch</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/arch</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/bunker</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/bunker</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/canopy</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/canopy</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/caveBuilding</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/caveBuilding</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/chapel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/chapel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/castle</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/castle</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/church</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/church</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/dam</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/dam</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/greenhouse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/greenhouse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/lighthouse</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/lighthouse</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/mosque</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/mosque</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/shed</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/shed</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/silo</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/silo</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainHeightStatusValue"/>
-	<p><strong>HeightStatusValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">HeightStatusValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HeightStatusValue/estimated</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HeightStatusValue/estimated</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HeightStatusValue/measured</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HeightStatusValue/measured</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/functional</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/functional</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/projected</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/projected</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/ruin</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/ruin</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/underConstruction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ConditionOfConstructionValue/underConstruction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideBuilding</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/pointInsideCadastralParcel</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/HorizontalGeometryReferenceValue/roofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/office</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/trade</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/publicServices</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/CurrentUseValue/ancillary</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/stadium</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/storageTank</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/synagogue</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/temple</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/tower</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p><p>
-    <hr/><a name="DomainElevationReferenceValue"/>
-	<p><strong>ElevationReferenceValue - Domain</strong></p>
-	<p>
-	<table width="100%" style="border-color: white">
-		<tbody>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>DomainName</strong></td>
-				<td width="*" style="border-color: white">ElevationReferenceValue</td>
-			</tr>
-			<tr>
-				<td width="12%" style="border-color: white"><strong>FieldType</strong></td>
-				<td width="*" style="border-color: white">String</td>
-			</tr>
-			<tr>
-				<td width="20%" style="border-color: white"><strong>Domain Type</strong></td>
-				<td width="*%" style="border-color: white">CodedValue</td>
-			</tr>
-		</tbody>
-	</table><br/>
-	<table width="100%">
-<tbody>
-			<tr style="border-width:0px"><strong>
-					<td width="10%" style="border-width:0px"><strong>Code</strong></td>
-				</strong>
-				<td width="20%" style="border-width:0px"><strong>Name</strong></td>
-			</tr>
-			<tr>
-<tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/aboveGroundEnvelope</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/aboveGroundEnvelope</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/bottomOfConstruction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/bottomOfConstruction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/entrancePoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/entrancePoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalEave</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalEave</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalGround</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalGround</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalRoof</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalRoof</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalRoofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/generalRoofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestEave</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestEave</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/higheseu-technicalroundPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/higheseu-technicalroundPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestRoofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestRoofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestEave</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestEave</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestFloorAboveGround</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestFloorAboveGround</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/loweseu-technicalroundPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/loweseu-technicalroundPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestRoofEdge</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestRoofEdge</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/topOfConstruction</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/topOfConstruction</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestgroundPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/highestgroundPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestgroundPoint</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/ElevationReferenceValue/lowestgroundPoint</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windmill</td>
-			</tr><tr>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-				<td width="20%">http://inspire.ec.europa.eu/codelist/BuildingNatureValue/windTurbine</td>
-			</tr>
-			</tr>
-		</tbody>
-	</table>
-	</p>
-	</p>
 
 </body>
-
 </html>
